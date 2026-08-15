@@ -61,6 +61,26 @@
     ]
   },
   {
+    "batchId": "editorial_2026-08-06",
+    "scannedAt": "2026-08-06T05:01:49.047Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-08-06",
+        "rank": 0,
+        "title": "What the closed room decides, and what the open body still pays",
+        "category": "editorial",
+        "summary": "Convergence of gated systems and lived appraisal",
+        "image": "https://neurosciencenews.com/files/2026/08/nonordinary-expeirnece-personal-growth-neuroscience-1155x770.jpg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-08-06.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-08-06",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-08-05T20-52",
     "scannedAt": "2026-08-05T20:52:25.430Z",
     "items": [
