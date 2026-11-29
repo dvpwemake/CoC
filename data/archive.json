@@ -1,21 +1,62 @@
 [
   {
-    "batchId": "editorial_2026-11-27",
-    "scannedAt": "2026-11-27T23:53:58.031Z",
-    "kind": "editorial_archive",
+    "batchId": "auto_2026-11-29T00-50",
+    "scannedAt": "2026-11-29T00:50:59.242Z",
     "items": [
       {
-        "id": "editorial_2026-11-27",
-        "rank": 0,
-        "title": "From Orbital Defense to the Corner Booth",
-        "category": "editorial",
-        "summary": "Ambition scales up across space, silicon, and cultural institutions.",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/4f559b5b633ba45818caef72e453723cef0c5602-2048x1536.jpg?w=140",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-11-27.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-11-27",
-        "authorName": "Dr. Wallace Lynch"
+        "id": "auto_2026-11-29T00-50_1",
+        "rank": 1,
+        "title": "Almost every great Black Friday deal is still available",
+        "category": "general",
+        "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "source": "The Verge",
+        "sourceUrl": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-11-29T00-50_2",
+        "rank": 2,
+        "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+        "category": "space",
+        "summary": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery…",
+        "image": "https://www.sciencedaily.com/images/1920/ultra-faint-galaxy-lap1-b.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-11-29T00-50_3",
+        "rank": 3,
+        "title": "Robbyant open-sources AI models to improve robotic navigation and spatial memory",
+        "category": "robotics",
+        "summary": "Robbyant, an embodied AI company within Ant Group, has announced the open-source release of two AI models designed to improve robots’ ability to map physical environments, retain spatial information and navigate…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/11/LingBot-1.png",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/11/27/robbyant-open-sources-ai-models-to-improve-robotic-navigation-and-spatial-memory/107827/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-11-29T00-50_4",
+        "rank": 4,
+        "title": "After nearly two decades, the Old Acropolis Museum in Athens re-opens",
+        "category": "art",
+        "summary": "Greece's first modern museum presently hosts an installation by Michael Rakowitz unearthing a lesser-known episode in the Acropolis’s history",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/0ff97b00f2e0e42dc50e058b7ea00adb2e14eb21-8192x5464.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/11/27/after-nearly-two-decades-the-old-acropolis-museum-in-athens-re-opens",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-11-29T00-50_5",
+        "rank": 5,
+        "title": "The stories we’re grateful for this year",
+        "category": "biotech",
+        "summary": "STAT staffers have put together a list of the stories we’re thankful for this year — check out our favorites.",
+        "image": "https://www.statnews.com/wp-content/uploads/2022/11/GettyImages-625708976-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/11/27/favorite-stat-stories-health-news-morning-rounds/?utm_campaign=rss",
+        "fromX": false
       }
     ]
   },
@@ -77,6 +118,26 @@
         "source": "ScienceDaily",
         "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm",
         "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "editorial_2026-11-27",
+    "scannedAt": "2026-11-27T23:53:58.031Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-11-27",
+        "rank": 0,
+        "title": "From Orbital Defense to the Corner Booth",
+        "category": "editorial",
+        "summary": "Ambition scales up across space, silicon, and cultural institutions.",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/4f559b5b633ba45818caef72e453723cef0c5602-2048x1536.jpg?w=140",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-11-27.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-11-27",
+        "authorName": "Dr. Wallace Lynch"
       }
     ]
   },
