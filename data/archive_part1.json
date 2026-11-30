@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-10-15",
+    "scannedAt": "2026-10-16T00:40:02.193Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-10-15",
+        "rank": 0,
+        "title": "The Intersection of Commerce, Innovation, and Insight",
+        "category": "editorial",
+        "summary": "From AI interviews to cultural shifts, today's news reflects a changing reality.",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/5c55607462bad528eb7b294ed6c0c2b44344663e-2000x1334.jpg?w=140",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-10-15.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-10-15",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-10-15T22-42",
     "scannedAt": "2026-10-15T22:42:40.354Z",
     "items": [
@@ -3117,67 +3137,6 @@
         "image": "https://www.sciencedaily.com/images/1920/longevity-anti-aging-beauty-skincare.webp",
         "source": "ScienceDaily",
         "sourceUrl": "https://www.sciencedaily.com/releases/2026/09/260902234518.htm",
-        "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-09-03T21-57",
-    "scannedAt": "2026-09-03T21:57:01.114Z",
-    "items": [
-      {
-        "id": "auto_2026-09-03T21-57_1",
-        "rank": 1,
-        "title": "Prediction Market Betting Is Getting People Banned and Arrested",
-        "category": "general",
-        "summary": "This week on Uncanny Valley, we dig into the latest prediction market buzz, Flock’s AI-powered police search tool, and how tech bros don’t know how to talk about “rouge” AI agents",
-        "image": "https://media.wired.com/photos/6a98be202f048bd98be06316/master/pass/Uncanny-Valley-George-Santos-Politics-2211292507.jpg",
-        "source": "WIRED",
-        "sourceUrl": "https://www.wired.com/story/prediction-market-betting-is-getting-people-banned-and-arrested/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-03T21-57_2",
-        "rank": 2,
-        "title": "Schiess takes command of Space Force as the service prepares for expansion",
-        "category": "space",
-        "summary": "Gen. Douglas Schiess succeeds Gen. Chance Saltzman as the third chief of space operations of the U.S. Space Force The post Schiess takes command of Space Force as the service prepares for expansion appeared first on…",
-        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/09/9911318-scaled.jpg?fit=1024%2C667&ssl=1",
-        "source": "SpaceNews",
-        "sourceUrl": "https://spacenews.com/schiess-takes-command-of-space-force-as-the-service-prepares-for-expansion/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-03T21-57_3",
-        "rank": 3,
-        "title": "STAT+: Ionis wins FDA approval for first drug for Alexander disease, a rare and deadly neurological disorder",
-        "category": "biotech",
-        "summary": "Zanvastro is the first disease-modifying treatment for Alexander disease, a rare and fatal disorder.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/09/AP7357695644179726-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/09/03/ionis-fda-approval-zanvastro-alexander-disease/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-03T21-57_4",
-        "rank": 4,
-        "title": "Denizens of a Crowded City Populate Erin Milez's Dense Paintings",
-        "category": "art",
-        "summary": "Milez's new body of work goes on view this month in 'Everything the Light Touches' at Monya Rowe Gallery. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts…",
-        "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/09/milez-7.jpg",
-        "source": "Colossal",
-        "sourceUrl": "https://www.thisiscolossal.com/2026/09/erin-milez-everything-the-light-touches-city-paintings/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-03T21-57_5",
-        "rank": 5,
-        "title": "Protecting Dynamic Industrial Robot Cable Carriers",
-        "category": "robotics",
-        "summary": "This article is brought to you by Tsubaki KabelSchlepp . In modern automated manufacturing, six-axis articulated robots perform high-speed, multidirectional maneuvers under demanding operational cycles. However, as…",
-        "image": "https://spectrum.ieee.org/media-library/industrial-robotic-arm-with-cable-management-system-and-flexible-energy-chains.jpg?id=67633840&width=980",
-        "source": "IEEE Spectrum",
-        "sourceUrl": "https://spectrum.ieee.org/industrial-robot-cable-carrier-protection",
         "fromX": false
       }
     ]
