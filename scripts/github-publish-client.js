@@ -1,6 +1,10 @@
 'use strict';
 /**
- * Browser-safe GitHub Contents API helpers for CoC editor "Publish Editorial".
+ * Browser-safe GitHub helpers for the editor. The same file runs on Fourth Wave (dvpwemake/4Wcoffee);
+ * only OWNER, REPO and TOKEN_KEY differ (CoC also keeps the two EMBEDDED_* injectors).
+ * commitFiles publishes several files as one commit.
+ * Reads use cache "no-store": GitHub sends max-age=60, and a cached read builds on an old main.
+ * An error carries the HTTP status, so a rejected token is told by 401/403, not by digits in the text.
  * Token stays in sessionStorage only (never committed).
  */
 (function (root) {
@@ -29,6 +33,7 @@
     if (!token) throw new Error('GitHub token required (repo scope). Enter once when publishing.');
     const res = await fetch('https://api.github.com' + path, {
       method: opts.method || 'GET',
+      cache: 'no-store',
       headers: {
         Accept: 'application/vnd.github+json',
         Authorization: 'Bearer ' + token,
@@ -46,7 +51,9 @@
     }
     if (!res.ok) {
       const msg = (data && (data.message || data.error)) || res.statusText || 'GitHub API error';
-      throw new Error(msg + (data && data.errors ? ' · ' + JSON.stringify(data.errors) : ''));
+      const err = new Error(msg + (data && data.errors ? ' · ' + JSON.stringify(data.errors) : ''));
+      err.status = res.status;
+      throw err;
     }
     return data;
   }
@@ -129,6 +136,71 @@
     return html.slice(0, start + marker.length) + next + html.slice(start + marker.length + end);
   }
 
+  /**
+   * One file's text at a commit, as raw bytes (no base64, no 1 MB JSON limit). Throws with
+   * err.status 404 when the file is not there.
+   */
+  async function readAt(path, ref) {
+    const token = getToken();
+    if (!token) throw new Error('GitHub token required (repo scope). Enter once when publishing.');
+    const res = await fetch(
+      'https://api.github.com/repos/' + OWNER + '/' + REPO + '/contents/' + encodeURI(path) + '?ref=' + encodeURIComponent(ref),
+      {
+        cache: 'no-store',
+        headers: {
+          Accept: 'application/vnd.github.raw+json',
+          Authorization: 'Bearer ' + token,
+          'X-GitHub-Api-Version': '2022-11-28'
+        }
+      }
+    );
+    const text = await res.text();
+    if (!res.ok) {
+      const err = new Error('Could not read ' + path + ' (' + res.status + ')');
+      err.status = res.status;
+      throw err;
+    }
+    return text;
+  }
+
+  /**
+   * Several files in ONE commit (Git Data API): read main, build the files from main as it is at
+   * that commit, write one tree and one commit, move main forward. One commit is one Pages deploy,
+   * and the site never shows half a publish. If main moved in the meantime (a scan, another
+   * publish), GitHub refuses the move and the files are built again from the new main.
+   * build(read) returns { path: text } or null to stop; read(path) is the file's text at that commit.
+   */
+  async function commitFiles(build, message, tries) {
+    const repo = '/repos/' + OWNER + '/' + REPO;
+    let last = null;
+    for (let i = 0; i < (tries || 3); i++) {
+      const ref = await api(repo + '/git/ref/heads/' + BRANCH);
+      const head = ref.object.sha;
+      const parent = await api(repo + '/git/commits/' + head);
+      const files = await build((path) => readAt(path, head));
+      if (!files) return null;
+      const tree = await api(repo + '/git/trees', {
+        method: 'POST',
+        body: {
+          base_tree: parent.tree.sha,
+          tree: Object.keys(files).map((p) => ({ path: p, mode: '100644', type: 'blob', content: files[p] }))
+        }
+      });
+      const made = await api(repo + '/git/commits', {
+        method: 'POST',
+        body: { message: message, tree: tree.sha, parents: [head] }
+      });
+      try {
+        await api(repo + '/git/refs/heads/' + BRANCH, { method: 'PATCH', body: { sha: made.sha } });
+        return made.sha;
+      } catch (e) {
+        if (e.status !== 422 && e.status !== 409) throw e;
+        last = e;
+      }
+    }
+    throw last || new Error('main kept moving. Publish again.');
+  }
+
   async function dispatchWorkflow(workflow, inputs) {
     return api(
       '/repos/' + OWNER + '/' + REPO + '/actions/workflows/' + encodeURIComponent(workflow) + '/dispatches',
@@ -151,6 +223,8 @@
     setToken,
     getFile,
     putFile,
+    readAt,
+    commitFiles,
     dispatchWorkflow,
     workflowRuns,
     injectEmbeddedEditorial,

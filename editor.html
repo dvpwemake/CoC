@@ -433,7 +433,7 @@ button,input,select,textarea{font-size:inherit}
 <script src="scripts/editor-auth.js"></script>
 <script src="scripts/crawler-lib.js"></script>
 <script src="scripts/editorial-client.js"></script>
-<script src="scripts/github-publish-client.js"></script>
+<script src="scripts/github-publish-client.js?v=20261201c"></script>
 <script src="scripts/linkedin-editor.js"></script>
 <script>
 /* Global scope required: HTML onclick="doScan()" etc. must resolve on window. */
@@ -1789,27 +1789,30 @@ function fillEditorialForm(ed){
  * Backend: always fetch data/editorial.json (source of truth).
  * Merge file published + usedHeroImages; keep only newer local drafts if any.
  */
+// The editorial store as data/editorial.json holds it: the file wins for published, history and
+// the hero ledger; a local draft wins only for its date and only when its updatedAt is newer.
+function storeFromFile(file, localDrafts){
+  const store={
+    published:file.published||null,
+    drafts:Object.assign({}, file.drafts||{}),
+    history:file.history||[],
+    usedHeroImages:file.usedHeroImages||[]
+  };
+  for(const [date,ld] of Object.entries(localDrafts||{})){
+    const fd=store.drafts[date];
+    const lu=ld&&ld.updatedAt||'';
+    const fu=fd&&fd.updatedAt||'';
+    if(!fd || lu>fu) store.drafts[date]=ld;
+  }
+  return store;
+}
 async function ensureEditorialLoaded(force){
   if(!force && ED_FILE_LOADED && ED.published && editorialBodyText(ED.published)) return ED;
   try{
     const r=await fetch('data/editorial.json',{cache:'no-cache'});
     if(!r.ok) throw new Error('HTTP '+r.status);
     const file=await r.json();
-    const localDrafts=Object.assign({}, (ED&&ED.drafts)||{});
-    // File wins for published + history + hero ledger
-    ED={
-      published:file.published||null,
-      drafts:Object.assign({}, file.drafts||{}),
-      history:file.history||[],
-      usedHeroImages:file.usedHeroImages||[]
-    };
-    // Local draft wins only if same date and local updatedAt is newer
-    for(const [date,ld] of Object.entries(localDrafts)){
-      const fd=ED.drafts[date];
-      const lu=ld&&ld.updatedAt||'';
-      const fu=fd&&fd.updatedAt||'';
-      if(!fd || lu>fu) ED.drafts[date]=ld;
-    }
+    ED=storeFromFile(file, (ED&&ED.drafts)||{});
     ED_FILE_LOADED=true;
     localStorage.setItem(EK,JSON.stringify(ED));
     if(ED.published) localStorage.setItem('coc_editorial_pub',JSON.stringify(ED.published));
@@ -2078,7 +2081,6 @@ async function publishEditorialToGitHub(){
   try{
     toast('Publishing to GitHub…','info');
     addLog('inf','Publish Editorial → GitHub started');
-    await ensureEditorialLoaded(true);
 
     // Normalize published object
     ed.status='published';
@@ -2091,38 +2093,39 @@ async function publishEditorialToGitHub(){
       ed.paragraphs=ed.body.split(/\n\n+/).map(p=>p.trim()).filter(Boolean);
     }
 
-    const prev=ED.published && ED.published.publishDate!==ed.publishDate ? ED.published : null;
+    // ONE commit (one Pages deploy, never half a publish). Every file is built from main as it is
+    // at that commit, so a scan or another publish in the meantime is kept; if main moves before
+    // the commit lands, the files are built again from the new main.
+    let built=null;
+    const msg='Editorial publish: '+ed.publishDate+' — '+(ed.title||'').slice(0,60);
+    await CocGitHubPublish.commitFiles(async (read)=>{
+      const onMain=storeFromFile(JSON.parse(await read('data/editorial.json')), ED.drafts);
+      const prev=onMain.published && onMain.published.publishDate!==ed.publishDate ? onMain.published : null;
 
-    // Build new editorial store
-    const store={
-      published:ed,
-      drafts:Object.assign({},ED.drafts||{}),
-      history:[ed].concat((ED.history||[]).filter(h=>h&&h.id!==ed.id)).slice(0,60),
-      usedHeroImages:ED.usedHeroImages||[]
-    };
-    delete store.drafts[ed.publishDate];
-    if(window.CocEditorial&&CocEditorial.pruneEditorialStore){
-      CocEditorial.pruneEditorialStore(store);
-    }
-    if(ed.heroImage){
-      const used=new Set(store.usedHeroImages);
-      used.add(ed.heroImage);
-      store.usedHeroImages=[...used];
-    }
+      const store={
+        published:ed,
+        drafts:Object.assign({},onMain.drafts||{}),
+        history:[ed].concat((onMain.history||[]).filter(h=>h&&h.id!==ed.id)).slice(0,60),
+        usedHeroImages:onMain.usedHeroImages||[]
+      };
+      delete store.drafts[ed.publishDate];
+      if(window.CocEditorial&&CocEditorial.pruneEditorialStore){
+        CocEditorial.pruneEditorialStore(store);
+      }
+      if(ed.heroImage){
+        const used=new Set(store.usedHeroImages);
+        used.add(ed.heroImage);
+        store.usedHeroImages=[...used];
+      }
 
-    // Fetch remote files
-    const edFile=await CocGitHubPublish.getFile('data/editorial.json');
-    const idxFile=await CocGitHubPublish.getFile('index.html');
-    let archFile=null;
-    try{ archFile=await CocGitHubPublish.getFile('data/archive.json'); }catch(e){ addLog('inf','archive.json fetch: '+e.message); }
-
-    let archive=null;
-    let editorialNewsItem=null;
-    if(prev&&!isOutlineBrief(prev)){
-      editorialNewsItem=previousEditorialAsNewsItem(prev);
-      if(editorialNewsItem&&archFile){
-        try{
-          archive=JSON.parse(archFile.text);
+      const files={};
+      files['data/editorial.json']=JSON.stringify(store,null,2)+'\n';
+      let archive=null;
+      let editorialNewsItem=null;
+      if(prev&&!isOutlineBrief(prev)){
+        editorialNewsItem=previousEditorialAsNewsItem(prev);
+        if(editorialNewsItem){
+          archive=JSON.parse(await read('data/archive.json'));
           if(!Array.isArray(archive)) archive=[];
           const batchId='editorial_'+(editorialNewsItem.publishDate||'');
           archive=archive.filter(b=>String(b.batchId||'')!==batchId);
@@ -2132,43 +2135,31 @@ async function publishEditorialToGitHub(){
             kind:'editorial_archive',
             items:[editorialNewsItem]
           });
-        }catch(e){
-          addLog('er2','archive parse: '+e.message);
-          archive=null;
+          files['data/archive.json']=JSON.stringify(archive,null,2)+'\n';
         }
       }
-    }
 
-    let indexHtml=CocGitHubPublish.injectEmbeddedEditorial(idxFile.text, ed);
-    if(archive&&archive[0]){
-      try{ indexHtml=CocGitHubPublish.injectEmbeddedDataHead(indexHtml, archive.find(b=>String(b.batchId||'').startsWith('auto_'))||archive[0]); }catch(e){}
-    }
+      let indexHtml=CocGitHubPublish.injectEmbeddedEditorial(await read('index.html'), ed);
+      if(archive&&archive[0]){
+        try{ indexHtml=CocGitHubPublish.injectEmbeddedDataHead(indexHtml, archive.find(b=>String(b.batchId||'').startsWith('auto_'))||archive[0]); }catch(e){}
+      }
+      files['index.html']=indexHtml;
 
-    const msg='Editorial publish: '+ed.publishDate+' — '+(ed.title||'').slice(0,60);
-    await CocGitHubPublish.putFile('data/editorial.json', JSON.stringify(store,null,2)+'\n', edFile.sha, msg);
-    if(archive&&archFile){
-      await CocGitHubPublish.putFile('data/archive.json', JSON.stringify(archive,null,2)+'\n', archFile.sha, msg+' (archive previous editorial)');
-    }
-    await CocGitHubPublish.putFile('index.html', indexHtml, idxFile.sha, msg+' (embed)');
+      // Static permalinks e/YYYY-MM-DD.html (SEO + share) — $0
+      const toPage=[ed];
+      if(prev&&!isOutlineBrief(prev)) toPage.push(prev);
+      for(const piece of toPage){
+        if(piece.publishDate) files['e/'+piece.publishDate+'.html']=buildStaticEditorialHtml(piece, piece.publishDate);
+      }
+      built={store,editorialNewsItem};
+      return files;
+    }, msg);
 
-    // Static permalinks e/YYYY-MM-DD.html (SEO + share) — $0
-    const toPage=[ed];
-    if(prev&&!isOutlineBrief(prev)) toPage.push(prev);
-    for(const piece of toPage){
-      const d=piece.publishDate;
-      if(!d) continue;
-      const pagePath='e/'+d+'.html';
-      let sha=null;
-      try{ const f=await CocGitHubPublish.getFile(pagePath); sha=f.sha; }catch(e){ sha=null; }
-      const html=buildStaticEditorialHtml(piece, d);
-      await CocGitHubPublish.putFile(pagePath, html, sha, msg+' (permalink '+d+')');
-    }
-
-    ED=store;
+    ED=built.store;
     localStorage.setItem(EK,JSON.stringify(ED));
     localStorage.setItem('coc_editorial_pub',JSON.stringify(ed));
     document.getElementById('edStatus').value='published';
-    addLog('ok','Published to GitHub · '+ed.publishDate+' · '+(editorialNewsItem?'previous → field signals':'no prior archive'));
+    addLog('ok','Published to GitHub in one commit · '+ed.publishDate+' · '+(built.editorialNewsItem?'previous → field signals':'no prior archive'));
     toast('Published to GitHub — live after Pages deploy (~1 min)','success');
     try {
       await postEditorialToLinkedIn(ed.publishDate, { quiet: true, delayMinutes: 10 });
@@ -2178,7 +2169,7 @@ async function publishEditorialToGitHub(){
   }catch(e){
     addLog('er2','Publish failed: '+e.message);
     toast(e.message||'Publish failed','error');
-    if(/Bad credentials|401|403/i.test(String(e.message||''))){
+    if(e.status===401||e.status===403){
       try{CocGitHubPublish.setToken('');}catch(x){}
       toast('Token rejected — re-try Publish and enter a valid PAT','warning');
     }
