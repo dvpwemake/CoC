@@ -1,25 +1,65 @@
 {
   "published": {
-    "id": "ed_2026-11-30",
-    "publishDate": "2026-11-30",
+    "id": "ed_2026-12-01",
+    "publishDate": "2026-12-01",
     "status": "published",
-    "updatedAt": "2026-12-01T03:41:04.151Z",
-    "title": "Beneath the Surface of Things",
-    "dek": "Hidden signals, enduring craft, and the art of adapting.",
+    "updatedAt": "2026-12-01T22:31:46.798Z",
+    "title": "Between the Algorithm and the Hand",
+    "dek": "Algorithms reach math and orbit, yet human touch endures.",
     "authorName": "Dr. Wallace Lynch",
     "authorTitle": "Editor in Chief",
-    "body": "We tend to trust what sits plainly in front of us, yet today’s dispatches suggest the real story almost always lives one layer down. Consider the scientists who engineered a glossy, automotive-grade coating that refuses to fade, ditching pigment altogether for microscopic silicon spheres inspired by nature. Elsewhere, permanence proves far more fragile: a Vermeer specialist is questioning the authenticity of The Love Letter and The Glass of Wine, reminding us that even centuries of consensus can shift. In Athens, meanwhile, history steps back into view as the Old Acropolis Museum reopens after nearly two decades, hosting a Michael Rakowitz installation that unearths a lesser-known chapter of the site’s past.\n\nOur own bodies run on equally subtle architectures. Neuroscientists have found that gentle-touch skin sensors and spinal Zic2 neurons form a built-in backup system for fine hand dexterity—the quiet choreography behind playing piano or reading Braille. Yet early warning signs can be just as elusive: new Alzheimer’s research suggests the disease may undermine the brain’s ability to adapt to changing rules months before memory fades. Technology is learning to operate below the surface, too. Just as AI helps mathematicians crack the field’s foremost problem, OpenAI has filed a patent application for earbuds designed to enable silent communication with AI.\n\nBetween the cosmic and the domestic, the day’s ledger remains briskly human. NASA’s Northrop Grumman CRS-25 mission has launched fresh science and supplies toward the International Space Station, even as life back on Earth brings Medicare Advantage threats and startling employer healthcare costs. Closer to home, Mary Tsai turns playful wooden stools into glowing objects using stained-glass fruit and vegetable apertures, while Cyber Monday shoppers weigh lingering Black Friday iPad deals against the hands-on ritual of spinning vinyl. Whether in orbit, on canvas, or at our fingertips, meaning rarely stays static; it rewards anyone who looks closer.",
+    "body": "Machine intelligence spent the past week stretching into territories once considered strictly human, and unsettlingly close to home. At a conference in the UK’s Houses of Parliament, mathematician Timothy Gowers weighed what comes next after AI helped crack mathematics’ top problem. In security circles, Anthropic’s new cryptography breakthrough raised questions about defending data against quantum computers before proving far less alarming than initial headlines suggested. Elsewhere, autonomy turned thoroughly practical: Lockheed Martin Ventures backed Proteus Space to accelerate AI-driven spacecraft engineering, while Ottawa warned that unauthorized activity on Canadian public web systems may have been AI-enabled. Even converting a Los Angeles garage has become as much a data exercise as a construction job.\n\nYet the physical world refuses to dissolve into code. Neuroscientists just discovered that gentle-touch skin sensors and spinal Zic2 neurons form a built-in backup system for fine hand dexterity, sustaining the delicate control required to play piano or read Braille. That insistence on tangible presence echoes across today’s cultural dispatches. In Athens, the Old Acropolis Museum has reopened after nearly two decades, hosting a Michael Rakowitz installation that unearths a lesser-known chapter of the site’s past. In London, Courtauld director Mark Hallett notes that understanding human creativity has never felt more urgent as the institution rebuilds its campus to bring art to all. On an intimate scale, Mary Tsai sets stained-glass fruits and vegetables into wooden stools, turning humble furniture into illuminated craft.\n\nBetween those poles sits everyday life, tangled in familiar pressures: employers confronting steep healthcare costs and Medicare Advantage uncertainty, alongside holiday shoppers weighing discounted iPads against the hands-on ritual of vinyl records. Software may soon engineer our satellites and probe our civic networks, yet the experiences we trust most—carved in wood, spun on a turntable, or felt at our fingertips—still demand a body in the room.",
     "paragraphs": [
-      "We tend to trust what sits plainly in front of us, yet today’s dispatches suggest the real story almost always lives one layer down. Consider the scientists who engineered a glossy, automotive-grade coating that refuses to fade, ditching pigment altogether for microscopic silicon spheres inspired by nature. Elsewhere, permanence proves far more fragile: a Vermeer specialist is questioning the authenticity of The Love Letter and The Glass of Wine, reminding us that even centuries of consensus can shift. In Athens, meanwhile, history steps back into view as the Old Acropolis Museum reopens after nearly two decades, hosting a Michael Rakowitz installation that unearths a lesser-known chapter of the site’s past.",
-      "Our own bodies run on equally subtle architectures. Neuroscientists have found that gentle-touch skin sensors and spinal Zic2 neurons form a built-in backup system for fine hand dexterity—the quiet choreography behind playing piano or reading Braille. Yet early warning signs can be just as elusive: new Alzheimer’s research suggests the disease may undermine the brain’s ability to adapt to changing rules months before memory fades. Technology is learning to operate below the surface, too. Just as AI helps mathematicians crack the field’s foremost problem, OpenAI has filed a patent application for earbuds designed to enable silent communication with AI.",
-      "Between the cosmic and the domestic, the day’s ledger remains briskly human. NASA’s Northrop Grumman CRS-25 mission has launched fresh science and supplies toward the International Space Station, even as life back on Earth brings Medicare Advantage threats and startling employer healthcare costs. Closer to home, Mary Tsai turns playful wooden stools into glowing objects using stained-glass fruit and vegetable apertures, while Cyber Monday shoppers weigh lingering Black Friday iPad deals against the hands-on ritual of spinning vinyl. Whether in orbit, on canvas, or at our fingertips, meaning rarely stays static; it rewards anyone who looks closer."
+      "Machine intelligence spent the past week stretching into territories once considered strictly human, and unsettlingly close to home. At a conference in the UK’s Houses of Parliament, mathematician Timothy Gowers weighed what comes next after AI helped crack mathematics’ top problem. In security circles, Anthropic’s new cryptography breakthrough raised questions about defending data against quantum computers before proving far less alarming than initial headlines suggested. Elsewhere, autonomy turned thoroughly practical: Lockheed Martin Ventures backed Proteus Space to accelerate AI-driven spacecraft engineering, while Ottawa warned that unauthorized activity on Canadian public web systems may have been AI-enabled. Even converting a Los Angeles garage has become as much a data exercise as a construction job.",
+      "Yet the physical world refuses to dissolve into code. Neuroscientists just discovered that gentle-touch skin sensors and spinal Zic2 neurons form a built-in backup system for fine hand dexterity, sustaining the delicate control required to play piano or read Braille. That insistence on tangible presence echoes across today’s cultural dispatches. In Athens, the Old Acropolis Museum has reopened after nearly two decades, hosting a Michael Rakowitz installation that unearths a lesser-known chapter of the site’s past. In London, Courtauld director Mark Hallett notes that understanding human creativity has never felt more urgent as the institution rebuilds its campus to bring art to all. On an intimate scale, Mary Tsai sets stained-glass fruits and vegetables into wooden stools, turning humble furniture into illuminated craft.",
+      "Between those poles sits everyday life, tangled in familiar pressures: employers confronting steep healthcare costs and Medicare Advantage uncertainty, alongside holiday shoppers weighing discounted iPads against the hands-on ritual of vinyl records. Software may soon engineer our satellites and probe our civic networks, yet the experiences we trust most—carved in wood, spun on a turntable, or felt at our fingertips—still demand a body in the room."
     ],
-    "wordCount": 306,
-    "heroImage": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/tsai-6.jpg",
-    "heroCredit": "Please Be Seeded: Stained Glass Fruits and Veggies Illuminate Mary Tsai's Wooden Stools",
-    "heroSource": "Colossal",
-    "heroSourceUrl": "https://www.thisiscolossal.com/2026/11/mary-tsai-stained-glass-wooden-stools/",
+    "wordCount": 302,
+    "heroImage": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
+    "heroCredit": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+    "heroSource": "MIT Technology Review",
+    "heroSourceUrl": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
     "headlines": [
+      {
+        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+        "source": "MIT Technology Review",
+        "category": "ai",
+        "sourceUrl": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+        "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of…",
+        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600"
+      },
+      {
+        "title": "‘Understanding artistic production and human creativity has never felt more urgent’: the Courtauld's director on the institution's new campus",
+        "source": "The Art Newspaper",
+        "category": "art",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/01/the-courtaulds-director-on-the-institutions-new-campus",
+        "summary": "As the transformation of the Courtauld’s central London campus begins, we speak to director Mark Hallett about how the new spaces will bring “art to all”",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/f9957ce2fa02c48dd874be5a2020d06a049d9dc1-1924x1597.png?w=140"
+      },
+      {
+        "title": "Canada suspects cyber-attack on public services was AI-enabled",
+        "source": "BBC Technology",
+        "category": "general",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+        "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg"
+      },
+      {
+        "title": "Top Garage Conversion Contractors for Studio City and Greater Los Angeles",
+        "source": "Robotics & Automation News",
+        "category": "robotics",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/01/top-garage-conversion-contractors-for-studio-city-and-greater-los-angeles/107887/",
+        "summary": "Garage conversions in Los Angeles have become as much a data exercise as a construction job. Homeowners in Studio City and across the San Fernando Valley can now compare published project costs and build times, review…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Garage-Conversion-Contractors-7.png"
+      },
+      {
+        "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+        "source": "SpaceNews",
+        "category": "space",
+        "sourceUrl": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+        "summary": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […] The…",
+        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?fit=734%2C1024&ssl=1"
+      },
       {
         "title": "AI has helped crack the No. 1 problem in math. What now?",
         "source": "MIT Technology Review",
@@ -75,52 +115,33 @@
         "sourceUrl": "https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/",
         "summary": "Many of Apple's best iPads are discounted for Black Friday, including $100 off on the latest iPad Mini.",
         "image": "https://media.wired.com/photos/6b013bd535cb0e2956884b15/master/pass/The-Best-Early-Black-Friday-iPad-Deals.jpg"
-      },
-      {
-        "title": "Memory loss may not be the first warning sign of Alzheimer’s",
-        "source": "ScienceDaily",
-        "category": "neuroscience",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
-        "summary": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory. Researchers discovered that animal models struggled with changing rules months before showing signs of memory…",
-        "image": "https://www.sciencedaily.com/images/1920/woman-degenerative-brain-disease.webp"
-      },
-      {
-        "title": "OpenAI files patent application for earbuds that could enable silent communication with AI",
-        "source": "Robotics & Automation News",
-        "category": "robotics",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/11/29/openai-files-patent-application-for-earbuds-that-could-enable-silent-communication-with-ai/107837/",
-        "summary": "OpenAI has filed a patent application for an ear-worn device that could enable users to communicate with artificial intelligence systems without typing or speaking aloud. The technology is designed to detect small…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/11/ai-mock-up-of-openai-earbud.png"
-      },
-      {
-        "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-        "source": "NASA",
-        "category": "space",
-        "sourceUrl": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-        "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency's Northrop Grumman Commercial Resupply Services…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg"
-      },
-      {
-        "title": "Vermeer expert casts doubt on authenticity of two paintings",
-        "source": "The Art Newspaper",
-        "category": "art",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/11/28/vermeer-expert-casts-doubt-on-authenticity-of-two-paintings",
-        "summary": "A specialist on the Dutch Old Master claims that The Love Letter and The Glass of Wine are not by Vermeer",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/99c2f8fd3e16f24a284ce0906698c2e82a565279-608x694.jpg?w=140"
-      },
-      {
-        "title": "Scientists create stunning, non-fading paint without a single pigment",
-        "source": "ScienceDaily",
-        "category": "energy",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
-        "summary": "Researchers have developed a pigment-free coating that delivers the rich, glossy appearance of automotive paint without the problem of fading. Inspired by nature, the technology uses microscopic silicon spheres to…",
-        "image": "https://www.sciencedaily.com/images/1920/glossy-cars.webp"
       }
     ],
-    "publishedAt": "2026-12-01T03:41:04.151Z"
+    "publishedAt": "2026-12-01T22:31:46.798Z"
   },
   "drafts": {},
   "history": [
+    {
+      "id": "ed_2026-12-01",
+      "publishDate": "2026-12-01",
+      "status": "published",
+      "updatedAt": "2026-12-01T22:31:46.798Z",
+      "title": "Between the Algorithm and the Hand",
+      "dek": "Algorithms reach math and orbit, yet human touch endures.",
+      "authorName": "Dr. Wallace Lynch",
+      "authorTitle": "Editor in Chief",
+      "paragraphs": [
+        "Machine intelligence spent the past week stretching into territories once considered strictly human, and unsettlingly close to home. At a conference in the UK’s Houses of Parliament, mathematician Timothy Gowers weighed what comes next after AI helped crack mathematics’ top problem. In security circles, Anthropic’s new cryptography breakthrough raised questions about defending data against quantum computers before proving far less alarming than initial headlines suggested. Elsewhere, autonomy turned thoroughly practical: Lockheed Martin Ventures backed Proteus Space to accelerate AI-driven spacecraft engineering, while Ottawa warned that unauthorized activity on Canadian public web systems may have been AI-enabled. Even converting a Los Angeles garage has become as much a data exercise as a construction job.",
+        "Yet the physical world refuses to dissolve into code. Neuroscientists just discovered that gentle-touch skin sensors and spinal Zic2 neurons form a built-in backup system for fine hand dexterity, sustaining the delicate control required to play piano or read Braille. That insistence on tangible presence echoes across today’s cultural dispatches. In Athens, the Old Acropolis Museum has reopened after nearly two decades, hosting a Michael Rakowitz installation that unearths a lesser-known chapter of the site’s past. In London, Courtauld director Mark Hallett notes that understanding human creativity has never felt more urgent as the institution rebuilds its campus to bring art to all. On an intimate scale, Mary Tsai sets stained-glass fruits and vegetables into wooden stools, turning humble furniture into illuminated craft.",
+        "Between those poles sits everyday life, tangled in familiar pressures: employers confronting steep healthcare costs and Medicare Advantage uncertainty, alongside holiday shoppers weighing discounted iPads against the hands-on ritual of vinyl records. Software may soon engineer our satellites and probe our civic networks, yet the experiences we trust most—carved in wood, spun on a turntable, or felt at our fingertips—still demand a body in the room."
+      ],
+      "wordCount": 302,
+      "heroImage": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
+      "heroCredit": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "heroSource": "MIT Technology Review",
+      "heroSourceUrl": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "publishedAt": "2026-12-01T22:31:46.798Z"
+    },
     {
       "id": "ed_2026-11-30",
       "publishDate": "2026-11-30",
@@ -1433,32 +1454,6 @@
       "heroSource": "Ars Technica",
       "heroSourceUrl": "https://arstechnica.com/cars/2026/08/the-bentley-supersports-a-stripped-out-engineers-indulgence/",
       "publishedAt": "2026-09-01T04:05:06.337Z"
-    },
-    {
-      "id": "ed_2026-08-31",
-      "publishDate": "2026-08-31",
-      "status": "published",
-      "updatedAt": "2026-08-31T06:58:25.079Z",
-      "title": "The ticket was enough",
-      "dek": "Two men paid to enter a Vienna hall. A painter of faces died in Jerusalem. A leak named games that never opened.",
-      "authorName": "Dr. Wallace Lynch",
-      "authorTitle": "Editor in Chief",
-      "paragraphs": [
-        "Two men bought tickets to the Museum of Applied Arts in Vienna. They were not masked. They walked into a Van Cleef and Arpels show, broke a glass case with a hammer, and took a platinum necklace of more than 200 carats. Queen Nazli of Egypt wore it in 1939, at her daughter's wedding. The men left on foot. Police still hunt them.",
-        "Sliman Mansour died in Jerusalem, at 79, after a long illness. For decades he painted faces and land in Palestine. The paintings stay. The hand is gone.",
-        "A 12TB Steam dump spilled more than a decade of PC games that did not ship. Cut rooms from Portal 2. Hints of Half-Life 2: Episode 3. The unused maps are public now.",
-        "IBM and the University of Chicago ran a quantum job on 70 encoded qubits. The machine finished in about 15 minutes. Ordinary computers, the paper says, could not keep up in practice. Near Barstow, NASA cut a ribbon on Deep Space Station 23, a new Goldstone dish.",
-        "In Somerville, adults 40 and older took a switching test after a month with a HEPA purifier at home. They were about 12 percent faster than after a sham filter. The paper reports a number. It does not tell a household what to buy.",
-        "The FDA cleared Mimrylo, from Takeda and Protagonist, for a rare blood cancer. Juul won clearance for an updated vape with optional age checks. After AstraZeneca's Wainua trial failed, Alnylam stood by its own heart drugs.",
-        "Someone ripped old CDs and found Professor Murder Rides the Subway, a short dance punk EP that still hits. IEEE posted Microduck, a small robot, in the Friday reel.",
-        "A ticket gets you in. A leak names what never opened. A painting keeps a face after the painter is gone."
-      ],
-      "wordCount": 300,
-      "heroImage": "https://spectrum.ieee.org/media-library/colorful-desk-robots-posed-among-books-beside-an-open-laptop-in-an-office.png?id=67687638&width=980",
-      "heroCredit": "Video Friday: Meet Microduck",
-      "heroSource": "IEEE Spectrum",
-      "heroSourceUrl": "https://spectrum.ieee.org/video-friday-microduck-robot",
-      "publishedAt": "2026-08-31T06:58:25.079Z"
     }
   ],
   "usedHeroImages": [
@@ -1741,6 +1736,7 @@
     "https://www.nasa.gov/wp-content/uploads/2026/11/cas-a-webb-miri.png",
     "https://cdn.sanity.io/images/cxgd3urn/production/4f559b5b633ba45818caef72e453723cef0c5602-2048x1536.jpg?w=140",
     "https://cdn.sanity.io/images/cxgd3urn/production/99c2f8fd3e16f24a284ce0906698c2e82a565279-608x694.jpg?w=140",
-    "https://www.thisiscolossal.com/wp-content/uploads/2026/11/tsai-6.jpg"
+    "https://www.thisiscolossal.com/wp-content/uploads/2026/11/tsai-6.jpg",
+    "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600"
   ]
 }
