@@ -1,21 +1,62 @@
 [
   {
-    "batchId": "editorial_2026-11-28",
-    "scannedAt": "2026-11-28T19:39:35.463Z",
-    "kind": "editorial_archive",
+    "batchId": "auto_2026-12-01T12-26",
+    "scannedAt": "2026-12-01T12:26:28.785Z",
     "items": [
       {
-        "id": "editorial_2026-11-28",
-        "rank": 0,
-        "title": "Pigments, Pills, and Orbital Power",
-        "category": "editorial",
-        "summary": "From Vermeer doubts to psilocybin speed, surface appearances rarely tell the whole story.",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/99c2f8fd3e16f24a284ce0906698c2e82a565279-608x694.jpg?w=140",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-11-28.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-11-28",
-        "authorName": "Dr. Wallace Lynch"
+        "id": "auto_2026-12-01T12-26_1",
+        "rank": 1,
+        "title": "Canada suspects cyber-attack on public services was AI-enabled",
+        "category": "general",
+        "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg",
+        "source": "BBC Technology",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-01T12-26_2",
+        "rank": 2,
+        "title": "‘Understanding artistic production and human creativity has never felt more urgent’: the Courtauld's director on the institution's new campus",
+        "category": "art",
+        "summary": "As the transformation of the Courtauld’s central London campus begins, we speak to director Mark Hallett about how the new spaces will bring “art to all”",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/f9957ce2fa02c48dd874be5a2020d06a049d9dc1-1924x1597.png?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/01/the-courtaulds-director-on-the-institutions-new-campus",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-01T12-26_3",
+        "rank": 3,
+        "title": "Top Garage Conversion Contractors for Studio City and Greater Los Angeles",
+        "category": "robotics",
+        "summary": "Garage conversions in Los Angeles have become as much a data exercise as a construction job. Homeowners in Studio City and across the San Fernando Valley can now compare published project costs and build times, review…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Garage-Conversion-Contractors-7.png",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/01/top-garage-conversion-contractors-for-studio-city-and-greater-los-angeles/107887/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-01T12-26_4",
+        "rank": 4,
+        "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+        "category": "space",
+        "summary": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […] The…",
+        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?fit=734%2C1024&ssl=1",
+        "source": "SpaceNews",
+        "sourceUrl": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-01T12-26_5",
+        "rank": 5,
+        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+        "category": "ai",
+        "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of…",
+        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
+        "source": "MIT Technology Review",
+        "sourceUrl": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+        "fromX": false
       }
     ]
   },
@@ -138,6 +179,26 @@
         "source": "The Art Newspaper",
         "sourceUrl": "https://www.theartnewspaper.com/2026/11/27/after-nearly-two-decades-the-old-acropolis-museum-in-athens-re-opens",
         "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "editorial_2026-11-28",
+    "scannedAt": "2026-11-28T19:39:35.463Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-11-28",
+        "rank": 0,
+        "title": "Pigments, Pills, and Orbital Power",
+        "category": "editorial",
+        "summary": "From Vermeer doubts to psilocybin speed, surface appearances rarely tell the whole story.",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/99c2f8fd3e16f24a284ce0906698c2e82a565279-608x694.jpg?w=140",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-11-28.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-11-28",
+        "authorName": "Dr. Wallace Lynch"
       }
     ]
   },
