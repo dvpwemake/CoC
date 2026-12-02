@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-02T13-18",
+    "scannedAt": "2026-12-02T13:18:07.219Z",
+    "items": [
+      {
+        "id": "auto_2026-12-02T13-18_1",
+        "rank": 1,
+        "title": "Universal Credit back online six days after cyber attack hit DWP",
+        "category": "general",
+        "summary": "Millions of people lost access to online services following the cyber attack.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43d2/live/29920480-ee47-11f1-99a1-253766e7ad8b.jpg",
+        "source": "BBC Technology",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-02T13-18_2",
+        "rank": 2,
+        "title": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
+        "category": "biotech",
+        "summary": "A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/05/GettyImages-937109298-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-02T13-18_3",
+        "rank": 3,
+        "title": "Top AI Tools for Building and Optimizing Ecommerce Landing Pages in 2027",
+        "category": "robotics",
+        "summary": "Ecommerce landing pages have to do more than look polished. They need to communicate an offer clearly, work smoothly across devices, connect with the rest of the ecommerce stack, and give teams enough flexibility to…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/AI-Tools-for-Ecommerce-1.png",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/02/top-ai-tools-for-building-and-optimizing-ecommerce-landing-pages-in-2027/107923/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-02T13-18_4",
+        "rank": 4,
+        "title": "Souper result: Meissonnier silver tureen sells for record £12.1m",
+        "category": "art",
+        "summary": "The 18th century French Rococo masterpiece sold at Christie's yesterday from the Blaquier-Arrieta collection, becoming the most expensive piece of silver ever sold at auction",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/258c18f84aac3bdffe4dc4bb8c2a224c988a449e-4000x3081.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/02/souper-result-meissonnier-silver-tureen-sells-for-record-£121m",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-02T13-18_5",
+        "rank": 5,
+        "title": "These AI tools could help get clean power onto the grid faster",
+        "category": "energy",
+        "summary": "Sluggish interconnection queues may be the single biggest barrier to bringing clean energy onto the U.S. power grid. AI tools could help pick up the pace. In the past few months, a major grid operator and a large…",
+        "image": "https://img.canarymedia.com/content/uploads/West-Palm-Beach-power-lines_GettyImages-2153308849.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=45e24d9d1e74a877cea2378e6e52c09c",
+        "source": "Canary Media",
+        "sourceUrl": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-01T12-26",
     "scannedAt": "2026-12-01T12:26:28.785Z",
     "items": [
@@ -57,6 +118,26 @@
         "source": "MIT Technology Review",
         "sourceUrl": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
         "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "editorial_2026-11-30",
+    "scannedAt": "2026-12-01T03:41:04.151Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-11-30",
+        "rank": 0,
+        "title": "Beneath the Surface of Things",
+        "category": "editorial",
+        "summary": "Hidden signals, enduring craft, and the art of adapting.",
+        "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/tsai-6.jpg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-11-30.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-11-30",
+        "authorName": "Dr. Wallace Lynch"
       }
     ]
   },
@@ -3241,128 +3322,6 @@
         "isEditorialArchive": true,
         "publishDate": "2026-10-18",
         "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-10-17T21-47",
-    "scannedAt": "2026-10-17T21:47:32.561Z",
-    "items": [
-      {
-        "id": "auto_2026-10-17T21-47_1",
-        "rank": 1,
-        "title": "No further action against government adviser's wife over Palestine Action post, police say",
-        "category": "general",
-        "summary": "Sarah Helm, who is married to Jonathan Powell, was responding to a discussion about the author Sally Rooney.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a4d/live/defb13e0-ca5a-11f1-852c-2b93a8fc4799.jpg",
-        "source": "BBC Technology",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cv8ez40yz950o?at_medium=RSS&at_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-17T21-47_2",
-        "rank": 2,
-        "title": "NASA’s Roman Space Telescope exceeds expectations by nearly 30%",
-        "category": "space",
-        "summary": "NASA’s Nancy Grace Roman Space Telescope has exceeded expectations after engineers made incredibly tiny adjustments to sharpen its view of the universe. By moving a mirror just one-sixteenth the width of a human hair,…",
-        "image": "https://www.sciencedaily.com/images/1920/nasa-roman-space-telescope-observes-cosmos.webp",
-        "source": "ScienceDaily",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/10/261016070630.htm",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-17T21-47_3",
-        "rank": 3,
-        "title": "Brain cells meant to protect us may be fueling cognitive decline",
-        "category": "neuroscience",
-        "summary": "Scientists have uncovered a surprising cause of age-related cognitive decline involving brain cells previously thought to be entirely beneficial. As these cells become dysfunctional, they can produce abnormal amounts of…",
-        "image": "https://www.sciencedaily.com/images/1920/multiple-sclerosis-nerve-disorder-and-damaged-myelin.webp",
-        "source": "ScienceDaily",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/10/261015073222.htm",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-17T21-47_4",
-        "rank": 4,
-        "title": "New Abu Dhabi cultural district announced ahead of the emirate’s inaugural Frieze fair",
-        "category": "art",
-        "summary": "The area, called Noma, will be near the site of the first Frieze Abu Dhabi, which launches next month in the Saadiyat Cultural District",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/79242ba09c5245d7dd88ad67e95de8c91f05aaa9-3543x1993.jpg?w=140",
-        "source": "The Art Newspaper",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/10/16/new-abu-dhabi-cultural-district-announced-ahead-of-inaugural-frieze-fair",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-17T21-47_5",
-        "rank": 5,
-        "title": "How Personal Injury Lawyers Can Automate Medical Chronologies: 6 Best AI Tools in 2026",
-        "category": "robotics",
-        "summary": "Personal injury lawyers can automate medical chronologies by using AI to extract treatment dates, providers, diagnoses, and procedures from medical records, then organize those details into a timeline linked to the…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/personal-injury-lawyers-software.png",
-        "source": "Robotics & Automation News",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/10/16/how-personal-injury-lawyers-can-automate-medical-chronologies-6-best-ai-tools-in-2026/106007/",
-        "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-10-16T22-14",
-    "scannedAt": "2026-10-16T22:14:46.119Z",
-    "items": [
-      {
-        "id": "auto_2026-10-16T22-14_1",
-        "rank": 1,
-        "title": "Staff strike at Goldsmiths art school is now the longest in UK university history",
-        "category": "art",
-        "summary": "Students say they are not receiving marks or feedback, as dispute over the institution's restructuring programme has dragged on for 130 days",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/59fd0d7752aaabfd0d9b65a2bace3a1119253113-1197x838.jpg?w=140",
-        "source": "The Art Newspaper",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/10/16/staff-strike-at-goldsmiths-art-school-is-now-the-longest-in-uk-university-history",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-16T22-14_2",
-        "rank": 2,
-        "title": "Resetting Interneuron Timing Rescues Memory in Alzheimer’s",
-        "category": "neuroscience",
-        "summary": "Researchers discover how interneurons take turns to create gamma brain waves, and how restoring Nav1.1 reverses Alzheimer's memory loss.",
-        "image": "https://neurosciencenews.com/files/2026/10/interneurons-alzheimers-neuroscience-1155x770.jpg",
-        "source": "Neuroscience News",
-        "sourceUrl": "https://neurosciencenews.com/resetting-interneuron-alzheimers-memory-31317/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-16T22-14_3",
-        "rank": 3,
-        "title": "The Leap Second Is No More",
-        "category": "general",
-        "summary": "The metric might not mean much to laypeople, but leap seconds have been a source of contention in the timekeeping community for years. Now, they’re dead.",
-        "image": "https://media.wired.com/photos/6ad26223a56495c621c70456/master/pass/Science_PourOneOutfortheLeapSecond-ezgif.com-video-to-gif-converter.gif",
-        "source": "WIRED",
-        "sourceUrl": "https://www.wired.com/story/leap-second-is-abolished-bipm-says/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-16T22-14_4",
-        "rank": 4,
-        "title": "NASA Names Stephen Cash Marshall Space Flight Center Director",
-        "category": "space",
-        "summary": "NASA Administrator Jared Isaacman has named Stephen Cash director of the agency’s Marshall Space Flight Center in Huntsville, Alabama, effective Monday, Oct. 19. Cash, a veteran NASA engineer and aerospace executive,…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/10/steve-cash-photo.jpg",
-        "source": "NASA",
-        "sourceUrl": "https://www.nasa.gov/news-release/nasa-names-stephen-cash-marshall-space-flight-center-director/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-16T22-14_5",
-        "rank": 5,
-        "title": "Why MVP App Development is the Smartest First Move",
-        "category": "robotics",
-        "summary": "Great digital products rarely arrive fully formed. For startups, product teams, and established companies testing a new concept, custom MVP app development services can turn a promising idea into a working product…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/software-development-1.jpg",
-        "source": "Robotics & Automation News",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/10/16/why-mvp-app-development-is-the-smartest-first-move/106011/",
-        "fromX": false
       }
     ]
   }

@@ -1,5 +1,127 @@
 [
   {
+    "batchId": "auto_2026-09-05T21-44",
+    "scannedAt": "2026-09-05T21:44:20.239Z",
+    "items": [
+      {
+        "id": "auto_2026-09-05T21-44_1",
+        "rank": 1,
+        "title": "Explore the globe in field recordings",
+        "category": "general",
+        "summary": "I love field recordings. I love making them. I love them when they're incorporated into my ambient music. They're great background noise for working or sleeping. But they're also great for active listening, focusing in…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/Screenshot-2026-09-05-at-5.23.38-PM.png?quality=90&strip=all&crop=0%2C1.5344138631358%2C100%2C96.931172273728&w=1200",
+        "source": "The Verge",
+        "sourceUrl": "https://www.theverge.com/tech/990873/earth-garden-globe-field-recordings",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-05T21-44_2",
+        "rank": 2,
+        "title": "Cyborg Roaches Can Stab You With Needles",
+        "category": "robotics",
+        "summary": "Imagine you are trapped under rubble after an earthquake and you see an electronics-covered cockroach with a spring-loaded needle on its back scuttling toward you. Although the sight might be unnerving, to say the…",
+        "image": "https://spectrum.ieee.org/media-library/large-brown-cockroach-fitted-with-an-electronic-device-and-wires-on-its-back.jpg?id=67724302&width=980",
+        "source": "IEEE Spectrum",
+        "sourceUrl": "https://spectrum.ieee.org/cyborg-rescue-roach",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-05T21-44_3",
+        "rank": 3,
+        "title": "Long-Awaited Lucas Museum Receives Mixed Reviews Ahead of Opening",
+        "category": "art",
+        "summary": "Los Angeles's Lucas Museum of Narrative Art opened to the press earlier this week, and the resulting opinions are sharply divided. Founded by Star Wars creator George Lucas and his wife, investor Mellody Hobson, and…",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/09/GettyImages-2293233681.jpg?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/lucas-museum-receives-mixed-reviews-ahead-of-opening-1234758846/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-05T21-44_4",
+        "rank": 4,
+        "title": "NASA Hosts Virtual Artemis Webinar for Blind, Low-Vision Community",
+        "category": "space",
+        "summary": "NASA will host a virtual webinar at 2 p.m. EDT on Friday, Oct. 2, titled “The RS-25 Engine and the Future of Artemis Missions: An Accessible Webinar for the Blind and Low-Vision Community.” This webinar is open to the…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/09/blindlowvision.jpg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/general/nasa-hosts-virtual-artemis-webinar-for-blind-low-vision-community/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-05T21-44_5",
+        "rank": 5,
+        "title": "STAT+: Top Boston hospitals clash over Medicare Advantage network after split",
+        "category": "biotech",
+        "summary": "First, Mass General Brigham split with Dana-Farber. Now its Medicare Advantage plan is dropping the cancer hospital.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/09/CEASOAV62YN32HCQ3PQMDZCAIE-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/09/04/mass-general-brigham-medicare-advantage-network-cancer-treatment-dana-farber/?utm_campaign=rss",
+        "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "auto_2026-09-04T21-53",
+    "scannedAt": "2026-09-04T21:53:05.640Z",
+    "items": [
+      {
+        "id": "auto_2026-09-04T21-53_1",
+        "rank": 1,
+        "title": "Audacity 4 is a complete revamp of the ‘world’s most popular’ audio editor",
+        "category": "general",
+        "summary": "Audacity 4 has been in the works for some time, and had its own mini controversy last year when an unfortunate redesigned logo started making the rounds. The final version of the new icon isn't nearly as bad as the…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/Audacity-4.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+        "source": "The Verge",
+        "sourceUrl": "https://www.theverge.com/tech/990658/audacity-4-update-audio-editing",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-04T21-53_2",
+        "rank": 2,
+        "title": "Geles Cabrera, the pioneering Mexican sculptor, has died, aged 100",
+        "category": "art",
+        "summary": "Through her sinuous approach to the human figure, Cabrera forged a distinctive sculptural language and challenged conventions",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/a785817dbcb8959225a17ebfbe025877af450722-2000x3041.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/09/04/geles-cabrera-mexican-sculptor-obituary",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-04T21-53_3",
+        "rank": 3,
+        "title": "STAT+: Novartis’ experimental cardiovascular drug fails a pivotal study",
+        "category": "biotech",
+        "summary": "A closely watched cardiovascular drug from Novartis failed in a pivotal study, the company said Friday, a major blow to the firm.",
+        "image": "https://www.statnews.com/wp-content/uploads/2018/10/STAT_Novartis02-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/09/04/novartis-therapy-pelacarsen-fails-cardiovascular-trial/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-04T21-53_4",
+        "rank": 4,
+        "title": "NASA Ames Fire Department Aircraft Firefighting Training",
+        "category": "space",
+        "summary": "The fire department at NASA’s Ames Research Center in California’s Silicon Valley will perform training on the Moffett Federal Airfield beginning Tuesday, Sept. 8 through Friday, Sept. 11. The training will involve the…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/news-release/nasa-ames-fire-department-aircraft-firefighting-training/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-04T21-53_5",
+        "rank": 5,
+        "title": "Stanford scientists discover a seafood that can reverse signs of aging",
+        "category": "neuroscience",
+        "summary": "A substance found in edible sea squirts appeared to reverse several signs of aging in older mice. Plasmalogen supplements improved memory and learning, strengthened connections between brain cells, reduced inflammation,…",
+        "image": "https://www.sciencedaily.com/images/1920/longevity-anti-aging-beauty-skincare.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/09/260902234518.htm",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-09-03T21-57",
     "scannedAt": "2026-09-03T21:57:01.114Z",
     "items": [
@@ -2995,87 +3117,6 @@
         "source": "Robotics & Automation News",
         "sourceUrl": "https://roboticsandautomationnews.com/2026/07/27/what-problems-can-raspberry-pi-solve-for-businesses-using-multiple-displays/103641/",
         "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-07-26T20-42",
-    "scannedAt": "2026-07-26T20:42:29.589Z",
-    "items": [
-      {
-        "id": "auto_2026-07-26T20-42_1",
-        "rank": 1,
-        "title": "Restricted Eating Windows Aid Cognitive Function",
-        "category": "neuroscience",
-        "summary": "Restricting daily eating to an 8 to 9 hour window yields cognitive improvements in spatial planning and problem-solving for older, overweight women beyond the benefits of caloric reduction alone.",
-        "image": "https://neurosciencenews.com/files/2026/07/restricted-eating-cognition-neuroscience-1155x770.jpg",
-        "source": "Neuroscience News",
-        "sourceUrl": "https://neurosciencenews.com/restricted-eating-cognition-aging-31130/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-26T20-42_2",
-        "rank": 2,
-        "title": "Optical Tech Would Update a Robot’s AI on the Fly",
-        "category": "robotics",
-        "summary": "Atop a lab bench, Cornell Tech postdoctoral researcher Yifan He positions the lens of an optical receiver almost a meter away from an LED emitting a beam of red light. The computer monitor attached to the receiver takes…",
-        "image": "https://spectrum.ieee.org/media-library/an-asian-man-positions-the-lens-of-an-optical-receiver-a-meter-away-from-a-beam-of-led-light-in-a-lab.jpg?id=67530602&width=980",
-        "source": "IEEE Spectrum",
-        "sourceUrl": "https://spectrum.ieee.org/ai-in-robotics",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-26T20-42_3",
-        "rank": 3,
-        "title": "NASA and ESA facilities avoid major damage from wildfires in Spain",
-        "category": "space",
-        "summary": "Key ground stations in Spain operated by NASA and the European Space Agency have avoided serious damage from major wildfires in the country. The post NASA and ESA facilities avoid major damage from wildfires in Spain…",
-        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/07/dsn-madrid-fire.jpeg?fit=1024%2C576&ssl=1",
-        "source": "SpaceNews",
-        "sourceUrl": "https://spacenews.com/nasa-and-esa-facilities-avoid-major-damage-from-wildfires-in-spain/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-26T20-42_4",
-        "rank": 4,
-        "title": "Christopher Nolan, David Hockney, Luis Manuel Otero Alcántara",
-        "category": "art",
-        "summary": "A political prisoner is freed, a Homerist reviews Nolan’s “The Odyssey,” and do we have to pretend to like David Hockney’s iPad paintings?",
-        "image": "",
-        "source": "Hyperallergic",
-        "sourceUrl": "https://hyperallergic.com/christopher-nolan-david-hockney-luis-manuel-otero-alcantara/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-26T20-42_5",
-        "rank": 5,
-        "title": "Gemini 3.6 Flash and 3.5 Flash-Lite now available through official API for developers and AI agents",
-        "category": "ai",
-        "summary": "Model ecosystem expansion: Gemini 3.6 Flash and Gemini 3.5 Flash-Lite via official API access.",
-        "image": "https://pbs.twimg.com/media/HN1SnDCWEAA2hmA.jpg",
-        "source": "X · @web3l0var",
-        "sourceUrl": "https://x.com/web3l0var/status/2079909448219271368",
-        "fromX": true
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-07-26",
-    "scannedAt": "2026-07-26T15:02:31.678Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-07-26",
-        "rank": 0,
-        "title": "What Tips: Convergence of biological threshold and civic near-miss",
-        "category": "editorial",
-        "summary": "Thresholds in the brain, on the fire line, and in the public room.",
-        "image": "https://images-assets.nasa.gov/image/PIA01492/PIA01492~medium.jpg",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-07-26.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-07-26",
-        "authorName": "Dr. Wallace Lynch"
       }
     ]
   }
