@@ -3,7 +3,7 @@
     "id": "ed_2026-12-03",
     "publishDate": "2026-12-03",
     "status": "published",
-    "updatedAt": "2026-12-03T21:40:52.891Z",
+    "updatedAt": "2026-12-03T21:41:45.136Z",
     "title": "From the Feed to the Heat Shield",
     "dek": "AI enters hospitals and bodies while human craft reunites.",
     "authorName": "Dr. Wallace Lynch",
@@ -15,10 +15,10 @@
       "That enduring weight of human mastery resonates across today’s art world. In Florence, Paolo Uccello’s monumental battle triptych has been reunited after 200 years for an exhibition exploring Medici court power. At Christie’s, an eighteenth-century Meissonnier French Rococo silver tureen sold for a record £12.1 million. As London’s Courtauld transforms its campus to bring art to all, director Mark Hallett notes that understanding human creativity has never felt more urgent. When machines generate nearly half a social feed and learn to walk on two legs, what endures is still forged by human care under pressure."
     ],
     "wordCount": 292,
-    "heroImage": "https://cdn.sanity.io/images/cxgd3urn/production/7706cfc83fc34e0a703483a2f3dd9e7506ac3fba-11305x6351.jpg?w=140",
-    "heroCredit": "Paolo Uccello’s monumental battle triptych reunited for first time in 200 years in Florence",
-    "heroSource": "The Art Newspaper",
-    "heroSourceUrl": "https://www.theartnewspaper.com/2026/12/03/paolo-uccellos-monumental-battle-triptych-reunited-for-first-time-in-200-years-in-florence",
+    "heroImage": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg",
+    "heroCredit": "I Am Artemis: Patricia Ortiz",
+    "heroSource": "NASA",
+    "heroSourceUrl": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
     "headlines": [
       {
         "title": "Paolo Uccello’s monumental battle triptych reunited for first time in 200 years in Florence",
@@ -117,7 +117,7 @@
         "image": "https://cdn.sanity.io/images/cxgd3urn/production/f9957ce2fa02c48dd874be5a2020d06a049d9dc1-1924x1597.png?w=140"
       }
     ],
-    "publishedAt": "2026-12-03T21:40:52.891Z"
+    "publishedAt": "2026-12-03T21:41:45.136Z"
   },
   "drafts": {},
   "history": [
@@ -125,7 +125,7 @@
       "id": "ed_2026-12-03",
       "publishDate": "2026-12-03",
       "status": "published",
-      "updatedAt": "2026-12-03T21:40:52.891Z",
+      "updatedAt": "2026-12-03T21:41:45.136Z",
       "title": "From the Feed to the Heat Shield",
       "dek": "AI enters hospitals and bodies while human craft reunites.",
       "authorName": "Dr. Wallace Lynch",
@@ -136,11 +136,11 @@
         "That enduring weight of human mastery resonates across today’s art world. In Florence, Paolo Uccello’s monumental battle triptych has been reunited after 200 years for an exhibition exploring Medici court power. At Christie’s, an eighteenth-century Meissonnier French Rococo silver tureen sold for a record £12.1 million. As London’s Courtauld transforms its campus to bring art to all, director Mark Hallett notes that understanding human creativity has never felt more urgent. When machines generate nearly half a social feed and learn to walk on two legs, what endures is still forged by human care under pressure."
       ],
       "wordCount": 292,
-      "heroImage": "https://cdn.sanity.io/images/cxgd3urn/production/7706cfc83fc34e0a703483a2f3dd9e7506ac3fba-11305x6351.jpg?w=140",
-      "heroCredit": "Paolo Uccello’s monumental battle triptych reunited for first time in 200 years in Florence",
-      "heroSource": "The Art Newspaper",
-      "heroSourceUrl": "https://www.theartnewspaper.com/2026/12/03/paolo-uccellos-monumental-battle-triptych-reunited-for-first-time-in-200-years-in-florence",
-      "publishedAt": "2026-12-03T21:40:52.891Z"
+      "heroImage": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg",
+      "heroCredit": "I Am Artemis: Patricia Ortiz",
+      "heroSource": "NASA",
+      "heroSourceUrl": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+      "publishedAt": "2026-12-03T21:41:45.136Z"
     },
     {
       "id": "ed_2026-12-02",
@@ -1731,6 +1731,7 @@
     "https://www.thisiscolossal.com/wp-content/uploads/2026/11/tsai-6.jpg",
     "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
     "https://www.statnews.com/wp-content/uploads/2026/05/GettyImages-937109298-1024x576.jpg",
-    "https://cdn.sanity.io/images/cxgd3urn/production/7706cfc83fc34e0a703483a2f3dd9e7506ac3fba-11305x6351.jpg?w=140"
+    "https://cdn.sanity.io/images/cxgd3urn/production/7706cfc83fc34e0a703483a2f3dd9e7506ac3fba-11305x6351.jpg?w=140",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg"
   ]
 }
