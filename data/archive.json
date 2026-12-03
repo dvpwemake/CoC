@@ -1,21 +1,62 @@
 [
   {
-    "batchId": "editorial_2026-12-01",
-    "scannedAt": "2026-12-01T22:31:46.798Z",
-    "kind": "editorial_archive",
+    "batchId": "auto_2026-12-03T17-33",
+    "scannedAt": "2026-12-03T17:33:33.703Z",
     "items": [
       {
-        "id": "editorial_2026-12-01",
-        "rank": 0,
-        "title": "Between the Algorithm and the Hand",
-        "category": "editorial",
-        "summary": "Algorithms reach math and orbit, yet human touch endures.",
-        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-01.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-12-01",
-        "authorName": "Dr. Wallace Lynch"
+        "id": "auto_2026-12-03T17-33_1",
+        "rank": 1,
+        "title": "LinkedIn still has a ton of AI posts",
+        "category": "general",
+        "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg.…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+        "source": "The Verge",
+        "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-03T17-33_2",
+        "rank": 2,
+        "title": "LG to unveil bipedal humanoid robot CLOiD at CES 2027",
+        "category": "robotics",
+        "summary": "LG Electronics is set to unveil a bipedal version of its CLOiD humanoid robot at CES 2027 in Las Vegas, as the South Korean electronics giant expands its ambitions in robotics and physical artificial intelligence. The…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/LG-Electronics-CLOi-1.jpg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/03/lg-to-unveil-bipedal-humanoid-robot-cloid-at-ces-2027/107985/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-03T17-33_3",
+        "rank": 3,
+        "title": "Paolo Uccello’s monumental battle triptych reunited for first time in 200 years in Florence",
+        "category": "art",
+        "summary": "The three panels have been brought together for an exhibition exploring the power of the Medici court",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/7706cfc83fc34e0a703483a2f3dd9e7506ac3fba-11305x6351.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/03/paolo-uccellos-monumental-battle-triptych-reunited-for-first-time-in-200-years-in-florence",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-03T17-33_4",
+        "rank": 4,
+        "title": "I Am Artemis: Patricia Ortiz",
+        "category": "space",
+        "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-03T17-33_5",
+        "rank": 5,
+        "title": "STAT+: Hospital use of generative AI explodes, data show",
+        "category": "biotech",
+        "summary": "In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update",
+        "image": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss",
+        "fromX": false
       }
     ]
   },
@@ -77,6 +118,26 @@
         "source": "Canary Media",
         "sourceUrl": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
         "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "editorial_2026-12-01",
+    "scannedAt": "2026-12-01T22:31:46.798Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-01",
+        "rank": 0,
+        "title": "Between the Algorithm and the Hand",
+        "category": "editorial",
+        "summary": "Algorithms reach math and orbit, yet human touch endures.",
+        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-01.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-01",
+        "authorName": "Dr. Wallace Lynch"
       }
     ]
   },
