@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-12-03",
+    "scannedAt": "2026-12-03T21:41:45.136Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-03",
+        "rank": 0,
+        "title": "From the Feed to the Heat Shield",
+        "category": "editorial",
+        "summary": "AI enters hospitals and bodies while human craft reunites.",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-03.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-03",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-04T19-56",
     "scannedAt": "2026-12-04T19:56:23.318Z",
     "items": [
