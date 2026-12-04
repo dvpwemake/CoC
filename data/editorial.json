@@ -119,7 +119,187 @@
     ],
     "publishedAt": "2026-12-03T21:41:45.136Z"
   },
-  "drafts": {},
+  "drafts": {
+    "2026-12-04": {
+      "id": "ed_2026-12-04",
+      "publishDate": "2026-12-04",
+      "status": "draft",
+      "draftKind": "outline",
+      "createdAt": "2026-12-04T01:54:05.684Z",
+      "updatedAt": "2026-12-04T01:54:05.684Z",
+      "title": "Editorial brief — 2026-12-04",
+      "dek": "Outline of selected article titles and key points for admin to write the final editorial.",
+      "body": "EDITORIAL BRIEF (outline only — not for publication as-is)\nPublish date: 2026-12-04\nInstruction: Use the titles and key points below to write the final ~300-word CoC editorial. Replace this entire brief with your finished prose before publishing. Do NOT apply any AI watermark.\n\n— Selected articles of the day (12) —\n\n1. [Art] Paolo Uccello’s monumental battle triptych reunited for first time in 200 years in Florence\n   Source: The Art Newspaper\n   URL: https://www.theartnewspaper.com/2026/12/03/paolo-uccellos-monumental-battle-triptych-reunited-for-first-time-in-200-years-in-florence\n   Key points:\n   • The three panels have been brought together for an exhibition exploring the power of the Medici court\n\n2. [Biotech] STAT+: Hospital use of generative AI explodes, data show\n   Source: STAT News\n   URL: https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss\n   Key points:\n   • In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update\n\n3. [General] LinkedIn still has a ton of AI posts\n   Source: The Verge\n   URL: https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase\n   Key points:\n   • The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg.…\n\n4. [Robotics] LG to unveil bipedal humanoid robot CLOiD at CES 2027\n   Source: Robotics & Automation News\n   URL: https://roboticsandautomationnews.com/2026/12/03/lg-to-unveil-bipedal-humanoid-robot-cloid-at-ces-2027/107985/\n   Key points:\n   • LG Electronics is set to unveil a bipedal version of its CLOiD humanoid robot at CES 2027 in Las Vegas, as the South Korean electronics giant expands its ambitions in robotics and physical artificial intelligence.\n\n5. [Space] I Am Artemis: Patricia Ortiz\n   Source: NASA\n   URL: https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/\n   Key points:\n   • When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield.\n   • Her team designed a system to collect shock-layer radiation data during…\n\n6. [Art] Souper result: Meissonnier silver tureen sells for record £12.1m\n   Source: The Art Newspaper\n   URL: https://www.theartnewspaper.com/2026/12/02/souper-result-meissonnier-silver-tureen-sells-for-record-£121m\n   Key points:\n   • The 18th century French Rococo masterpiece sold at Christie's yesterday from the Blaquier-Arrieta collection, becoming the most expensive piece of silver ever sold at auction\n\n7. [Biotech] Bipartisan group of lawmakers oppose Medicare pay cut for doctors\n   Source: STAT News\n   URL: https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss\n   Key points:\n   • A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT.\n\n8. [Editorial] Friction, Fragility, and Fine Silver\n   Source: Chronicle of Convergence · Editorial\n   URL: https://chronicleofconvergence.com/e/2026-12-02.html\n   Key points:\n   • AI clears bottlenecks, civic systems strain, and craft endures.\n\n9. [Energy] These AI tools could help get clean power onto the grid faster\n   Source: Canary Media\n   URL: https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid\n   Key points:\n   • Sluggish interconnection queues may be the single biggest barrier to bringing clean energy onto the U.S.\n   • AI tools could help pick up the pace.\n   • In the past few months, a major grid operator and a large…\n\n10. [General] Universal Credit back online six days after cyber attack hit DWP\n   Source: BBC Technology\n   URL: https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss\n   Key points:\n   • Millions of people lost access to online services following the cyber attack.\n\n11. [Robotics] Top AI Tools for Building and Optimizing Ecommerce Landing Pages in 2027\n   Source: Robotics & Automation News\n   URL: https://roboticsandautomationnews.com/2026/12/02/top-ai-tools-for-building-and-optimizing-ecommerce-landing-pages-in-2027/107923/\n   Key points:\n   • Ecommerce landing pages have to do more than look polished.\n   • They need to communicate an offer clearly, work smoothly across devices, connect with the rest of the ecommerce stack, and give teams enough flexibility to…\n\n12. [AI] Anthropic’s bombshell cryptography breakthrough is kind of fine, actually\n   Source: MIT Technology Review\n   URL: https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/\n   Key points:\n   • Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.\n   • The news comes after days of…\n\n— Categories present —\nArt · Biotech · General · Robotics · Space · Editorial · Energy · AI\n\n— Admin checklist —\n• Draft original title + dek (within 10 words)\n• Write body (~280–320 words) in CoC voice",
+      "paragraphs": [
+        "EDITORIAL BRIEF (outline only — not for publication as-is)\nPublish date: 2026-12-04\nInstruction: Use the titles and key points below to write the final ~300-word CoC editorial. Replace this entire brief with your finished prose before publishing. Do NOT apply any AI watermark.",
+        "— Selected articles of the day (12) —",
+        "1. [Art] Paolo Uccello’s monumental battle triptych reunited for first time in 200 years in Florence\n   Source: The Art Newspaper\n   URL: https://www.theartnewspaper.com/2026/12/03/paolo-uccellos-monumental-battle-triptych-reunited-for-first-time-in-200-years-in-florence\n   Key points:\n   • The three panels have been brought together for an exhibition exploring the power of the Medici court",
+        "2. [Biotech] STAT+: Hospital use of generative AI explodes, data show\n   Source: STAT News\n   URL: https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss\n   Key points:\n   • In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update",
+        "3. [General] LinkedIn still has a ton of AI posts\n   Source: The Verge\n   URL: https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase\n   Key points:\n   • The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg.…",
+        "4. [Robotics] LG to unveil bipedal humanoid robot CLOiD at CES 2027\n   Source: Robotics & Automation News\n   URL: https://roboticsandautomationnews.com/2026/12/03/lg-to-unveil-bipedal-humanoid-robot-cloid-at-ces-2027/107985/\n   Key points:\n   • LG Electronics is set to unveil a bipedal version of its CLOiD humanoid robot at CES 2027 in Las Vegas, as the South Korean electronics giant expands its ambitions in robotics and physical artificial intelligence.",
+        "5. [Space] I Am Artemis: Patricia Ortiz\n   Source: NASA\n   URL: https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/\n   Key points:\n   • When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield.\n   • Her team designed a system to collect shock-layer radiation data during…",
+        "6. [Art] Souper result: Meissonnier silver tureen sells for record £12.1m\n   Source: The Art Newspaper\n   URL: https://www.theartnewspaper.com/2026/12/02/souper-result-meissonnier-silver-tureen-sells-for-record-£121m\n   Key points:\n   • The 18th century French Rococo masterpiece sold at Christie's yesterday from the Blaquier-Arrieta collection, becoming the most expensive piece of silver ever sold at auction",
+        "7. [Biotech] Bipartisan group of lawmakers oppose Medicare pay cut for doctors\n   Source: STAT News\n   URL: https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss\n   Key points:\n   • A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT.",
+        "8. [Editorial] Friction, Fragility, and Fine Silver\n   Source: Chronicle of Convergence · Editorial\n   URL: https://chronicleofconvergence.com/e/2026-12-02.html\n   Key points:\n   • AI clears bottlenecks, civic systems strain, and craft endures.",
+        "9. [Energy] These AI tools could help get clean power onto the grid faster\n   Source: Canary Media\n   URL: https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid\n   Key points:\n   • Sluggish interconnection queues may be the single biggest barrier to bringing clean energy onto the U.S.\n   • AI tools could help pick up the pace.\n   • In the past few months, a major grid operator and a large…",
+        "10. [General] Universal Credit back online six days after cyber attack hit DWP\n   Source: BBC Technology\n   URL: https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss\n   Key points:\n   • Millions of people lost access to online services following the cyber attack.",
+        "11. [Robotics] Top AI Tools for Building and Optimizing Ecommerce Landing Pages in 2027\n   Source: Robotics & Automation News\n   URL: https://roboticsandautomationnews.com/2026/12/02/top-ai-tools-for-building-and-optimizing-ecommerce-landing-pages-in-2027/107923/\n   Key points:\n   • Ecommerce landing pages have to do more than look polished.\n   • They need to communicate an offer clearly, work smoothly across devices, connect with the rest of the ecommerce stack, and give teams enough flexibility to…",
+        "12. [AI] Anthropic’s bombshell cryptography breakthrough is kind of fine, actually\n   Source: MIT Technology Review\n   URL: https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/\n   Key points:\n   • Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.\n   • The news comes after days of…",
+        "— Categories present —\nArt · Biotech · General · Robotics · Space · Editorial · Energy · AI",
+        "— Admin checklist —\n• Draft original title + dek (within 10 words)\n• Write body (~280–320 words) in CoC voice"
+      ],
+      "wordCount": 657,
+      "themeId": "outline",
+      "themeLabel": "Admin outline (titles + key points)",
+      "formId": "outline_brief",
+      "formLabel": "outline brief",
+      "authorName": "Dr. Wallace Lynch",
+      "authorTitle": "Editor in Chief",
+      "heroImage": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg",
+      "heroCredit": "STAT+: Hospital use of generative AI explodes, data show",
+      "heroSource": "STAT News",
+      "heroSourceUrl": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss",
+      "headlines": [
+        {
+          "title": "Paolo Uccello’s monumental battle triptych reunited for first time in 200 years in Florence",
+          "source": "The Art Newspaper",
+          "category": "art",
+          "sourceUrl": "https://www.theartnewspaper.com/2026/12/03/paolo-uccellos-monumental-battle-triptych-reunited-for-first-time-in-200-years-in-florence",
+          "summary": "The three panels have been brought together for an exhibition exploring the power of the Medici court",
+          "image": "https://cdn.sanity.io/images/cxgd3urn/production/7706cfc83fc34e0a703483a2f3dd9e7506ac3fba-11305x6351.jpg?w=140",
+          "keyPoints": [
+            "The three panels have been brought together for an exhibition exploring the power of the Medici court"
+          ]
+        },
+        {
+          "title": "STAT+: Hospital use of generative AI explodes, data show",
+          "source": "STAT News",
+          "category": "biotech",
+          "sourceUrl": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss",
+          "summary": "In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update",
+          "image": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg",
+          "keyPoints": [
+            "In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update"
+          ]
+        },
+        {
+          "title": "LinkedIn still has a ton of AI posts",
+          "source": "The Verge",
+          "category": "general",
+          "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+          "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg.…",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+          "keyPoints": [
+            "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg.…"
+          ]
+        },
+        {
+          "title": "LG to unveil bipedal humanoid robot CLOiD at CES 2027",
+          "source": "Robotics & Automation News",
+          "category": "robotics",
+          "sourceUrl": "https://roboticsandautomationnews.com/2026/12/03/lg-to-unveil-bipedal-humanoid-robot-cloid-at-ces-2027/107985/",
+          "summary": "LG Electronics is set to unveil a bipedal version of its CLOiD humanoid robot at CES 2027 in Las Vegas, as the South Korean electronics giant expands its ambitions in robotics and physical artificial intelligence. The…",
+          "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/LG-Electronics-CLOi-1.jpg",
+          "keyPoints": [
+            "LG Electronics is set to unveil a bipedal version of its CLOiD humanoid robot at CES 2027 in Las Vegas, as the South Korean electronics giant expands its ambitions in robotics and physical artificial intelligence."
+          ]
+        },
+        {
+          "title": "I Am Artemis: Patricia Ortiz",
+          "source": "NASA",
+          "category": "space",
+          "sourceUrl": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+          "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during…",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg",
+          "keyPoints": [
+            "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield.",
+            "Her team designed a system to collect shock-layer radiation data during…"
+          ]
+        },
+        {
+          "title": "Souper result: Meissonnier silver tureen sells for record £12.1m",
+          "source": "The Art Newspaper",
+          "category": "art",
+          "sourceUrl": "https://www.theartnewspaper.com/2026/12/02/souper-result-meissonnier-silver-tureen-sells-for-record-£121m",
+          "summary": "The 18th century French Rococo masterpiece sold at Christie's yesterday from the Blaquier-Arrieta collection, becoming the most expensive piece of silver ever sold at auction",
+          "image": "https://cdn.sanity.io/images/cxgd3urn/production/258c18f84aac3bdffe4dc4bb8c2a224c988a449e-4000x3081.jpg?w=140",
+          "keyPoints": [
+            "The 18th century French Rococo masterpiece sold at Christie's yesterday from the Blaquier-Arrieta collection, becoming the most expensive piece of silver ever sold at auction"
+          ]
+        },
+        {
+          "title": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
+          "source": "STAT News",
+          "category": "biotech",
+          "sourceUrl": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss",
+          "summary": "A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT.",
+          "image": "https://www.statnews.com/wp-content/uploads/2026/05/GettyImages-937109298-1024x576.jpg",
+          "keyPoints": [
+            "A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT."
+          ]
+        },
+        {
+          "title": "Friction, Fragility, and Fine Silver",
+          "source": "Chronicle of Convergence · Editorial",
+          "category": "editorial",
+          "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-02.html",
+          "summary": "AI clears bottlenecks, civic systems strain, and craft endures.",
+          "image": "https://www.statnews.com/wp-content/uploads/2026/05/GettyImages-937109298-1024x576.jpg",
+          "keyPoints": [
+            "AI clears bottlenecks, civic systems strain, and craft endures."
+          ]
+        },
+        {
+          "title": "These AI tools could help get clean power onto the grid faster",
+          "source": "Canary Media",
+          "category": "energy",
+          "sourceUrl": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
+          "summary": "Sluggish interconnection queues may be the single biggest barrier to bringing clean energy onto the U.S. power grid. AI tools could help pick up the pace. In the past few months, a major grid operator and a large…",
+          "image": "https://img.canarymedia.com/content/uploads/West-Palm-Beach-power-lines_GettyImages-2153308849.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=45e24d9d1e74a877cea2378e6e52c09c",
+          "keyPoints": [
+            "Sluggish interconnection queues may be the single biggest barrier to bringing clean energy onto the U.S.",
+            "AI tools could help pick up the pace.",
+            "In the past few months, a major grid operator and a large…"
+          ]
+        },
+        {
+          "title": "Universal Credit back online six days after cyber attack hit DWP",
+          "source": "BBC Technology",
+          "category": "general",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+          "summary": "Millions of people lost access to online services following the cyber attack.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43d2/live/29920480-ee47-11f1-99a1-253766e7ad8b.jpg",
+          "keyPoints": [
+            "Millions of people lost access to online services following the cyber attack."
+          ]
+        },
+        {
+          "title": "Top AI Tools for Building and Optimizing Ecommerce Landing Pages in 2027",
+          "source": "Robotics & Automation News",
+          "category": "robotics",
+          "sourceUrl": "https://roboticsandautomationnews.com/2026/12/02/top-ai-tools-for-building-and-optimizing-ecommerce-landing-pages-in-2027/107923/",
+          "summary": "Ecommerce landing pages have to do more than look polished. They need to communicate an offer clearly, work smoothly across devices, connect with the rest of the ecommerce stack, and give teams enough flexibility to…",
+          "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/AI-Tools-for-Ecommerce-1.png",
+          "keyPoints": [
+            "Ecommerce landing pages have to do more than look polished.",
+            "They need to communicate an offer clearly, work smoothly across devices, connect with the rest of the ecommerce stack, and give teams enough flexibility to…"
+          ]
+        },
+        {
+          "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+          "source": "MIT Technology Review",
+          "category": "ai",
+          "sourceUrl": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+          "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of…",
+          "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
+          "keyPoints": [
+            "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.",
+            "The news comes after days of…"
+          ]
+        }
+      ]
+    }
+  },
   "history": [
     {
       "id": "ed_2026-12-03",
@@ -1732,6 +1912,7 @@
     "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
     "https://www.statnews.com/wp-content/uploads/2026/05/GettyImages-937109298-1024x576.jpg",
     "https://cdn.sanity.io/images/cxgd3urn/production/7706cfc83fc34e0a703483a2f3dd9e7506ac3fba-11305x6351.jpg?w=140",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg",
+    "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
   ]
 }
