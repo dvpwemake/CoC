@@ -1,5 +1,86 @@
 [
   {
+    "batchId": "editorial_2026-10-19",
+    "scannedAt": "2026-10-19T04:27:37.695Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-10-19",
+        "rank": 0,
+        "title": "Shadows, Signals, and the Boundaries of Human Ambition",
+        "category": "editorial",
+        "summary": "Unpacking humanity’s search for progress across deep space and art.",
+        "image": "https://www.sciencedaily.com/images/1920/nasa-spacex-crs-35-launch-jellyfish.webp",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-10-19.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-10-19",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
+    "batchId": "auto_2026-10-18T21-57",
+    "scannedAt": "2026-10-18T21:57:08.463Z",
+    "items": [
+      {
+        "id": "auto_2026-10-18T21-57_1",
+        "rank": 1,
+        "title": "Mister Organ is one of the most unsettling documentaries I’ve ever seen",
+        "category": "general",
+        "summary": "Mister Organ doesn't reach the level of societal horror of The Act of Killing or the creepypasta-meets-true-crime gruesomeness of Beware the Slenderman, but there's something deeply unsettling about Michael Organ and…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Mister-Organ-poster.jpg?quality=90&strip=all&crop=2.25%2C0%2C95.5%2C100&w=1200",
+        "source": "The Verge",
+        "sourceUrl": "https://www.theverge.com/entertainment/1013545/mister-organ-horror-documentary-review",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-18T21-57_2",
+        "rank": 2,
+        "title": "Scientists discover a natural compound that could protect the brain from too much salt",
+        "category": "neuroscience",
+        "summary": "Eating too much salt may do more than raise blood pressure. It could also harm memory and social behavior. In a new study, Japanese researchers discovered that a soy-derived compound called LPC70 helped protect mice…",
+        "image": "https://www.sciencedaily.com/images/1920/brain-shield-dementia-protection.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/10/261017230032.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-18T21-57_3",
+        "rank": 3,
+        "title": "Two monster black holes could collide in just 100 years",
+        "category": "space",
+        "summary": "Astronomers have uncovered compelling evidence of two supermassive black holes spiraling toward a potentially spectacular collision at the center of galaxy Mrk 501. A previously unseen jet of particles revealed the…",
+        "image": "https://www.sciencedaily.com/images/1920/center-of-galaxy-markarian-501.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/10/261016070650.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-18T21-57_4",
+        "rank": 4,
+        "title": "Scientists who discovered a third form of magnetism win major physics prize",
+        "category": "energy",
+        "summary": "Physicists have uncovered a hidden third form of magnetism that challenges more than 100 years of established physics. Called altermagnetism, the discovery could transform future computing and electronics while opening…",
+        "image": "https://www.sciencedaily.com/images/1920/altermagnetic-crystal.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/10/261017230035.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-18T21-57_5",
+        "rank": 5,
+        "title": "Is the energy of the 1990s returning to London’s art market?",
+        "category": "art",
+        "summary": "A fascination with Cool Britannia is evident at exhibitions, auctions and art fairs—though some question whether a revival of this era is possible or wise",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/f303a2ac7c73ea349c6a1b446cf190cbc6c1ad63-1960x1358.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/10/17/is-the-energy-of-the-1990s-returning-to-londons-art-market",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "editorial_2026-10-18",
     "scannedAt": "2026-10-18T05:49:57.742Z",
     "kind": "editorial_archive",
@@ -3097,87 +3178,6 @@
         "source": "NASA",
         "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-september-7-the-pelican-nebula-in-gas-dust-and-stars/",
         "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-09-06T21-46",
-    "scannedAt": "2026-09-06T21:46:54.260Z",
-    "items": [
-      {
-        "id": "auto_2026-09-06T21-46_1",
-        "rank": 1,
-        "title": "Popular brain supplement linked to shorter lifespan in men",
-        "category": "neuroscience",
-        "summary": "A large study involving more than 270,000 people has linked higher blood levels of the amino acid tyrosine to a shorter lifespan in men. Using both observational data and genetic analysis, researchers found that…",
-        "image": "https://www.sciencedaily.com/images/1920/man-holding-supplement-capsule.webp",
-        "source": "ScienceDaily",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/09/260904000330.htm",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-06T21-46_2",
-        "rank": 2,
-        "title": "An Amazon cargo plane crashed at Miami International Airport",
-        "category": "general",
-        "summary": "A plane bearing an Amazon logo overran the runway at Miami International Airport on Sunday during landing, crashing into vehicles and resulting in multiple injuries. The extent of the damage or the seriousness of the…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/gettyimages-2293852643.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "source": "The Verge",
-        "sourceUrl": "https://www.theverge.com/tech/990918/amazon-cargo-plane-crashed-miami",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-06T21-46_3",
-        "rank": 3,
-        "title": "AI can now control fusion plasma faster than humans can react",
-        "category": "robotics",
-        "summary": "Princeton researchers have tested an AI system that can monitor and control fusion plasma in milliseconds, reacting far faster than a human operator. In one experiment, it predicted a damaging instability about 200…",
-        "image": "https://www.sciencedaily.com/images/1920/pacman-artificial-intelligence-framework-for-fusion-systems.webp",
-        "source": "ScienceDaily",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/09/260903064215.htm",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-06T21-46_4",
-        "rank": 4,
-        "title": "Opinion: What STAT readers think about M.D. vs. D.O., AI in medicine, surrogacy, and more",
-        "category": "biotech",
-        "summary": "“A click, signature, or brief review should not magically transfer responsibility from an AI developer or platform to a physician,” a reader tells STAT.",
-        "image": "https://www.statnews.com/wp-content/uploads/2023/11/LettersToEditor_v2_Illustration_MollyFerguson_112723-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/09/05/md-vs-do-surrogacy-ai-medicine-stat-letters-to-editor/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-06T21-46_5",
-        "rank": 5,
-        "title": "China Withdraws from Gwangju Biennale Over Taiwan Pavilion",
-        "category": "art",
-        "summary": "On Thursday, China announced that it would withdraw its pavilion from the forthcoming Gwangju Biennale, You Must Change Your Life, over claims that the festival was misrepresenting Taiwan as an autonomous nation through…",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/08/taiwan-pavilion.jpg?w=650",
-        "source": "Artforum",
-        "sourceUrl": "https://www.artforum.com/news/china-withdraws-from-gwangju-biennale-1234758880/",
-        "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-09-05",
-    "scannedAt": "2026-09-05T23:39:15.654Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-09-05",
-        "rank": 0,
-        "title": "Cropped from the frame",
-        "category": "editorial",
-        "summary": "Lucas opens to the press. Dana-Farber is off the plan.",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/09/GettyImages-2293233681.jpg?w=650",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-09-05.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-09-05",
-        "authorName": "Dr. Wallace Lynch"
       }
     ]
   }
