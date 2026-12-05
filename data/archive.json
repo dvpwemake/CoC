@@ -1,21 +1,62 @@
 [
   {
-    "batchId": "editorial_2026-12-03",
-    "scannedAt": "2026-12-03T21:41:45.136Z",
-    "kind": "editorial_archive",
+    "batchId": "auto_2026-12-05T02-08",
+    "scannedAt": "2026-12-05T02:08:54.600Z",
     "items": [
       {
-        "id": "editorial_2026-12-03",
-        "rank": 0,
-        "title": "From the Feed to the Heat Shield",
-        "category": "editorial",
-        "summary": "AI enters hospitals and bodies while human craft reunites.",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-03.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-12-03",
-        "authorName": "Dr. Wallace Lynch"
+        "id": "auto_2026-12-05T02-08_1",
+        "rank": 1,
+        "title": "The biggest revelations of Jensen Huang's week in Washington",
+        "category": "general",
+        "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
+        "source": "BBC Technology",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-05T02-08_2",
+        "rank": 2,
+        "title": "Sols 5091-5096: The Little Camera That Could",
+        "category": "space",
+        "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover…",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1024&h=746&fit=clip",
+        "source": "NASA",
+        "sourceUrl": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-05T02-08_3",
+        "rank": 3,
+        "title": "Palantir Holiday Party at Pioneer Works Ignites Firestorm of Criticism",
+        "category": "art",
+        "summary": "Brooklyn nonprofit arts space Pioneer Works has sparked outrage among artists, staffers, and supporters after renting its space to defense technology firm Palantir for the company’s December 3 holiday party. Palantir…",
+        "image": "https://www.artforum.com/wp-content/uploads/2019/01/article0_large-26.jpg?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/palantir-holiday-party-at-pioneer-works-ignites-firestorm-1234765261/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-05T02-08_4",
+        "rank": 4,
+        "title": "Light reveals the invisible flaws in next-generation semiconductors",
+        "category": "energy",
+        "summary": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit. The discovery could help scientists engineer more reliable materials for advanced…",
+        "image": "https://www.sciencedaily.com/images/1920/moire-heterostructure-hidden-disorder.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-05T02-08_5",
+        "rank": 5,
+        "title": "Brain Circuit Connects Threat Detection to Escape",
+        "category": "neuroscience",
+        "summary": "How does a sudden threat tell your legs to run, your heart to race, and your immune system to prepare for injury all at once? Researchers used optogenetics to map a hypothalamic pathway that coordinates complex escape,…",
+        "image": "https://neurosciencenews.com/files/2026/12/New-Neural-Target-for-Trauma-and-Anxiety-Disorders-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/brain-circuit-threat-escape-ptsd-32458/",
+        "fromX": false
       }
     ]
   },
@@ -77,6 +118,26 @@
         "source": "Artforum",
         "sourceUrl": "https://www.artforum.com/news/istanbul-biennial-reveals-title-and-theme-for-2027-edition-1234765151/",
         "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "editorial_2026-12-03",
+    "scannedAt": "2026-12-03T21:41:45.136Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-03",
+        "rank": 0,
+        "title": "From the Feed to the Heat Shield",
+        "category": "editorial",
+        "summary": "AI enters hospitals and bodies while human craft reunites.",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-03.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-03",
+        "authorName": "Dr. Wallace Lynch"
       }
     ]
   },

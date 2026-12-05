@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-05T02-08",
+    "scannedAt": "2026-12-05T02:08:54.600Z",
+    "items": [
+      {
+        "id": "auto_2026-12-05T02-08_1",
+        "rank": 1,
+        "title": "The biggest revelations of Jensen Huang's week in Washington",
+        "category": "general",
+        "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
+        "source": "BBC Technology",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-05T02-08_2",
+        "rank": 2,
+        "title": "Sols 5091-5096: The Little Camera That Could",
+        "category": "space",
+        "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover…",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1024&h=746&fit=clip",
+        "source": "NASA",
+        "sourceUrl": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-05T02-08_3",
+        "rank": 3,
+        "title": "Palantir Holiday Party at Pioneer Works Ignites Firestorm of Criticism",
+        "category": "art",
+        "summary": "Brooklyn nonprofit arts space Pioneer Works has sparked outrage among artists, staffers, and supporters after renting its space to defense technology firm Palantir for the company’s December 3 holiday party. Palantir…",
+        "image": "https://www.artforum.com/wp-content/uploads/2019/01/article0_large-26.jpg?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/palantir-holiday-party-at-pioneer-works-ignites-firestorm-1234765261/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-05T02-08_4",
+        "rank": 4,
+        "title": "Light reveals the invisible flaws in next-generation semiconductors",
+        "category": "energy",
+        "summary": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit. The discovery could help scientists engineer more reliable materials for advanced…",
+        "image": "https://www.sciencedaily.com/images/1920/moire-heterostructure-hidden-disorder.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-05T02-08_5",
+        "rank": 5,
+        "title": "Brain Circuit Connects Threat Detection to Escape",
+        "category": "neuroscience",
+        "summary": "How does a sudden threat tell your legs to run, your heart to race, and your immune system to prepare for injury all at once? Researchers used optogenetics to map a hypothalamic pathway that coordinates complex escape,…",
+        "image": "https://neurosciencenews.com/files/2026/12/New-Neural-Target-for-Trauma-and-Anxiety-Disorders-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/brain-circuit-threat-escape-ptsd-32458/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-04T19-56",
     "scannedAt": "2026-12-04T19:56:23.318Z",
     "items": [
@@ -57,6 +118,26 @@
         "source": "Artforum",
         "sourceUrl": "https://www.artforum.com/news/istanbul-biennial-reveals-title-and-theme-for-2027-edition-1234765151/",
         "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "editorial_2026-12-03",
+    "scannedAt": "2026-12-03T21:41:45.136Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-03",
+        "rank": 0,
+        "title": "From the Feed to the Heat Shield",
+        "category": "editorial",
+        "summary": "AI enters hospitals and bodies while human craft reunites.",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-03.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-03",
+        "authorName": "Dr. Wallace Lynch"
       }
     ]
   },
@@ -3321,67 +3402,6 @@
         "image": "https://www.nasa.gov/wp-content/uploads/2026/09/a200-king-air-da.jpg",
         "source": "NASA",
         "sourceUrl": "https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland/",
-        "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-10-19T23-09",
-    "scannedAt": "2026-10-19T23:09:45.886Z",
-    "items": [
-      {
-        "id": "auto_2026-10-19T23-09_1",
-        "rank": 1,
-        "title": "Elon Musk’s proposed SpaceX stock giveaway would go into ‘Trump Accounts'",
-        "category": "general",
-        "summary": "President Donald Trump announced this afternoon that Elon Musk's SpaceX shares for children will be given through Trump Accounts. Musk said earlier today that he would give one of his SpaceX shares to \"every kid in…",
-        "image": "",
-        "source": "The Verge",
-        "sourceUrl": "https://www.theverge.com/tech/1014115/elon-musk-spacex-trump-account",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-19T23-09_2",
-        "rank": 2,
-        "title": "Cold Sore Virus Reprograms Brain Immune Cells",
-        "category": "neuroscience",
-        "summary": "A new study reveals HSV-1 cold sore virus reprograms microglial immune cells, shutting down brain maintenance and mirroring Alzheimer's inflammation.",
-        "image": "https://neurosciencenews.com/files/2026/10/hsv1-inflammation-neuroscience-1155x770.jpg",
-        "source": "Neuroscience News",
-        "sourceUrl": "https://neurosciencenews.com/cold-sore-virus-brain-immune-cells-31322/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-19T23-09_3",
-        "rank": 3,
-        "title": "Meet the Contemporary Women Artists Reimagining Pennsylvania Dutch Folk Art",
-        "category": "art",
-        "summary": "A couple appears making love on an appliquéd patchwork quilt that takes up half a painting’s surface. At the center of the quilt is a tulip, a symbol of faith rebirth that’s popular in Pennsylvania Dutch folk art .…",
-        "image": "https://artsy-media-uploads.s3.amazonaws.com/cZVpvhOUNHHB6yJe4O2wNA%2Fdownload.png",
-        "source": "Artsy",
-        "sourceUrl": "https://www.artsy.net/article/artsy-editorial-meet-contemporary-women-artists-reimagining-pennsylvania-dutch-folk-art",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-19T23-09_4",
-        "rank": 4,
-        "title": "What robot builders overlook about cooling compact servo drives and controllers",
-        "category": "robotics",
-        "summary": "Industrial robots are becoming more compact, more capable, and more dependent on electronics. A modern robotic system may combine servo drives, power converters, motion controllers, sensors, and onboard computing…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/luke-article-1.png",
-        "source": "Robotics & Automation News",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/10/19/what-robot-builders-overlook-about-cooling-compact-servo-drives-and-controllers/106070/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-19T23-09_5",
-        "rank": 5,
-        "title": "NASA Improves Shock, Vibration Analysis",
-        "category": "space",
-        "summary": "Rockets vibrate, shake, and flex intensely as they climb into space, and spacecraft packed with delicate scientific instruments must survive those forces. Before any rocket leaves the ground, NASA engineers work to…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/10/ksc-20260924-ph-rcr01-0036.jpg",
-        "source": "NASA",
-        "sourceUrl": "https://www.nasa.gov/centers-and-facilities/kennedy/nasa-improves-shock-vibration-analysis/",
         "fromX": false
       }
     ]
