@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-06T04-23",
+    "scannedAt": "2026-12-06T04:23:05.236Z",
+    "items": [
+      {
+        "id": "auto_2026-12-06T04-23_1",
+        "rank": 1,
+        "title": "MassRobotics partners with ClimaTech 2027 to advance robotics in climate technology",
+        "category": "robotics",
+        "summary": "MassRobotics has partnered with Forge’s ClimaTech to develop a dedicated conference track exploring the role of robotics and physical artificial intelligence in addressing climate challenges. The Climate x Robotics…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Climatech-live-1.jpg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/06/massrobotics-partners-with-climatech-2027-to-advance-robotics-in-climate-technology/108157/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-06T04-23_2",
+        "rank": 2,
+        "title": "Hits, misses and hidden gems - the games that made 2026",
+        "category": "general",
+        "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
+        "source": "BBC Technology",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-06T04-23_3",
+        "rank": 3,
+        "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+        "category": "biotech",
+        "summary": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
+        "image": "",
+        "source": "Nature",
+        "sourceUrl": "https://www.nature.com/articles/d41586-026-03994-0",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-06T04-23_4",
+        "rank": 4,
+        "title": "Photography pulls focus at Art Basel Miami Beach",
+        "category": "art",
+        "summary": "Presentations by galleries include works by Man Ray, Laurie Simmons and Peter Berlin",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/b6f534d28b345644f46b9b5337f090401b2bb7c4-3600x2400.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/04/photography-pulls-focus-at-art-basel-miami-beach",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-06T04-23_5",
+        "rank": 5,
+        "title": "How the Brain Weighs Opportunity Costs When Making Decisions",
+        "category": "neuroscience",
+        "summary": "Should you take a decent offer right now or hold out for something better? Neuroscientists discovered a dedicated pathway connecting the orbitofrontal cortex to the striatum that dynamically tracks hidden environmental…",
+        "image": "https://neurosciencenews.com/files/2026/12/Brain-Weighs-Opportunity-Costs-When-Deciding-to-Wait-or-Move-On-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/opportunity-decision-making-neuroscience-32458/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-05T22-29",
     "scannedAt": "2026-12-05T22:29:52.180Z",
     "items": [
@@ -3342,67 +3403,6 @@
         "isEditorialArchive": true,
         "publishDate": "2026-10-21",
         "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-10-20T22-44",
-    "scannedAt": "2026-10-20T22:44:18.939Z",
-    "items": [
-      {
-        "id": "auto_2026-10-20T22-44_1",
-        "rank": 1,
-        "title": "Netflix Is Great at Making Money. Its Problem Is Keeping Viewers Hooked.",
-        "category": "general",
-        "summary": "The streaming service reported a 12 percent increase in quarterly revenue, but acknowledged that stagnant viewership, particularly in the U.S. and Canada, was a major concern.",
-        "image": "https://static01.nyt.com/images/2026/10/20/multimedia/NETFLIX-earnings-1-htvj/NETFLIX-earnings-1-htvj-mediumSquareAt3X.jpg",
-        "source": "NYT Technology",
-        "sourceUrl": "https://www.nytimes.com/2026/10/20/business/media/netflix-earnings-ted-sarandos-peter-rice.html",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-20T22-44_2",
-        "rank": 2,
-        "title": "Why Your Robot’s Power Supply is the Real Bottleneck",
-        "category": "robotics",
-        "summary": "Last year a warehouse robotics team I worked with spent eleven weeks chasing a bug that turned out to be a voltage sag. Their AMR kept stalling on a specific stretch of concrete near a charging dock. Software logs…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/ieee-robots-image-1.png",
-        "source": "Robotics & Automation News",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/10/20/why-your-robots-power-supply-is-the-real-bottleneck/106146/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-20T22-44_3",
-        "rank": 3,
-        "title": "Álvaro Urbano Honors the Lost Specimens of Mexico City's Iconic Casa Cueva",
-        "category": "art",
-        "summary": "Álvaro Urbano presents an homage to the innovations of Casa Cueva, an icon of modernist Mexican architecture. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts…",
-        "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/10/urbano-4.jpeg",
-        "source": "Colossal",
-        "sourceUrl": "https://www.thisiscolossal.com/2026/10/alvaro-urbano-metal-sculptures-casa-cueva-helen/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-20T22-44_4",
-        "rank": 4,
-        "title": "STAT+: He’s slashing quality at nursing homes. This state is letting it happen",
-        "category": "biotech",
-        "summary": "The Boston Globe Spotlight Team found Eli Mirlis made grim cuts to resident care while steering millions of dollars from his nursing homes’ revenue into a constellation of real estate…",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/10/s3___bgmp-arc_arc-feeds_generic-photos_to-arc_kreiter07202026regalcaretaunton9-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/10/20/nursing-home-chains-slash-quality-massachusetts/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-20T22-44_5",
-        "rank": 5,
-        "title": "NASA to Conduct Low-Altitude Flights Over Texas Farmland",
-        "category": "space",
-        "summary": "Editor’s Note: This article was originally published on Oct. 15, 2026, and has been updated to correct the location of the flights. A NASA Dynamic Aviation A200 aircraft will conduct low-flying research flights over…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/09/a200-king-air-da.jpg",
-        "source": "NASA",
-        "sourceUrl": "https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland/",
-        "fromX": false
       }
     ]
   }

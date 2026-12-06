@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-09-07T16-41",
+    "scannedAt": "2026-09-07T16:41:30.926Z",
+    "items": [
+      {
+        "id": "auto_2026-09-07T16-41_1",
+        "rank": 1,
+        "title": "Home Depot Labor Day Sale (2026): BOGO on Best Grills and Tools",
+        "category": "general",
+        "summary": "The Home Depot Labor Day sale goes hard on grills and tools. Here are our recommendations on what to buy—and what to ignore.",
+        "image": "https://media.wired.com/photos/6a9b0a92df1ff8f5f606a6e1/master/pass/Home-Depot",
+        "source": "WIRED",
+        "sourceUrl": "https://www.wired.com/story/home-depot-labor-day-sale-deals-2026/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-07T16-41_2",
+        "rank": 2,
+        "title": "8 Must-See Shows at Berlin Art Week 2026",
+        "category": "art",
+        "summary": "Berlin Art Week is back, which officially signals the end of the months of Aperol spritzes, pool trips, and pretending the heat wasn’t unbearable. A slow August can be great, but now it’s time for the city to get back…",
+        "image": "https://artsy-media-uploads.s3.amazonaws.com/z01HSkcyLZsJtb5h0U0OdA%2FMAG_99326_Loie_Hollowell_Mother_Radar_in_green_a.width-1100_1500x1000.jpg",
+        "source": "Artsy",
+        "sourceUrl": "https://www.artsy.net/article/artsy-editorial-8-must-see-berlin-art-week-2026",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-07T16-41_3",
+        "rank": 3,
+        "title": "This Robot Will Draw Your Blood Now",
+        "category": "robotics",
+        "summary": "You sit down and put your arm in the cradle. You press a button. The machine takes it from there. A near-infrared light sweeps your inner elbow, hunting for a vein. A puff of alcohol hits your skin. An ultrasound probe…",
+        "image": "https://spectrum.ieee.org/media-library/an-older-silver-haired-woman-seated-at-automated-medical-device-with-a-robotic-arm-drawing-blood.jpg?id=67726417&width=980",
+        "source": "IEEE Spectrum",
+        "sourceUrl": "https://spectrum.ieee.org/blood-draw-robot-vitestro-aletta",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-07T16-41_4",
+        "rank": 4,
+        "title": "STAT+: Novo Nordisk stops two cardiovascular trials of drug aimed at lowering inflammation",
+        "category": "biotech",
+        "summary": "Novo Nordisk has stopped two trials of a drug that aims to tame inflammation as a way to improve cardiovascular health, another blow for the approach.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/01/heart-1-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/09/07/novo-nordisk-heart-studies-inflammation-ziltivekimab/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-07T16-41_5",
+        "rank": 5,
+        "title": "APOD: 2026 September 7 – The Pelican Nebula in Gas, Dust, and Stars",
+        "category": "space",
+        "summary": "APOD Science APOD APOD: 2026 September 7 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
+        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/september/Pelican_Killion_4800.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+        "source": "NASA",
+        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-september-7-the-pelican-nebula-in-gas-dust-and-stars/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-09-06T21-46",
     "scannedAt": "2026-09-06T21:46:54.260Z",
     "items": [
@@ -3137,67 +3198,6 @@
         "isEditorialArchive": true,
         "publishDate": "2026-07-27",
         "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-07-27T20-57",
-    "scannedAt": "2026-07-27T20:57:37.248Z",
-    "items": [
-      {
-        "id": "auto_2026-07-27T20-57_1",
-        "rank": 1,
-        "title": "STAT+: HIV resurgence is feared as global funding to combat the disease falls 18%",
-        "category": "biotech",
-        "summary": "The world risks a resurgence of the HIV epidemic after international financing to combat the disease suffered a “profound shock” last year, according to a new report from UNAIDS.",
-        "image": "https://www.statnews.com/wp-content/uploads/2023/11/AdobeStock_658340371-e1699309224459-1024x576.jpeg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/pharmalot/2026/07/27/hiv-resurgence-is-feared-as-global-fund-to-combat-the-disease-falls-18-percent/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-27T20-57_2",
-        "rank": 2,
-        "title": "3-Region Neural Circuit Required for Sleep Memory",
-        "category": "neuroscience",
-        "summary": "A new study reveals that memory consolidation during sleep requires coordinated signaling among the orbitofrontal cortex, thalamus, and hippocampus, and shows how epileptic spikes break this circuit.",
-        "image": "https://neurosciencenews.com/files/2026/07/sleep-memory-consolidation-neurosience-1155x770.jpg",
-        "source": "Neuroscience News",
-        "sourceUrl": "https://neurosciencenews.com/sleep-memory-epilepsy-neuroscience-31138/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-27T20-57_3",
-        "rank": 3,
-        "title": "The Smithsonian Is Not the President's Museum",
-        "category": "art",
-        "summary": "The Trump administration’s latest order marks an unprecedented effort to subordinate one of America's foremost public institutions to partisan power.",
-        "image": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/2026/07/GettyImages-2230033223.jpg",
-        "source": "Hyperallergic",
-        "sourceUrl": "https://hyperallergic.com/the-smithsonian-is-not-the-presidents-museum/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-27T20-57_4",
-        "rank": 4,
-        "title": "Upper C-band auction offers another lift for GEO industry",
-        "category": "space",
-        "summary": "Satellite operators have welcomed the prospect of reaping more than $6 billion for quickly clearing upper C-band spectrum the FCC aims to auction next year, with billions more set to cover new geostationary spacecraft…",
-        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/11/SES-Press-Release_SES-Completes-Acquisition-of-Intelsat_image-scaled-1.jpg?fit=1024%2C576&ssl=1",
-        "source": "SpaceNews",
-        "sourceUrl": "https://spacenews.com/upper-c-band-auction-offers-another-lift-for-geo-industry/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-27T20-57_5",
-        "rank": 5,
-        "title": "What Problems Can Raspberry Pi Solve for Businesses Using Multiple Displays?",
-        "category": "robotics",
-        "summary": "Managing several display screens across one location or multiple sites can become difficult without the right system. Different content, inconsistent updates, and manual changes take valuable time away from daily…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/07/raspberry-pi-1.jpg",
-        "source": "Robotics & Automation News",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/07/27/what-problems-can-raspberry-pi-solve-for-businesses-using-multiple-displays/103641/",
-        "fromX": false
       }
     ]
   }
