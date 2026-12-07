@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-12-06",
+    "scannedAt": "2026-12-07T00:14:40.683Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-06",
+        "rank": 0,
+        "title": "What Holds Us Together, What Pulls Us Apart",
+        "category": "editorial",
+        "summary": "Hidden forces, quiet builders, and the fight for recognition.",
+        "image": "https://www.sciencedaily.com/images/1920/nuclear-fusion-reactor-tokamak-heated-plasma.webp",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-06.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-06",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-07T14-18",
     "scannedAt": "2026-12-07T14:18:58.711Z",
     "items": [
