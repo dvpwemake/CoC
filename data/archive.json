@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-12-07",
+    "scannedAt": "2026-12-07T20:13:59.240Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-07",
+        "rank": 0,
+        "title": "When Parasites Put the Builders on Trial",
+        "category": "editorial",
+        "summary": "In early December, Washington treated the world to a spectacle that was hard to stomach.",
+        "image": "https://i.abcnewsfe.com/a/710fed84-d53c-4d33-aedb-2733def91c77/261203_thumbnail_warren_huang.00_01_52_19.Still001_hpMain_4x3.jpg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-07.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-07",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-08T19-49",
     "scannedAt": "2026-12-08T19:49:56.194Z",
     "items": [

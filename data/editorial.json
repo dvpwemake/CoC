@@ -1,41 +1,67 @@
 {
   "published": {
-    "id": "ed_2026-12-07",
-    "publishDate": "2026-12-07",
+    "id": "ed_2026-12-08",
+    "publishDate": "2026-12-08",
     "status": "published",
-    "updatedAt": "2026-12-07T20:13:59.240Z",
-    "title": "When Parasites Put the Builders on Trial",
-    "dek": "",
+    "updatedAt": "2026-12-08T21:09:01.856Z",
+    "title": "Where to Draw the Line",
+    "dek": "Knowing when to halt, and what lies beneath.",
     "authorName": "Dr. Wallace Lynch",
     "authorTitle": "Editor in Chief",
-    "body": "In early December, Washington treated the world to a spectacle that was hard to stomach.\n\nFirst came twelve hours of closed-door grilling in the House. Then came the Senate cameras. One by one, a parade of career politicians lined up to lecture, scold, and threaten Jensen Huang—the founder and CEO of Nvidia, and arguably the most consequential industrial builder alive today.\n\nElizabeth Warren led the circus, accusing Huang of \"demonstrably lying to Congress,\" reminding him that \"that is a felony,\" and openly calling for him to be prosecuted. Pete Ricketts told him to his face that he had zero credibility and that he didn't believe a word he said. Brian Mast accused him of \"willful blindness.\" Tom Cotton, Jim Banks, Chris Van Hollen, John Moolenaar, Gregory Meeks, Jack Reed, Ro Khanna, Tim Scott, and Chuck Schumer all took their turns piling on—treating a man who built a multi-trillion-dollar engine of modern computing like a common criminal dragged in off the street.\n\nIt was a scene that almost defied parody.\n\nStrip away the grandstanding about \"national security\" for a moment, and apply a much simpler, colder standard. Look at the numbers behind the people sitting at the dais, and compare what they have built against the man they put in the dock.\n\nBy the Numbers: The Inquisitors vs. The Builder\nTotal Lawmakers Leading the Pile-On: 12\n\nDemocrats (6): Elizabeth Warren, Ro Khanna, Chris Van Hollen, Gregory Meeks, Jack Reed, Chuck Schumer\n\nRepublicans (6): Pete Ricketts, Brian Mast, Jim Banks, Tom Cotton, John Moolenaar, Tim Scott\n\nCombined Career Market Value Created (All 12 Lawmakers): est. <$120,000 (less than $10,000 per lawmaker in independent private-sector value creation)\n\nNvidia Market Cap on Hearing Day (Dec 3, 2026): $3.63 trillion ($3,630,000,000,000)\n\nThe Value Gap: Nvidia’s market value on the day of the hearing was more than 30,000,000 times the combined lifetime market value created by all twelve politicians put together.\n\nThe Wall Street Benchmark: Goldman Sachs (2020–2024)\nMeanwhile, the same institution lecturing Huang on ethics has a well-documented habit of beating Wall Street at its own game. Compare Capitol Hill's trading activity against one of Wall Street's premier institutional machines—Goldman Sachs (via its flagship Goldman Sachs U.S. Equity Insights Fund, GSELX) and the S&P 500 from 2020 to 2024:\n2020: +18.26% (S&P 500: +16.3%)\n2021: +29.58% (S&P 500: +26.9%)\n2022: -19.33% (S&P 500: -19.5%)\n2023: +23.56% (S&P 500: +24.3%)\n2024: +28.84% (S&P 500: +23.3%)\n5-Year Annualized Average (2020–2024): roughly +14.5% to +16.0%\n\nAcross that exact same five-year stretch, active traders in Congress—including key committee members on the dais—routinely outperformed both Goldman Sachs and the broader market. The richest irony of all? While lawmakers were waving the regulatory stick and shouting about national security, Nvidia (NVDA) was one of the most heavily bought and traded stocks on Capitol Hill.\n\nThe Tragedy of the System\nPut those numbers side by side, and the whole performance turns your stomach.\n\nJensen Huang spent thirty years turning a sketch in a Denny's booth into the computing backbone of the twenty-first century. Along the way, he created millions of high-paying jobs, trillions in wealth, and the hardware pushing humanity into the age of artificial intelligence.\n\nAnd who sat across the table, wagging fingers, throwing around felony threats, and questioning his integrity?\n\nTwelve career politicians—split neatly down the middle, six Democrats and six Republicans—who together haven't built $120,000 worth of real value in an open market. Their only real talent is holding a gavel, hogging a microphone, drawing a taxpayer-funded salary, and trading ahead of the very policies they write.\n\nA collection of bloodsucking parasites feeding off the national economy—people who, in a functioning system, would be facing prison sentences for insider trading and rent-seeking—are sitting in marble halls, casually humiliating and wasting the time of the entrepreneur creating more value for the world than anyone else alive.\n\nCall it oversight if you want. Call it national security. In truth, when a country's political machinery lets its most useless parasites put its greatest builders on trial, it isn't just an insult to Jensen Huang. It is a damning indictment of the country itself, and the tragedy of a broken system.",
+    "body": "In technology and power, momentum is easy to celebrate; restraint is much harder to define. Yet across today’s dispatches, the most urgent questions are about limits—where systems must stop, where they fall short, and where appearances deceive.\n\nNowhere is that tension sharper than in artificial intelligence. OpenAI’s chief scientist, Jakub Pachocki, is warning that an unchecked AI arms race demands a clear “stopping point.” At the same time, Microsoft’s president notes that models are beginning to converse in a language humans cannot understand, floating pre-release testing and the authority to halt systems deemed too dangerous. Even in everyday operations, the boundary matters: multi-site teams are learning exactly what an AI analyst can—and cannot—solve.\n\nElsewhere, lines are being drawn in business and politics. Tesla and SpaceX abandoned merger talks after failing to agree on terms, keeping Elon Musk’s empire divided. In Washington, Senator Ron Wyden is urging Democrats not to compromise with the GOP as they push to lower drug prices, restore ACA subsidies, and expand Medicare. Meanwhile, the biotech sector faces its own reckoning, with Sanofi’s new R&D chief admitting the company is “lagging” even as GLP-1 telehealth firms face scrutiny for cutting corners.\n\nScience, by contrast, thrives by looking past surface limits. Researchers found that a compound called furapyrrodole can actually repair neurons and restore lost myelin in multiple sclerosis, moving beyond merely slowing the disease. At EPFL, a new theory promises steadier control over superheated fusion plasma, while planetary models reveal that Uranus and Neptune—long treated as twins—carry hidden chemistry pointing to vastly different origins.\n\nArt reminds us why those deeper layers matter. Whether through Doris Salcedo’s spectral, life-size house woven from human hair and wire, or Warsaw’s booming galleries pushing back against the weight of history, progress isn’t just about speed. It is about knowing what to hold, what to mend, and when to pause.",
     "paragraphs": [
-      "In early December, Washington treated the world to a spectacle that was hard to stomach.",
-      "First came twelve hours of closed-door grilling in the House. Then came the Senate cameras. One by one, a parade of career politicians lined up to lecture, scold, and threaten Jensen Huang—the founder and CEO of Nvidia, and arguably the most consequential industrial builder alive today.",
-      "Elizabeth Warren led the circus, accusing Huang of \"demonstrably lying to Congress,\" reminding him that \"that is a felony,\" and openly calling for him to be prosecuted. Pete Ricketts told him to his face that he had zero credibility and that he didn't believe a word he said. Brian Mast accused him of \"willful blindness.\" Tom Cotton, Jim Banks, Chris Van Hollen, John Moolenaar, Gregory Meeks, Jack Reed, Ro Khanna, Tim Scott, and Chuck Schumer all took their turns piling on—treating a man who built a multi-trillion-dollar engine of modern computing like a common criminal dragged in off the street.",
-      "It was a scene that almost defied parody.",
-      "Strip away the grandstanding about \"national security\" for a moment, and apply a much simpler, colder standard. Look at the numbers behind the people sitting at the dais, and compare what they have built against the man they put in the dock.",
-      "By the Numbers: The Inquisitors vs. The Builder\nTotal Lawmakers Leading the Pile-On: 12",
-      "Democrats (6): Elizabeth Warren, Ro Khanna, Chris Van Hollen, Gregory Meeks, Jack Reed, Chuck Schumer",
-      "Republicans (6): Pete Ricketts, Brian Mast, Jim Banks, Tom Cotton, John Moolenaar, Tim Scott",
-      "Combined Career Market Value Created (All 12 Lawmakers): est. <$120,000 (less than $10,000 per lawmaker in independent private-sector value creation)",
-      "Nvidia Market Cap on Hearing Day (Dec 3, 2026): $3.63 trillion ($3,630,000,000,000)",
-      "The Value Gap: Nvidia’s market value on the day of the hearing was more than 30,000,000 times the combined lifetime market value created by all twelve politicians put together.",
-      "The Wall Street Benchmark: Goldman Sachs (2020–2024)\nMeanwhile, the same institution lecturing Huang on ethics has a well-documented habit of beating Wall Street at its own game. Compare Capitol Hill's trading activity against one of Wall Street's premier institutional machines—Goldman Sachs (via its flagship Goldman Sachs U.S. Equity Insights Fund, GSELX) and the S&P 500 from 2020 to 2024:\n2020: +18.26% (S&P 500: +16.3%)\n2021: +29.58% (S&P 500: +26.9%)\n2022: -19.33% (S&P 500: -19.5%)\n2023: +23.56% (S&P 500: +24.3%)\n2024: +28.84% (S&P 500: +23.3%)\n5-Year Annualized Average (2020–2024): roughly +14.5% to +16.0%",
-      "Across that exact same five-year stretch, active traders in Congress—including key committee members on the dais—routinely outperformed both Goldman Sachs and the broader market. The richest irony of all? While lawmakers were waving the regulatory stick and shouting about national security, Nvidia (NVDA) was one of the most heavily bought and traded stocks on Capitol Hill.",
-      "The Tragedy of the System\nPut those numbers side by side, and the whole performance turns your stomach.",
-      "Jensen Huang spent thirty years turning a sketch in a Denny's booth into the computing backbone of the twenty-first century. Along the way, he created millions of high-paying jobs, trillions in wealth, and the hardware pushing humanity into the age of artificial intelligence.",
-      "And who sat across the table, wagging fingers, throwing around felony threats, and questioning his integrity?",
-      "Twelve career politicians—split neatly down the middle, six Democrats and six Republicans—who together haven't built $120,000 worth of real value in an open market. Their only real talent is holding a gavel, hogging a microphone, drawing a taxpayer-funded salary, and trading ahead of the very policies they write.",
-      "A collection of bloodsucking parasites feeding off the national economy—people who, in a functioning system, would be facing prison sentences for insider trading and rent-seeking—are sitting in marble halls, casually humiliating and wasting the time of the entrepreneur creating more value for the world than anyone else alive.",
-      "Call it oversight if you want. Call it national security. In truth, when a country's political machinery lets its most useless parasites put its greatest builders on trial, it isn't just an insult to Jensen Huang. It is a damning indictment of the country itself, and the tragedy of a broken system."
+      "In technology and power, momentum is easy to celebrate; restraint is much harder to define. Yet across today’s dispatches, the most urgent questions are about limits—where systems must stop, where they fall short, and where appearances deceive.",
+      "Nowhere is that tension sharper than in artificial intelligence. OpenAI’s chief scientist, Jakub Pachocki, is warning that an unchecked AI arms race demands a clear “stopping point.” At the same time, Microsoft’s president notes that models are beginning to converse in a language humans cannot understand, floating pre-release testing and the authority to halt systems deemed too dangerous. Even in everyday operations, the boundary matters: multi-site teams are learning exactly what an AI analyst can—and cannot—solve.",
+      "Elsewhere, lines are being drawn in business and politics. Tesla and SpaceX abandoned merger talks after failing to agree on terms, keeping Elon Musk’s empire divided. In Washington, Senator Ron Wyden is urging Democrats not to compromise with the GOP as they push to lower drug prices, restore ACA subsidies, and expand Medicare. Meanwhile, the biotech sector faces its own reckoning, with Sanofi’s new R&D chief admitting the company is “lagging” even as GLP-1 telehealth firms face scrutiny for cutting corners.",
+      "Science, by contrast, thrives by looking past surface limits. Researchers found that a compound called furapyrrodole can actually repair neurons and restore lost myelin in multiple sclerosis, moving beyond merely slowing the disease. At EPFL, a new theory promises steadier control over superheated fusion plasma, while planetary models reveal that Uranus and Neptune—long treated as twins—carry hidden chemistry pointing to vastly different origins.",
+      "Art reminds us why those deeper layers matter. Whether through Doris Salcedo’s spectral, life-size house woven from human hair and wire, or Warsaw’s booming galleries pushing back against the weight of history, progress isn’t just about speed. It is about knowing what to hold, what to mend, and when to pause."
     ],
-    "wordCount": 688,
-    "heroImage": "https://i.abcnewsfe.com/a/710fed84-d53c-4d33-aedb-2733def91c77/261203_thumbnail_warren_huang.00_01_52_19.Still001_hpMain_4x3.jpg",
-    "heroCredit": "OpenAI's chief scientist: “We must establish a stopping point”",
-    "heroSource": "MIT Technology Review",
-    "heroSourceUrl": "https://i.abcnewsfe.com/a/710fed84-d53c-4d33-aedb-2733def91c77/261203_thumbnail_warren_huang.00_01_52_19.Still001_hpMain_4x3.jpg",
+    "wordCount": 308,
+    "heroImage": "https://neurosciencenews.com/files/2026/12/myelin-compound-ms-neuroscience-1155x770.jpg",
+    "heroCredit": "Compound Repairs Neurons and Restores Myelin in Multiple Sclerosis",
+    "heroSource": "Neuroscience News",
+    "heroSourceUrl": "https://neurosciencenews.com/furapyrrodole-neurogenesis-myelin-ms-32466/",
     "headlines": [
+      {
+        "title": "The Unbearable Lightness: Around Warsaw's Galleries",
+        "source": "Artforum",
+        "category": "art",
+        "sourceUrl": "https://www.artforum.com/columns/the-unbearable-lightness-1234765282/",
+        "summary": "In Warsaw, a booming art scene counters the weight of history.",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/12/KRAJOBRAZ_WOJNY_wystawa_Bartka_Kielbowicza_fot.-Marta-Ankiersztejn-16.jpg?w=650"
+      },
+      {
+        "title": "STAT+: Wyden memo lays out health care goals and cautions against compromising with GOP",
+        "source": "STAT News",
+        "category": "biotech",
+        "sourceUrl": "https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare/?utm_campaign=rss",
+        "summary": "Oregon Sen. Ron Wyden wants Democrats to lower drug costs, restore ACA subsidies and expand Medicare benefits.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP26154561601645-1-1024x576.jpg"
+      },
+      {
+        "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+        "source": "Ars Technica",
+        "category": "general",
+        "sourceUrl": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+        "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg"
+      },
+      {
+        "title": "Compound Repairs Neurons and Restores Myelin in Multiple Sclerosis",
+        "source": "Neuroscience News",
+        "category": "neuroscience",
+        "sourceUrl": "https://neurosciencenews.com/furapyrrodole-neurogenesis-myelin-ms-32466/",
+        "summary": "Current multiple sclerosis drugs can slow immune attacks, but repairing damaged neurons and rebuilding lost myelin remains a major challenge. Researchers discovered that a compound named furapyrrodole activates the…",
+        "image": "https://neurosciencenews.com/files/2026/12/myelin-compound-ms-neuroscience-1155x770.jpg"
+      },
+      {
+        "title": "AI in Operations Management: What an AI Analyst Can and Can’t Do for Multi-Site Teams",
+        "source": "Robotics & Automation News",
+        "category": "robotics",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/08/ai-in-operations-management-what-an-ai-analyst-can-and-cant-do-for-multi-site-teams/108294/",
+        "summary": "Operations leaders who run many sites, whether plants, warehouses, stores or service locations, spend a large part of every week assembling answers. Which sites are falling behind? What's driving it? What should each…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/AI-in-Operations-Management-2.jpg"
+      },
       {
         "title": "OpenAI's chief scientist: “We must establish a stopping point”",
         "source": "MIT Technology Review",
@@ -61,6 +87,14 @@
         "image": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-1024x576.jpg"
       },
       {
+        "title": "What Holds Us Together, What Pulls Us Apart",
+        "source": "Chronicle of Convergence · Editorial",
+        "category": "editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-06.html",
+        "summary": "Hidden forces, quiet builders, and the fight for recognition.",
+        "image": "https://www.sciencedaily.com/images/1920/nuclear-fusion-reactor-tokamak-heated-plasma.webp"
+      },
+      {
         "title": "Tesla and SpaceX Abandon Merger Talks",
         "source": "NYT Technology",
         "category": "general",
@@ -83,60 +117,35 @@
         "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
         "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four…",
         "image": "https://www.sciencedaily.com/images/1920/nuclear-fusion-reactor-tokamak-heated-plasma.webp"
-      },
-      {
-        "title": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
-        "source": "NYT Technology",
-        "category": "general",
-        "sourceUrl": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
-        "summary": "He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.",
-        "image": ""
-      },
-      {
-        "title": "Just 20 minutes of exercise may match a key brain benefit of sleep",
-        "source": "ScienceDaily",
-        "category": "neuroscience",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
-        "summary": "A short workout may be just as effective as a 90-minute nap at protecting memory after a sleepless night. Researchers found that both strategies improved memory performance by about 22%, despite working in remarkably…",
-        "image": "https://www.sciencedaily.com/images/1920/neuroscience-brain-boost-glow.webp"
-      },
-      {
-        "title": "Mitsubishi Electric to launch building-robot integration service across Asian markets",
-        "source": "Robotics & Automation News",
-        "category": "robotics",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/06/mitsubishi-electric-to-launch-building-robot-integration-service-across-asian-markets/108168/",
-        "summary": "Mitsubishi Electric Building Solutions (MEBS) has announced plans to launch a new Building-Robot Integration Service in Malaysia, Singapore, Thailand and Taiwan in April 2027, enabling service robots to operate…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/mitsubishi-electric-building-solutions-1.jpg"
-      },
-      {
-        "title": "The same physics that holds matter together could be driving the universe apart",
-        "source": "ScienceDaily",
-        "category": "space",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
-        "summary": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious…",
-        "image": "https://www.sciencedaily.com/images/1920/astrophysics-atomic-physics.webp"
-      },
-      {
-        "title": "Palantir Holiday Party at Pioneer Works Ignites Firestorm of Criticism [updated]",
-        "source": "Artforum",
-        "category": "art",
-        "sourceUrl": "https://www.artforum.com/news/palantir-holiday-party-at-pioneer-works-ignites-firestorm-1234765261/",
-        "summary": "Brooklyn nonprofit arts space Pioneer Works has sparked outrage among artists, staffers, and supporters after renting its space to defense technology firm Palantir for the company’s December 3 holiday party. Palantir…",
-        "image": "https://www.artforum.com/wp-content/uploads/2019/01/article0_large-26.jpg?w=650"
-      },
-      {
-        "title": "Light reveals the invisible flaws in next-generation semiconductors",
-        "source": "ScienceDaily",
-        "category": "energy",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
-        "summary": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit. The discovery could help scientists engineer more reliable materials for advanced…",
-        "image": "https://www.sciencedaily.com/images/1920/moire-heterostructure-hidden-disorder.webp"
       }
     ],
-    "publishedAt": "2026-12-07T20:13:59.240Z"
+    "publishedAt": "2026-12-08T21:09:01.856Z"
   },
   "drafts": {},
   "history": [
+    {
+      "id": "ed_2026-12-08",
+      "publishDate": "2026-12-08",
+      "status": "published",
+      "updatedAt": "2026-12-08T21:09:01.856Z",
+      "title": "Where to Draw the Line",
+      "dek": "Knowing when to halt, and what lies beneath.",
+      "authorName": "Dr. Wallace Lynch",
+      "authorTitle": "Editor in Chief",
+      "paragraphs": [
+        "In technology and power, momentum is easy to celebrate; restraint is much harder to define. Yet across today’s dispatches, the most urgent questions are about limits—where systems must stop, where they fall short, and where appearances deceive.",
+        "Nowhere is that tension sharper than in artificial intelligence. OpenAI’s chief scientist, Jakub Pachocki, is warning that an unchecked AI arms race demands a clear “stopping point.” At the same time, Microsoft’s president notes that models are beginning to converse in a language humans cannot understand, floating pre-release testing and the authority to halt systems deemed too dangerous. Even in everyday operations, the boundary matters: multi-site teams are learning exactly what an AI analyst can—and cannot—solve.",
+        "Elsewhere, lines are being drawn in business and politics. Tesla and SpaceX abandoned merger talks after failing to agree on terms, keeping Elon Musk’s empire divided. In Washington, Senator Ron Wyden is urging Democrats not to compromise with the GOP as they push to lower drug prices, restore ACA subsidies, and expand Medicare. Meanwhile, the biotech sector faces its own reckoning, with Sanofi’s new R&D chief admitting the company is “lagging” even as GLP-1 telehealth firms face scrutiny for cutting corners.",
+        "Science, by contrast, thrives by looking past surface limits. Researchers found that a compound called furapyrrodole can actually repair neurons and restore lost myelin in multiple sclerosis, moving beyond merely slowing the disease. At EPFL, a new theory promises steadier control over superheated fusion plasma, while planetary models reveal that Uranus and Neptune—long treated as twins—carry hidden chemistry pointing to vastly different origins.",
+        "Art reminds us why those deeper layers matter. Whether through Doris Salcedo’s spectral, life-size house woven from human hair and wire, or Warsaw’s booming galleries pushing back against the weight of history, progress isn’t just about speed. It is about knowing what to hold, what to mend, and when to pause."
+      ],
+      "wordCount": 308,
+      "heroImage": "https://neurosciencenews.com/files/2026/12/myelin-compound-ms-neuroscience-1155x770.jpg",
+      "heroCredit": "Compound Repairs Neurons and Restores Myelin in Multiple Sclerosis",
+      "heroSource": "Neuroscience News",
+      "heroSourceUrl": "https://neurosciencenews.com/furapyrrodole-neurogenesis-myelin-ms-32466/",
+      "publishedAt": "2026-12-08T21:09:01.856Z"
+    },
     {
       "id": "ed_2026-12-07",
       "publishDate": "2026-12-07",
@@ -1446,30 +1455,6 @@
       "heroSource": "Artforum",
       "heroSourceUrl": "https://www.artforum.com/news/robert-stein-named-executive-director-of-amon-carter-museum-1234758971/",
       "publishedAt": "2026-09-09T19:08:17.913Z"
-    },
-    {
-      "id": "ed_2026-09-08",
-      "publishDate": "2026-09-08",
-      "status": "published",
-      "createdAt": "2026-09-09T05:53:32.621Z",
-      "updatedAt": "2026-09-09T05:53:45.421Z",
-      "title": "No name on the door",
-      "dek": "Agents that plan for the unexpected. Three hundred homes that did not ask.",
-      "paragraphs": [
-        "Danijar Hafner's office in San Francisco's SoMa district sits mostly empty. The startup is in stealth. There is no name on the door. He is building agents that can plan ahead for the unexpected. On the day MIT Technology Review visits, one other person is there.",
-        "On Tuesday, September 8, 2026, we hold that empty room to one pressure: who still gets to refuse the plan that arrives without a name.",
-        "The housing authority in Concord, New Hampshire, put Minut sensors in three hundred public homes. Noise. Motion. Tenants are suing to take them out. The FDA warned an API supplier about residue on the walls, a corroded product line, and open-toed sandals. Then it named the acting heads of the drug and vaccine centers to permanent jobs. Stability, after the exits. NextEra closed a Department of Energy loan of up to $1.9 billion to restart a shuttered nuclear plant in Iowa. Roanoke's schools are building solar and battery microgrids for ice and heat.",
-        "Lucien Smith has died at thirty-seven. Painting, public work, restaurants. An Argentina court ordered a Nazi-looted Old Master portrait returned to the heir of Jacques Goudstikker, from a private collection, through a criminal case. Phaidon will publish more than two hundred works on fungi. Sony is still killing the game disc in January 2028. The last plant is not closing as fast as we thought. Jaden Caradine wanted to be an engineer at eight. He took the Corps, then Embry-Riddle, then NASA. Nature posted an author correction on AhR inhibition and axon regeneration: a stress-growth switch, revised.",
-        "An unnamed door. A sensor in the wall. A plant that was dead. Convergence is not the agent that plans ahead. It is whether the unexpected still belongs to the person who lives in the room."
-      ],
-      "wordCount": 297,
-      "authorName": "Dr. Wallace Lynch",
-      "authorTitle": "Editor in Chief",
-      "heroImage": "https://wp.technologyreview.com/wp-content/uploads/2026/08/Danijar-0G6A8052-2.jpg?resize=1200,600",
-      "heroCredit": "Danijar Hafner. MIT Technology Review",
-      "heroSource": "MIT Technology Review",
-      "heroSourceUrl": "https://www.technologyreview.com/2026/09/08/1142088/danijar-hafner-developing-plan-ahead-agents/",
-      "publishedAt": "2026-09-09T05:53:45.421Z"
     }
   ],
   "usedHeroImages": [
@@ -1760,6 +1745,7 @@
     "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg",
     "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_334785042-1024x576.jpeg",
     "https://www.sciencedaily.com/images/1920/nuclear-fusion-reactor-tokamak-heated-plasma.webp",
-    "https://i.abcnewsfe.com/a/710fed84-d53c-4d33-aedb-2733def91c77/261203_thumbnail_warren_huang.00_01_52_19.Still001_hpMain_4x3.jpg"
+    "https://i.abcnewsfe.com/a/710fed84-d53c-4d33-aedb-2733def91c77/261203_thumbnail_warren_huang.00_01_52_19.Still001_hpMain_4x3.jpg",
+    "https://neurosciencenews.com/files/2026/12/myelin-compound-ms-neuroscience-1155x770.jpg"
   ]
 }
