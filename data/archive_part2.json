@@ -1,5 +1,86 @@
 [
   {
+    "batchId": "auto_2026-09-07T22-19",
+    "scannedAt": "2026-09-07T22:19:09.789Z",
+    "items": [
+      {
+        "id": "auto_2026-09-07T22-19_1",
+        "rank": 1,
+        "title": "Audi’s new A2 E-tron is its most affordable and efficient EV yet",
+        "category": "general",
+        "summary": "When shopping for an electric vehicle, affordability is becoming a more common trait. But affordable and energy efficient is truly a rare breed. Often you have to sacrifice one for the other. Want something affordable?…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/A264389_large.jpg?quality=90&strip=all&crop=0%2C15.107708235453%2C100%2C69.784583529094&w=1200",
+        "source": "The Verge",
+        "sourceUrl": "https://www.theverge.com/transportation/991081/audi-a2-etron-ev-specs-price",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-07T22-19_2",
+        "rank": 2,
+        "title": "Argentina court orders return of Nazi-looted Old Master portrait to Jewish dealer’s heir",
+        "category": "art",
+        "summary": "Lawyers for the heir, a descendant of the Dutch dealer Jacques Goudstikker, say the outcome is ‘unprecedented’ as it involves the recovery of a work held in private hands through a criminal case",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/69bf95ddee3b84c28f3c5ab3ab3e5a54cbf9de51-2000x1687.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/09/07/nazi-looted-old-master-portrait-argentina-restitution-jacques-goudstikker-heirs",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-07T22-19_3",
+        "rank": 3,
+        "title": "Author Correction: AhR inhibition promotes axon regeneration via a stress–growth switch",
+        "category": "biotech",
+        "summary": "Nature, Published online: 07 September 2026; doi:10.1038/s41586-026-11103-4 Author Correction: AhR inhibition promotes axon regeneration via a stress–growth switch",
+        "image": "",
+        "source": "Nature",
+        "sourceUrl": "https://www.nature.com/articles/s41586-026-11103-4",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-07T22-19_4",
+        "rank": 4,
+        "title": "This lifestyle program improved cognition 55% more than basic health advice",
+        "category": "neuroscience",
+        "summary": "Older adults at risk of dementia improved their memory and thinking after following lifestyle programs combining exercise, healthy eating, cognitive training, and social engagement. Those who received regular coaching…",
+        "image": "https://www.sciencedaily.com/images/1920/smiling-senior-man-strength-fitness-exercise.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/09/260903064246.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-07T22-19_5",
+        "rank": 5,
+        "title": "Video Friday: Digit Redecorates",
+        "category": "robotics",
+        "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us…",
+        "image": "https://spectrum.ieee.org/media-library/humanoid-robot-tidies-an-orange-couch-while-a-person-watches-in-a-modern-living-room.gif?id=67725697&width=980",
+        "source": "IEEE Spectrum",
+        "sourceUrl": "https://spectrum.ieee.org/video-friday-agility-robotics-digit",
+        "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "editorial_2026-09-07",
+    "scannedAt": "2026-09-07T17:55:14.618Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-09-07",
+        "rank": 0,
+        "title": "You sit down",
+        "category": "editorial",
+        "summary": "The machine finds the vein. Two heart trials stop.",
+        "image": "https://spectrum.ieee.org/media-library/an-older-silver-haired-woman-seated-at-automated-medical-device-with-a-robotic-arm-drawing-blood.jpg?id=67726417&width=1200&quality=85",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-09-07.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-09-07",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-09-07T16-41",
     "scannedAt": "2026-09-07T16:41:30.926Z",
     "items": [
@@ -3177,87 +3258,6 @@
         "image": "https://spectrum.ieee.org/media-library/close-up-of-a-sensor-for-a-robotic-fingertip-and-raised-relief-images-of-a-leaf-and-a-u-s-penny.jpg?id=67542077&width=980",
         "source": "IEEE Spectrum",
         "sourceUrl": "https://spectrum.ieee.org/robot-finger",
-        "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-07-27",
-    "scannedAt": "2026-07-27T23:46:40.604Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-07-27",
-        "rank": 0,
-        "title": "Convergence of neural consolidation and civic coordination",
-        "category": "editorial",
-        "summary": "Memory consolidation during sleep is not a solo act. A new study maps a three-region circuit—orbitofrontal cortex, thalamus, and hippocampus—and shows how epileptic spikes sever the conversation. What we keep depends on…",
-        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/11/SES-Press-Release_SES-Completes-Acquisition-of-Intelsat_image-scaled-1.jpg?fit=1024%2C576&ssl=1",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-07-27.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-07-27",
-        "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-07-27T20-57",
-    "scannedAt": "2026-07-27T20:57:37.248Z",
-    "items": [
-      {
-        "id": "auto_2026-07-27T20-57_1",
-        "rank": 1,
-        "title": "STAT+: HIV resurgence is feared as global funding to combat the disease falls 18%",
-        "category": "biotech",
-        "summary": "The world risks a resurgence of the HIV epidemic after international financing to combat the disease suffered a “profound shock” last year, according to a new report from UNAIDS.",
-        "image": "https://www.statnews.com/wp-content/uploads/2023/11/AdobeStock_658340371-e1699309224459-1024x576.jpeg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/pharmalot/2026/07/27/hiv-resurgence-is-feared-as-global-fund-to-combat-the-disease-falls-18-percent/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-27T20-57_2",
-        "rank": 2,
-        "title": "3-Region Neural Circuit Required for Sleep Memory",
-        "category": "neuroscience",
-        "summary": "A new study reveals that memory consolidation during sleep requires coordinated signaling among the orbitofrontal cortex, thalamus, and hippocampus, and shows how epileptic spikes break this circuit.",
-        "image": "https://neurosciencenews.com/files/2026/07/sleep-memory-consolidation-neurosience-1155x770.jpg",
-        "source": "Neuroscience News",
-        "sourceUrl": "https://neurosciencenews.com/sleep-memory-epilepsy-neuroscience-31138/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-27T20-57_3",
-        "rank": 3,
-        "title": "The Smithsonian Is Not the President's Museum",
-        "category": "art",
-        "summary": "The Trump administration’s latest order marks an unprecedented effort to subordinate one of America's foremost public institutions to partisan power.",
-        "image": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/2026/07/GettyImages-2230033223.jpg",
-        "source": "Hyperallergic",
-        "sourceUrl": "https://hyperallergic.com/the-smithsonian-is-not-the-presidents-museum/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-27T20-57_4",
-        "rank": 4,
-        "title": "Upper C-band auction offers another lift for GEO industry",
-        "category": "space",
-        "summary": "Satellite operators have welcomed the prospect of reaping more than $6 billion for quickly clearing upper C-band spectrum the FCC aims to auction next year, with billions more set to cover new geostationary spacecraft…",
-        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/11/SES-Press-Release_SES-Completes-Acquisition-of-Intelsat_image-scaled-1.jpg?fit=1024%2C576&ssl=1",
-        "source": "SpaceNews",
-        "sourceUrl": "https://spacenews.com/upper-c-band-auction-offers-another-lift-for-geo-industry/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-27T20-57_5",
-        "rank": 5,
-        "title": "What Problems Can Raspberry Pi Solve for Businesses Using Multiple Displays?",
-        "category": "robotics",
-        "summary": "Managing several display screens across one location or multiple sites can become difficult without the right system. Different content, inconsistent updates, and manual changes take valuable time away from daily…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/07/raspberry-pi-1.jpg",
-        "source": "Robotics & Automation News",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/07/27/what-problems-can-raspberry-pi-solve-for-businesses-using-multiple-displays/103641/",
         "fromX": false
       }
     ]

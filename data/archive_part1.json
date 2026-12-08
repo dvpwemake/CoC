@@ -1,5 +1,86 @@
 [
   {
+    "batchId": "editorial_2026-10-22",
+    "scannedAt": "2026-10-22T17:30:49.134Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-10-22",
+        "rank": 0,
+        "title": "The Fragility of Progress",
+        "category": "editorial",
+        "summary": "Technological leaps clash with societal fractures and systemic vulnerabilities.",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/10/ssc-20261021-s00947h.jpg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-10-22.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-10-22",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
+    "batchId": "auto_2026-10-21T22-49",
+    "scannedAt": "2026-10-21T22:49:29.294Z",
+    "items": [
+      {
+        "id": "auto_2026-10-21T22-49_1",
+        "rank": 1,
+        "title": "Anthropic Joins the A.I. Agent Race With Claude Duet",
+        "category": "general",
+        "summary": "The tool, which is not yet widely available, will compete with OpenAI’s dots and Meta’s Muse. It is built for work and not personal errands.",
+        "image": "https://static01.nyt.com/images/2026/10/21/business/21biz-anthropic-agent-handout-02/21biz-anthropic-agent-handout-02-mediumSquareAt3X.png",
+        "source": "NYT Technology",
+        "sourceUrl": "https://www.nytimes.com/2026/10/21/technology/anthropic-ai-agent-claude-duet.html",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-21T22-49_2",
+        "rank": 2,
+        "title": "Rioting does not deter big-ticket sales at Art Basel Paris",
+        "category": "art",
+        "summary": "A flurry of seven- and eight-figure works were snapped up on the opening days of the fair",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/a4a21eb425f87c814090d5bd9d99b25123d0f357-2480x1653.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/10/21/riots-do-not-deter-big-ticket-sales-at-art-basel-paris",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-21T22-49_3",
+        "rank": 3,
+        "title": "How Small and Medium-Sized Trucking Fleets Can Benefit from AI Dash Cameras",
+        "category": "robotics",
+        "summary": "Running a small or medium-sized trucking fleet means balancing safety, operating costs, driver performance, and customer expectations every day. In-cab safety solutions such as cameras can help carriers gain better…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/gps-tab-dash-cam-2.png",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/10/21/how-small-and-medium-sized-trucking-fleets-can-benefit-from-ai-dash-cameras/106179/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-21T22-49_4",
+        "rank": 4,
+        "title": "STAT+: CMS extends fraud crackdown to New York’s adult day care program",
+        "category": "biotech",
+        "summary": "CMS is cracking down on adult day cares in New York, part of a broader focus on alleged health care fraud.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/10/GettyImages-2301169427-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/10/21/cms-medicaid-fraud-nyc-adult-daycare-operators/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-21T22-49_5",
+        "rank": 5,
+        "title": "NASA Conducts RS-25 Engine Test in Support of Future Artemis Missions",
+        "category": "space",
+        "summary": "NASA tested RS-25 engine No. 10001 on Oct. 21 on the Fred Haise Test Stand at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. Test teams fired the developmental engine for almost eight-and-a-half minutes…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/10/ssc-20261021-s00947h.jpg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/image-article/rs-25-engine-test-in-support-of-future-artemis-missions/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "editorial_2026-10-21",
     "scannedAt": "2026-10-21T16:31:18.528Z",
     "kind": "editorial_archive",
@@ -3178,87 +3259,6 @@
         "source": "Canary Media",
         "sourceUrl": "https://www.canarymedia.com/articles/nuclear/shuttered-nuclear-plant-in-iowa-gets-1-9b-federal-loan-to-restart",
         "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-09-07T22-19",
-    "scannedAt": "2026-09-07T22:19:09.789Z",
-    "items": [
-      {
-        "id": "auto_2026-09-07T22-19_1",
-        "rank": 1,
-        "title": "Audi’s new A2 E-tron is its most affordable and efficient EV yet",
-        "category": "general",
-        "summary": "When shopping for an electric vehicle, affordability is becoming a more common trait. But affordable and energy efficient is truly a rare breed. Often you have to sacrifice one for the other. Want something affordable?…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/A264389_large.jpg?quality=90&strip=all&crop=0%2C15.107708235453%2C100%2C69.784583529094&w=1200",
-        "source": "The Verge",
-        "sourceUrl": "https://www.theverge.com/transportation/991081/audi-a2-etron-ev-specs-price",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-07T22-19_2",
-        "rank": 2,
-        "title": "Argentina court orders return of Nazi-looted Old Master portrait to Jewish dealer’s heir",
-        "category": "art",
-        "summary": "Lawyers for the heir, a descendant of the Dutch dealer Jacques Goudstikker, say the outcome is ‘unprecedented’ as it involves the recovery of a work held in private hands through a criminal case",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/69bf95ddee3b84c28f3c5ab3ab3e5a54cbf9de51-2000x1687.jpg?w=140",
-        "source": "The Art Newspaper",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/09/07/nazi-looted-old-master-portrait-argentina-restitution-jacques-goudstikker-heirs",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-07T22-19_3",
-        "rank": 3,
-        "title": "Author Correction: AhR inhibition promotes axon regeneration via a stress–growth switch",
-        "category": "biotech",
-        "summary": "Nature, Published online: 07 September 2026; doi:10.1038/s41586-026-11103-4 Author Correction: AhR inhibition promotes axon regeneration via a stress–growth switch",
-        "image": "",
-        "source": "Nature",
-        "sourceUrl": "https://www.nature.com/articles/s41586-026-11103-4",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-07T22-19_4",
-        "rank": 4,
-        "title": "This lifestyle program improved cognition 55% more than basic health advice",
-        "category": "neuroscience",
-        "summary": "Older adults at risk of dementia improved their memory and thinking after following lifestyle programs combining exercise, healthy eating, cognitive training, and social engagement. Those who received regular coaching…",
-        "image": "https://www.sciencedaily.com/images/1920/smiling-senior-man-strength-fitness-exercise.webp",
-        "source": "ScienceDaily",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/09/260903064246.htm",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-07T22-19_5",
-        "rank": 5,
-        "title": "Video Friday: Digit Redecorates",
-        "category": "robotics",
-        "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us…",
-        "image": "https://spectrum.ieee.org/media-library/humanoid-robot-tidies-an-orange-couch-while-a-person-watches-in-a-modern-living-room.gif?id=67725697&width=980",
-        "source": "IEEE Spectrum",
-        "sourceUrl": "https://spectrum.ieee.org/video-friday-agility-robotics-digit",
-        "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-09-07",
-    "scannedAt": "2026-09-07T17:55:14.618Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-09-07",
-        "rank": 0,
-        "title": "You sit down",
-        "category": "editorial",
-        "summary": "The machine finds the vein. Two heart trials stop.",
-        "image": "https://spectrum.ieee.org/media-library/an-older-silver-haired-woman-seated-at-automated-medical-device-with-a-robotic-arm-drawing-blood.jpg?id=67726417&width=1200&quality=85",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-09-07.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-09-07",
-        "authorName": "Dr. Wallace Lynch"
       }
     ]
   }

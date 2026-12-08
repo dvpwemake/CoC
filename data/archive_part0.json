@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-08T04-40",
+    "scannedAt": "2026-12-08T04:40:37.129Z",
+    "items": [
+      {
+        "id": "auto_2026-12-08T04-40_1",
+        "rank": 1,
+        "title": "Leader of Canadian Museum for Human Rights resigns amid scandal over Palestine exhibition",
+        "category": "art",
+        "summary": "Isha Khan had been a vocal defender of a small show at the Winnipeg museum devoted to the Nakba and its legacy in the Canadian Muslim community",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/35dadaccb1081b71f86c7b6ab4aa50aaea0f2dbe-2000x2000.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/07/isha-khan-resigns-leader-canadian-museum-human-rights-palestine-exhibition-scandal",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-08T04-40_2",
+        "rank": 2,
+        "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+        "category": "general",
+        "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg",
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-08T04-40_3",
+        "rank": 3,
+        "title": "STAT+: Public health leaders approve new definition for measles-associated deaths",
+        "category": "biotech",
+        "summary": "A public health group adopted a new standard for what constitutes a death associated with measles, hoping to improve understanding about the disease’s impact.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2306274444-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-08T04-40_4",
+        "rank": 4,
+        "title": "NASA's Roman Space Telescope First Images Revealed",
+        "category": "space",
+        "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA's Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-08T04-40_5",
+        "rank": 5,
+        "title": "Brain Fluid Flow Accelerates Parkinson’s Protein Clumping",
+        "category": "neuroscience",
+        "summary": "Understanding Parkinson's disease and Lewy body dementia requires more than biochemistry, it also takes physics. Researchers discovered that gentle fluid flow inside the brain uses mechanical stress to pack nanoscale…",
+        "image": "https://neurosciencenews.com/files/2026/12/alpha-synuclein-flow-neuroscience-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/alpha-synuclein-parkinsons-flow-32463/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-07T14-18",
     "scannedAt": "2026-12-07T14:18:58.711Z",
     "items": [
@@ -57,6 +118,26 @@
         "source": "ScienceDaily",
         "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
         "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "editorial_2026-12-06",
+    "scannedAt": "2026-12-07T00:14:40.683Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-06",
+        "rank": 0,
+        "title": "What Holds Us Together, What Pulls Us Apart",
+        "category": "editorial",
+        "summary": "Hidden forces, quiet builders, and the fight for recognition.",
+        "image": "https://www.sciencedaily.com/images/1920/nuclear-fusion-reactor-tokamak-heated-plasma.webp",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-06.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-06",
+        "authorName": "Dr. Wallace Lynch"
       }
     ]
   },
@@ -3382,87 +3463,6 @@
         "image": "https://neurosciencenews.com/files/2026/10/math-fractions-numbers-neuroscience-1155x770.jpg",
         "source": "Neuroscience News",
         "sourceUrl": "https://neurosciencenews.com/brain-math-fractions-31334/",
-        "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-10-22",
-    "scannedAt": "2026-10-22T17:30:49.134Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-10-22",
-        "rank": 0,
-        "title": "The Fragility of Progress",
-        "category": "editorial",
-        "summary": "Technological leaps clash with societal fractures and systemic vulnerabilities.",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/10/ssc-20261021-s00947h.jpg",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-10-22.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-10-22",
-        "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-10-21T22-49",
-    "scannedAt": "2026-10-21T22:49:29.294Z",
-    "items": [
-      {
-        "id": "auto_2026-10-21T22-49_1",
-        "rank": 1,
-        "title": "Anthropic Joins the A.I. Agent Race With Claude Duet",
-        "category": "general",
-        "summary": "The tool, which is not yet widely available, will compete with OpenAI’s dots and Meta’s Muse. It is built for work and not personal errands.",
-        "image": "https://static01.nyt.com/images/2026/10/21/business/21biz-anthropic-agent-handout-02/21biz-anthropic-agent-handout-02-mediumSquareAt3X.png",
-        "source": "NYT Technology",
-        "sourceUrl": "https://www.nytimes.com/2026/10/21/technology/anthropic-ai-agent-claude-duet.html",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-21T22-49_2",
-        "rank": 2,
-        "title": "Rioting does not deter big-ticket sales at Art Basel Paris",
-        "category": "art",
-        "summary": "A flurry of seven- and eight-figure works were snapped up on the opening days of the fair",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/a4a21eb425f87c814090d5bd9d99b25123d0f357-2480x1653.jpg?w=140",
-        "source": "The Art Newspaper",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/10/21/riots-do-not-deter-big-ticket-sales-at-art-basel-paris",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-21T22-49_3",
-        "rank": 3,
-        "title": "How Small and Medium-Sized Trucking Fleets Can Benefit from AI Dash Cameras",
-        "category": "robotics",
-        "summary": "Running a small or medium-sized trucking fleet means balancing safety, operating costs, driver performance, and customer expectations every day. In-cab safety solutions such as cameras can help carriers gain better…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/gps-tab-dash-cam-2.png",
-        "source": "Robotics & Automation News",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/10/21/how-small-and-medium-sized-trucking-fleets-can-benefit-from-ai-dash-cameras/106179/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-21T22-49_4",
-        "rank": 4,
-        "title": "STAT+: CMS extends fraud crackdown to New York’s adult day care program",
-        "category": "biotech",
-        "summary": "CMS is cracking down on adult day cares in New York, part of a broader focus on alleged health care fraud.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/10/GettyImages-2301169427-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/10/21/cms-medicaid-fraud-nyc-adult-daycare-operators/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-21T22-49_5",
-        "rank": 5,
-        "title": "NASA Conducts RS-25 Engine Test in Support of Future Artemis Missions",
-        "category": "space",
-        "summary": "NASA tested RS-25 engine No. 10001 on Oct. 21 on the Fred Haise Test Stand at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. Test teams fired the developmental engine for almost eight-and-a-half minutes…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/10/ssc-20261021-s00947h.jpg",
-        "source": "NASA",
-        "sourceUrl": "https://www.nasa.gov/image-article/rs-25-engine-test-in-support-of-future-artemis-missions/",
         "fromX": false
       }
     ]
