@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-09T22-48",
+    "scannedAt": "2026-12-09T22:48:17.746Z",
+    "items": [
+      {
+        "id": "auto_2026-12-09T22-48_1",
+        "rank": 1,
+        "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+        "category": "general",
+        "summary": "Critics warn that the protectionist legislation, which must still pass the Senate, could hinder American automakers’ ability to compete internationally.",
+        "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09biz-china-car-ban-whqt/09biz-china-car-ban-whqt-mediumSquareAt3X.jpg",
+        "source": "NYT Technology",
+        "sourceUrl": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-09T22-48_2",
+        "rank": 2,
+        "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+        "category": "space",
+        "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-09T22-48_3",
+        "rank": 3,
+        "title": "Poor Foot Sensation Linked to Higher Mortality in Aging",
+        "category": "neuroscience",
+        "summary": "Loss of sensation in the feet is often viewed primarily as a complication of diabetes, yet a 10-year study reveals that peripheral nerve impairment is a major, underrecognized mortality risk factor across older adults,…",
+        "image": "https://neurosciencenews.com/files/2026/12/Foot-Sensation-as-a-Key-Longevity-Marker-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/neurology-foot-sensation-mortality-32471/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-09T22-48_4",
+        "rank": 4,
+        "title": "Everything Hurts",
+        "category": "art",
+        "summary": "New works by Catherine Liu and Claudia Rankine offer inquiries into injury",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/12/image-resizer.jpg?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/columns/everything-hurts-catherine-liu-and-claudia-rankine-1234765419/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-09T22-48_5",
+        "rank": 5,
+        "title": "STAT+: Trump administration wants the Supreme Court to review Oregon drug pricing transparency law",
+        "category": "biotech",
+        "summary": "The Trump administration is urging the Supreme Court to review a prescription drug pricing transparency law in Oregon over concerns that it violates the First Amendment.",
+        "image": "https://www.statnews.com/wp-content/uploads/2023/12/AdobeStock_21652882-1024x576.jpeg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "editorial_2026-12-08",
     "scannedAt": "2026-12-08T21:09:01.856Z",
     "kind": "editorial_archive",
@@ -16,67 +77,6 @@
         "isEditorialArchive": true,
         "publishDate": "2026-12-08",
         "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-12-09T04-22",
-    "scannedAt": "2026-12-09T04:22:05.234Z",
-    "items": [
-      {
-        "id": "auto_2026-12-09T04-22_1",
-        "rank": 1,
-        "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
-        "category": "general",
-        "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
-        "source": "BBC Technology",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-09T04-22_2",
-        "rank": 2,
-        "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-        "category": "space",
-        "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was…",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg?w=1010&h=1024&fit=clip",
-        "source": "NASA",
-        "sourceUrl": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-09T04-22_3",
-        "rank": 3,
-        "title": "Pudu Robotics unveils upgraded D9 humanoid and multi-robot Smart Mall at GITEX",
-        "category": "robotics",
-        "summary": "Pudu Robotics has unveiled an upgraded version of its full-size bipedal humanoid robot, the PUDU D9, at GITEX Global 2026 in Dubai, alongside a demonstration of how different types of robots can work together in…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Pudu-D7-at-GITEX-2026-（2）.jpg",
-        "source": "Robotics & Automation News",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/09/pudu-robotics-unveils-upgraded-d9-humanoid-and-multi-robot-smart-mall-at-gitex/108342/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-09T04-22_4",
-        "rank": 4,
-        "title": "Smithsonian Looks to Congress for Approval of New Board",
-        "category": "art",
-        "summary": "The Smithsonian Institution has selected six replacements for its board of regents and submitted the names to Congress for approval. The institution, which comprises twenty-one museums in Washington D.C. and the…",
-        "image": "https://www.artforum.com/wp-content/uploads/intermediate_sizes/2020/04/featured00_square-134864.jpg?w=650",
-        "source": "Artforum",
-        "sourceUrl": "https://www.artforum.com/news/smithsonian-looks-to-congress-for-approval-of-board-1234765480/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-09T04-22_5",
-        "rank": 5,
-        "title": "STAT+: House’s government funding bill would curb White House effort to control research grants",
-        "category": "biotech",
-        "summary": "Science advocates have become concerned that an extension of the ban would fall by the wayside.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2303766523-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/?utm_campaign=rss",
-        "fromX": false
       }
     ]
   },

@@ -1,62 +1,82 @@
 [
   {
-    "batchId": "auto_2026-12-09T04-22",
-    "scannedAt": "2026-12-09T04:22:05.234Z",
+    "batchId": "auto_2026-12-09T22-48",
+    "scannedAt": "2026-12-09T22:48:17.746Z",
     "items": [
       {
-        "id": "auto_2026-12-09T04-22_1",
+        "id": "auto_2026-12-09T22-48_1",
         "rank": 1,
-        "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
+        "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
         "category": "general",
-        "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
-        "source": "BBC Technology",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+        "summary": "Critics warn that the protectionist legislation, which must still pass the Senate, could hinder American automakers’ ability to compete internationally.",
+        "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09biz-china-car-ban-whqt/09biz-china-car-ban-whqt-mediumSquareAt3X.jpg",
+        "source": "NYT Technology",
+        "sourceUrl": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
         "fromX": false
       },
       {
-        "id": "auto_2026-12-09T04-22_2",
+        "id": "auto_2026-12-09T22-48_2",
         "rank": 2,
-        "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+        "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
         "category": "space",
-        "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was…",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg?w=1010&h=1024&fit=clip",
+        "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
         "source": "NASA",
-        "sourceUrl": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+        "sourceUrl": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
         "fromX": false
       },
       {
-        "id": "auto_2026-12-09T04-22_3",
+        "id": "auto_2026-12-09T22-48_3",
         "rank": 3,
-        "title": "Pudu Robotics unveils upgraded D9 humanoid and multi-robot Smart Mall at GITEX",
-        "category": "robotics",
-        "summary": "Pudu Robotics has unveiled an upgraded version of its full-size bipedal humanoid robot, the PUDU D9, at GITEX Global 2026 in Dubai, alongside a demonstration of how different types of robots can work together in…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Pudu-D7-at-GITEX-2026-（2）.jpg",
-        "source": "Robotics & Automation News",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/09/pudu-robotics-unveils-upgraded-d9-humanoid-and-multi-robot-smart-mall-at-gitex/108342/",
+        "title": "Poor Foot Sensation Linked to Higher Mortality in Aging",
+        "category": "neuroscience",
+        "summary": "Loss of sensation in the feet is often viewed primarily as a complication of diabetes, yet a 10-year study reveals that peripheral nerve impairment is a major, underrecognized mortality risk factor across older adults,…",
+        "image": "https://neurosciencenews.com/files/2026/12/Foot-Sensation-as-a-Key-Longevity-Marker-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/neurology-foot-sensation-mortality-32471/",
         "fromX": false
       },
       {
-        "id": "auto_2026-12-09T04-22_4",
+        "id": "auto_2026-12-09T22-48_4",
         "rank": 4,
-        "title": "Smithsonian Looks to Congress for Approval of New Board",
+        "title": "Everything Hurts",
         "category": "art",
-        "summary": "The Smithsonian Institution has selected six replacements for its board of regents and submitted the names to Congress for approval. The institution, which comprises twenty-one museums in Washington D.C. and the…",
-        "image": "https://www.artforum.com/wp-content/uploads/intermediate_sizes/2020/04/featured00_square-134864.jpg?w=650",
+        "summary": "New works by Catherine Liu and Claudia Rankine offer inquiries into injury",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/12/image-resizer.jpg?w=650",
         "source": "Artforum",
-        "sourceUrl": "https://www.artforum.com/news/smithsonian-looks-to-congress-for-approval-of-board-1234765480/",
+        "sourceUrl": "https://www.artforum.com/columns/everything-hurts-catherine-liu-and-claudia-rankine-1234765419/",
         "fromX": false
       },
       {
-        "id": "auto_2026-12-09T04-22_5",
+        "id": "auto_2026-12-09T22-48_5",
         "rank": 5,
-        "title": "STAT+: House’s government funding bill would curb White House effort to control research grants",
+        "title": "STAT+: Trump administration wants the Supreme Court to review Oregon drug pricing transparency law",
         "category": "biotech",
-        "summary": "Science advocates have become concerned that an extension of the ban would fall by the wayside.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2303766523-1024x576.jpg",
+        "summary": "The Trump administration is urging the Supreme Court to review a prescription drug pricing transparency law in Oregon over concerns that it violates the First Amendment.",
+        "image": "https://www.statnews.com/wp-content/uploads/2023/12/AdobeStock_21652882-1024x576.jpeg",
         "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/?utm_campaign=rss",
+        "sourceUrl": "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss",
         "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "editorial_2026-12-08",
+    "scannedAt": "2026-12-08T21:09:01.856Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-08",
+        "rank": 0,
+        "title": "Where to Draw the Line",
+        "category": "editorial",
+        "summary": "Knowing when to halt, and what lies beneath.",
+        "image": "https://neurosciencenews.com/files/2026/12/myelin-compound-ms-neuroscience-1155x770.jpg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-08.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-08",
+        "authorName": "Dr. Wallace Lynch"
       }
     ]
   },
@@ -3423,67 +3443,6 @@
         "isEditorialArchive": true,
         "publishDate": "2026-10-24",
         "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-10-23T22-41",
-    "scannedAt": "2026-10-23T22:41:14.747Z",
-    "items": [
-      {
-        "id": "auto_2026-10-23T22-41_1",
-        "rank": 1,
-        "title": "Xbox’s first chief operating officer is out after just a few months",
-        "category": "general",
-        "summary": "Xbox's first chief operating officer (COO) is leaving after the new role was created just a few months ago. Helen Chiang is leaving Microsoft today, according to an internal Xbox memo seen by The Verge. Chiang has been…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25485116/STK048_XBOX2__B.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "source": "The Verge",
-        "sourceUrl": "https://www.theverge.com/news/1018037/xbox-chief-operating-officer-helen-chiang-departure",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-23T22-41_2",
-        "rank": 2,
-        "title": "Nov. 5: Satellite Mission Management at the Edge",
-        "category": "space",
-        "summary": "Join us to explore how emerging technologies and commercial capabilities are transforming satellite operations The post Nov. 5: Satellite Mission Management at the Edge appeared first on SpaceNews .",
-        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/2026-11-05-RTX-SpaceNews-2000-1500-scaled.jpg?fit=1024%2C768&ssl=1",
-        "source": "SpaceNews",
-        "sourceUrl": "https://spacenews.com/satellite-mission-management-at-the-edge-event/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-23T22-41_3",
-        "rank": 3,
-        "title": "STAT+: Diabetes association says ‘threat’ preceded members’ ejections, but admits policies were unclear",
-        "category": "biotech",
-        "summary": "The American Diabetes Association has issued two explanations, two reviews and an apology over its June convention. A Friday report adds new twists.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/06/conference-center-e1789083632150-1024x576.jpeg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/10/23/ada-new-orleans-convention-new-report-on-controversial-june-ejections/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-23T22-41_4",
-        "rank": 4,
-        "title": "What Should Drivers Do When an Accident Report Contains Errors?",
-        "category": "robotics",
-        "summary": "Drivers involved in a car accident in Round Rock, TX, may be left with a lot to sort out, from vehicle repairs to phone calls with insurance adjusters. A single mistake on the police crash report can turn an already…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/police-report-1.jpeg",
-        "source": "Robotics & Automation News",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/10/23/what-should-drivers-do-when-an-accident-report-contains-errors/106280/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-23T22-41_5",
-        "rank": 5,
-        "title": "Philadelphia Museum of Art Receives Landmark $20 Million Gift for Education Center",
-        "category": "art",
-        "summary": "The Philadelphia Museum of Art (PMA) on October 23 announced that it was the recipient of a $20 million gift earmarked for the development of a new education center. The donation from longtime PMA supporters Julian…",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/10/2025_05_23_ms_0301.jpg?w=650",
-        "source": "Artforum",
-        "sourceUrl": "https://www.artforum.com/news/philadelphia-museum-of-art-gets-20-million-for-education-1234762045/",
-        "fromX": false
       }
     ]
   }
