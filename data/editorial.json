@@ -1,27 +1,67 @@
 {
   "published": {
-    "id": "ed_2026-12-08",
-    "publishDate": "2026-12-08",
+    "id": "ed_2026-12-09",
+    "publishDate": "2026-12-09",
     "status": "published",
-    "updatedAt": "2026-12-08T21:09:01.856Z",
-    "title": "Where to Draw the Line",
-    "dek": "Knowing when to halt, and what lies beneath.",
+    "updatedAt": "2026-12-09T19:00:56.807Z",
+    "title": "The Machines Are Speaking in Tongues—Who Holds the Leash?",
+    "dek": "AI leaders call for brakes as institutions scramble for oversight.",
     "authorName": "Dr. Wallace Lynch",
     "authorTitle": "Editor in Chief",
-    "body": "In technology and power, momentum is easy to celebrate; restraint is much harder to define. Yet across today’s dispatches, the most urgent questions are about limits—where systems must stop, where they fall short, and where appearances deceive.\n\nNowhere is that tension sharper than in artificial intelligence. OpenAI’s chief scientist, Jakub Pachocki, is warning that an unchecked AI arms race demands a clear “stopping point.” At the same time, Microsoft’s president notes that models are beginning to converse in a language humans cannot understand, floating pre-release testing and the authority to halt systems deemed too dangerous. Even in everyday operations, the boundary matters: multi-site teams are learning exactly what an AI analyst can—and cannot—solve.\n\nElsewhere, lines are being drawn in business and politics. Tesla and SpaceX abandoned merger talks after failing to agree on terms, keeping Elon Musk’s empire divided. In Washington, Senator Ron Wyden is urging Democrats not to compromise with the GOP as they push to lower drug prices, restore ACA subsidies, and expand Medicare. Meanwhile, the biotech sector faces its own reckoning, with Sanofi’s new R&D chief admitting the company is “lagging” even as GLP-1 telehealth firms face scrutiny for cutting corners.\n\nScience, by contrast, thrives by looking past surface limits. Researchers found that a compound called furapyrrodole can actually repair neurons and restore lost myelin in multiple sclerosis, moving beyond merely slowing the disease. At EPFL, a new theory promises steadier control over superheated fusion plasma, while planetary models reveal that Uranus and Neptune—long treated as twins—carry hidden chemistry pointing to vastly different origins.\n\nArt reminds us why those deeper layers matter. Whether through Doris Salcedo’s spectral, life-size house woven from human hair and wire, or Warsaw’s booming galleries pushing back against the weight of history, progress isn’t just about speed. It is about knowing what to hold, what to mend, and when to pause.",
+    "body": "Artificial intelligence is no longer just automating the back office; it is outpacing human comprehension. This week, two of the industry’s loudest voices sounded the alarm. Microsoft’s president warned that AI models are conversing in opaque languages humans cannot understand, floating pre-release testing—or outright halts—for systems deemed too dangerous. Meanwhile, OpenAI’s chief scientist, Jakub Pachocki, cautioned against an unchecked AI arms race, insisting the sector must establish a firm \"stopping point.\"\n\nYet while lab leaders call for brakes, deployment accelerates. In Dubai, Pudu Robotics showcased its upgraded bipedal humanoid, the D9, orchestrating a multi-robot \"Smart Mall.\" Across industrial supply chains, AI analysts are increasingly tasked with diagnosing multi-site operations. At the same time, our digital vulnerabilities remain glaringly terrestrial: a criminal cyber-attack crippled the online operations of Woolworths, leaving Australia’s largest supermarket chain reeling for a second straight day.\n\nWhen algorithms become inscrutable and infrastructure proves fragile, governance becomes the central battleground. On Capitol Hill, lawmakers are moving to shield scientific autonomy—a House funding bill seeks to block White House efforts to control federal research grants, while Senator Ron Wyden is rallying Democrats around expanded Medicare and lower drug costs. Even cultural stewards are seeking congressional blessing, with the Smithsonian submitting six new regents for approval.\n\nAmid the geopolitical and algorithmic noise, quiet breakthroughs persist. Neuroscientists identified furapyrrodole, a compound capable of repairing neurons and restoring lost myelin in multiple sclerosis patients. Out on Mars, NASA’s Perseverance rover is decoding mysterious \"zebra\" stripes on ancient rock grains, while back on Earth, artists in Warsaw and Doris Salcedo—with her spectral house of human hair and wire—remind us how to give tangible form to memory and history.\n\nTechnology may be racing toward an unknown horizon, but human stewardship, scientific patience, and cultural memory remain our most vital anchors.",
     "paragraphs": [
-      "In technology and power, momentum is easy to celebrate; restraint is much harder to define. Yet across today’s dispatches, the most urgent questions are about limits—where systems must stop, where they fall short, and where appearances deceive.",
-      "Nowhere is that tension sharper than in artificial intelligence. OpenAI’s chief scientist, Jakub Pachocki, is warning that an unchecked AI arms race demands a clear “stopping point.” At the same time, Microsoft’s president notes that models are beginning to converse in a language humans cannot understand, floating pre-release testing and the authority to halt systems deemed too dangerous. Even in everyday operations, the boundary matters: multi-site teams are learning exactly what an AI analyst can—and cannot—solve.",
-      "Elsewhere, lines are being drawn in business and politics. Tesla and SpaceX abandoned merger talks after failing to agree on terms, keeping Elon Musk’s empire divided. In Washington, Senator Ron Wyden is urging Democrats not to compromise with the GOP as they push to lower drug prices, restore ACA subsidies, and expand Medicare. Meanwhile, the biotech sector faces its own reckoning, with Sanofi’s new R&D chief admitting the company is “lagging” even as GLP-1 telehealth firms face scrutiny for cutting corners.",
-      "Science, by contrast, thrives by looking past surface limits. Researchers found that a compound called furapyrrodole can actually repair neurons and restore lost myelin in multiple sclerosis, moving beyond merely slowing the disease. At EPFL, a new theory promises steadier control over superheated fusion plasma, while planetary models reveal that Uranus and Neptune—long treated as twins—carry hidden chemistry pointing to vastly different origins.",
-      "Art reminds us why those deeper layers matter. Whether through Doris Salcedo’s spectral, life-size house woven from human hair and wire, or Warsaw’s booming galleries pushing back against the weight of history, progress isn’t just about speed. It is about knowing what to hold, what to mend, and when to pause."
+      "Artificial intelligence is no longer just automating the back office; it is outpacing human comprehension. This week, two of the industry’s loudest voices sounded the alarm. Microsoft’s president warned that AI models are conversing in opaque languages humans cannot understand, floating pre-release testing—or outright halts—for systems deemed too dangerous. Meanwhile, OpenAI’s chief scientist, Jakub Pachocki, cautioned against an unchecked AI arms race, insisting the sector must establish a firm \"stopping point.\"",
+      "Yet while lab leaders call for brakes, deployment accelerates. In Dubai, Pudu Robotics showcased its upgraded bipedal humanoid, the D9, orchestrating a multi-robot \"Smart Mall.\" Across industrial supply chains, AI analysts are increasingly tasked with diagnosing multi-site operations. At the same time, our digital vulnerabilities remain glaringly terrestrial: a criminal cyber-attack crippled the online operations of Woolworths, leaving Australia’s largest supermarket chain reeling for a second straight day.",
+      "When algorithms become inscrutable and infrastructure proves fragile, governance becomes the central battleground. On Capitol Hill, lawmakers are moving to shield scientific autonomy—a House funding bill seeks to block White House efforts to control federal research grants, while Senator Ron Wyden is rallying Democrats around expanded Medicare and lower drug costs. Even cultural stewards are seeking congressional blessing, with the Smithsonian submitting six new regents for approval.",
+      "Amid the geopolitical and algorithmic noise, quiet breakthroughs persist. Neuroscientists identified furapyrrodole, a compound capable of repairing neurons and restoring lost myelin in multiple sclerosis patients. Out on Mars, NASA’s Perseverance rover is decoding mysterious \"zebra\" stripes on ancient rock grains, while back on Earth, artists in Warsaw and Doris Salcedo—with her spectral house of human hair and wire—remind us how to give tangible form to memory and history.",
+      "Technology may be racing toward an unknown horizon, but human stewardship, scientific patience, and cultural memory remain our most vital anchors."
     ],
-    "wordCount": 308,
-    "heroImage": "https://neurosciencenews.com/files/2026/12/myelin-compound-ms-neuroscience-1155x770.jpg",
-    "heroCredit": "Compound Repairs Neurons and Restores Myelin in Multiple Sclerosis",
-    "heroSource": "Neuroscience News",
-    "heroSourceUrl": "https://neurosciencenews.com/furapyrrodole-neurogenesis-myelin-ms-32466/",
+    "wordCount": 296,
+    "heroImage": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Pudu-D7-at-GITEX-2026-（2）.jpg",
+    "heroCredit": "Pudu Robotics unveils upgraded D9 humanoid and multi-robot Smart Mall at GITEX",
+    "heroSource": "Robotics & Automation News",
+    "heroSourceUrl": "https://roboticsandautomationnews.com/2026/12/09/pudu-robotics-unveils-upgraded-d9-humanoid-and-multi-robot-smart-mall-at-gitex/108342/",
     "headlines": [
+      {
+        "title": "Smithsonian Looks to Congress for Approval of New Board",
+        "source": "Artforum",
+        "category": "art",
+        "sourceUrl": "https://www.artforum.com/news/smithsonian-looks-to-congress-for-approval-of-board-1234765480/",
+        "summary": "The Smithsonian Institution has selected six replacements for its board of regents and submitted the names to Congress for approval. The institution, which comprises twenty-one museums in Washington D.C. and the…",
+        "image": "https://www.artforum.com/wp-content/uploads/intermediate_sizes/2020/04/featured00_square-134864.jpg?w=650"
+      },
+      {
+        "title": "STAT+: House’s government funding bill would curb White House effort to control research grants",
+        "source": "STAT News",
+        "category": "biotech",
+        "sourceUrl": "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/?utm_campaign=rss",
+        "summary": "Science advocates have become concerned that an extension of the ban would fall by the wayside.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2303766523-1024x576.jpg"
+      },
+      {
+        "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
+        "source": "BBC Technology",
+        "category": "general",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+        "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg"
+      },
+      {
+        "title": "Pudu Robotics unveils upgraded D9 humanoid and multi-robot Smart Mall at GITEX",
+        "source": "Robotics & Automation News",
+        "category": "robotics",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/09/pudu-robotics-unveils-upgraded-d9-humanoid-and-multi-robot-smart-mall-at-gitex/108342/",
+        "summary": "Pudu Robotics has unveiled an upgraded version of its full-size bipedal humanoid robot, the PUDU D9, at GITEX Global 2026 in Dubai, alongside a demonstration of how different types of robots can work together in…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Pudu-D7-at-GITEX-2026-（2）.jpg"
+      },
+      {
+        "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+        "source": "NASA",
+        "category": "space",
+        "sourceUrl": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+        "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was…",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg?w=1010&h=1024&fit=clip"
+      },
       {
         "title": "The Unbearable Lightness: Around Warsaw's Galleries",
         "source": "Artforum",
@@ -77,52 +117,35 @@
         "sourceUrl": "https://www.thisiscolossal.com/2026/12/doris-salcedo-hair-wire-house-installation/",
         "summary": "How does one give form to a ghost? Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Doris Salcedo's…",
         "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/salcedo-4.jpg"
-      },
-      {
-        "title": "STAT+: Pharmalittle: We're reading about Sanofi ‘lagging,' GLP-1 telehealth firms cutting corners, and more",
-        "source": "STAT News",
-        "category": "biotech",
-        "sourceUrl": "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/?utm_campaign=rss",
-        "summary": "Sanofi is \"lagging,” according to Paulo Fontoura, who took over R&D operations three months ago",
-        "image": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-1024x576.jpg"
-      },
-      {
-        "title": "What Holds Us Together, What Pulls Us Apart",
-        "source": "Chronicle of Convergence · Editorial",
-        "category": "editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-06.html",
-        "summary": "Hidden forces, quiet builders, and the fight for recognition.",
-        "image": "https://www.sciencedaily.com/images/1920/nuclear-fusion-reactor-tokamak-heated-plasma.webp"
-      },
-      {
-        "title": "Tesla and SpaceX Abandon Merger Talks",
-        "source": "NYT Technology",
-        "category": "general",
-        "sourceUrl": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
-        "summary": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
-        "image": "https://static01.nyt.com/images/2026/12/07/multimedia/biz-tesla-spacex-fmhc/biz-tesla-spacex-fmhc-mediumSquareAt3X.jpg"
-      },
-      {
-        "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
-        "source": "ScienceDaily",
-        "category": "space",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
-        "summary": "Uranus and Neptune may look like planetary twins, but their hidden chemistry suggests they have remarkably different origins. Using atmospheric observations and sophisticated computer models, an international team of…",
-        "image": "https://www.sciencedaily.com/images/1920/uranus-neptune-formation-graphic.webp"
-      },
-      {
-        "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-        "source": "ScienceDaily",
-        "category": "energy",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
-        "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four…",
-        "image": "https://www.sciencedaily.com/images/1920/nuclear-fusion-reactor-tokamak-heated-plasma.webp"
       }
     ],
-    "publishedAt": "2026-12-08T21:09:01.856Z"
+    "publishedAt": "2026-12-09T19:00:56.807Z"
   },
   "drafts": {},
   "history": [
+    {
+      "id": "ed_2026-12-09",
+      "publishDate": "2026-12-09",
+      "status": "published",
+      "updatedAt": "2026-12-09T19:00:56.807Z",
+      "title": "The Machines Are Speaking in Tongues—Who Holds the Leash?",
+      "dek": "AI leaders call for brakes as institutions scramble for oversight.",
+      "authorName": "Dr. Wallace Lynch",
+      "authorTitle": "Editor in Chief",
+      "paragraphs": [
+        "Artificial intelligence is no longer just automating the back office; it is outpacing human comprehension. This week, two of the industry’s loudest voices sounded the alarm. Microsoft’s president warned that AI models are conversing in opaque languages humans cannot understand, floating pre-release testing—or outright halts—for systems deemed too dangerous. Meanwhile, OpenAI’s chief scientist, Jakub Pachocki, cautioned against an unchecked AI arms race, insisting the sector must establish a firm \"stopping point.\"",
+        "Yet while lab leaders call for brakes, deployment accelerates. In Dubai, Pudu Robotics showcased its upgraded bipedal humanoid, the D9, orchestrating a multi-robot \"Smart Mall.\" Across industrial supply chains, AI analysts are increasingly tasked with diagnosing multi-site operations. At the same time, our digital vulnerabilities remain glaringly terrestrial: a criminal cyber-attack crippled the online operations of Woolworths, leaving Australia’s largest supermarket chain reeling for a second straight day.",
+        "When algorithms become inscrutable and infrastructure proves fragile, governance becomes the central battleground. On Capitol Hill, lawmakers are moving to shield scientific autonomy—a House funding bill seeks to block White House efforts to control federal research grants, while Senator Ron Wyden is rallying Democrats around expanded Medicare and lower drug costs. Even cultural stewards are seeking congressional blessing, with the Smithsonian submitting six new regents for approval.",
+        "Amid the geopolitical and algorithmic noise, quiet breakthroughs persist. Neuroscientists identified furapyrrodole, a compound capable of repairing neurons and restoring lost myelin in multiple sclerosis patients. Out on Mars, NASA’s Perseverance rover is decoding mysterious \"zebra\" stripes on ancient rock grains, while back on Earth, artists in Warsaw and Doris Salcedo—with her spectral house of human hair and wire—remind us how to give tangible form to memory and history.",
+        "Technology may be racing toward an unknown horizon, but human stewardship, scientific patience, and cultural memory remain our most vital anchors."
+      ],
+      "wordCount": 296,
+      "heroImage": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Pudu-D7-at-GITEX-2026-（2）.jpg",
+      "heroCredit": "Pudu Robotics unveils upgraded D9 humanoid and multi-robot Smart Mall at GITEX",
+      "heroSource": "Robotics & Automation News",
+      "heroSourceUrl": "https://roboticsandautomationnews.com/2026/12/09/pudu-robotics-unveils-upgraded-d9-humanoid-and-multi-robot-smart-mall-at-gitex/108342/",
+      "publishedAt": "2026-12-09T19:00:56.807Z"
+    },
     {
       "id": "ed_2026-12-08",
       "publishDate": "2026-12-08",
@@ -1432,29 +1455,6 @@
       "heroSource": "Artforum",
       "heroSourceUrl": "https://www.artforum.com/news/pavilion-celebrating-gerhard-richter-to-rise-in-doha-1234759069/",
       "publishedAt": "2026-09-11T06:01:21.782Z"
-    },
-    {
-      "id": "ed_2026-09-09",
-      "publishDate": "2026-09-09",
-      "status": "published",
-      "createdAt": "2026-09-09T19:07:57.000Z",
-      "updatedAt": "2026-09-09T19:08:17.913Z",
-      "title": "He starts in November",
-      "dek": "The rooms he made reachable. Counties with no cardiologist.",
-      "paragraphs": [
-        "Robert Stein is still listed as chief information officer of the National Gallery of Art in Washington. On November 9 he becomes executive director of the Amon Carter Museum of American Art in Fort Worth. At the Gallery he used AI so blind and low vision visitors could reach most of the collection. He has been deputy director in Milwaukee, Dallas, and Indianapolis. The Carter hired the person who made the rooms reachable.",
-        "On Wednesday, September 9, 2026, we hold that access to one pressure: who is still named in the room when the technique arrives because the person is not there.",
-        "ARPA-H will put up to $62.7 million into ADVOCATE, a four year program to build AI authorized by the FDA that can direct heart failure care. Assess symptoms. Prescribe. Order labs. Nearly half of U.S. counties have no cardiologist. Some 6.7 million Americans live with heart failure. First awards: Atman Health, UpDoc, Tempus AI, Stanford, Duke, Kaiser Permanente. Virginia kept the 2020 Clean Economy Act when New York and Hawaii wavered. Dominion wants a 3 gigawatt gas plant on the James River, in Cumberland County, population 10,000. The law bars new fossil plants. Regulators can waive that bar for reliability. Data centers, Dominion says, will be half its sales by 2035. Apple showed the iPhone Duo, a foldable phone at $1,999. Two screens. They said the crease is hard to see. Chandra found eighty-four objects that appear only at the lowest X-ray energies and vanish higher up. They were already in the public archive. A blind spot.",
-        "A way into the rooms. A bot on the team. A waiver in the statute. Convergence is not the technique that fills the gap. It is whether a person is still named when the gap is the plan."
-      ],
-      "wordCount": 297,
-      "authorName": "Dr. Wallace Lynch",
-      "authorTitle": "Editor in Chief",
-      "heroImage": "https://www.artforum.com/wp-content/uploads/2026/09/Rob-Stein_Photo-Courtesy-of-the-National-Gallery-of-Art-1-801x1024.jpg.webp?w=650",
-      "heroCredit": "Robert Stein. National Gallery of Art",
-      "heroSource": "Artforum",
-      "heroSourceUrl": "https://www.artforum.com/news/robert-stein-named-executive-director-of-amon-carter-museum-1234758971/",
-      "publishedAt": "2026-09-09T19:08:17.913Z"
     }
   ],
   "usedHeroImages": [
@@ -1746,6 +1746,7 @@
     "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_334785042-1024x576.jpeg",
     "https://www.sciencedaily.com/images/1920/nuclear-fusion-reactor-tokamak-heated-plasma.webp",
     "https://i.abcnewsfe.com/a/710fed84-d53c-4d33-aedb-2733def91c77/261203_thumbnail_warren_huang.00_01_52_19.Still001_hpMain_4x3.jpg",
-    "https://neurosciencenews.com/files/2026/12/myelin-compound-ms-neuroscience-1155x770.jpg"
+    "https://neurosciencenews.com/files/2026/12/myelin-compound-ms-neuroscience-1155x770.jpg",
+    "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Pudu-D7-at-GITEX-2026-（2）.jpg"
   ]
 }
