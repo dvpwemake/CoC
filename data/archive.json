@@ -1,21 +1,62 @@
 [
   {
-    "batchId": "editorial_2026-12-07",
-    "scannedAt": "2026-12-07T20:13:59.240Z",
-    "kind": "editorial_archive",
+    "batchId": "auto_2026-12-09T04-22",
+    "scannedAt": "2026-12-09T04:22:05.234Z",
     "items": [
       {
-        "id": "editorial_2026-12-07",
-        "rank": 0,
-        "title": "When Parasites Put the Builders on Trial",
-        "category": "editorial",
-        "summary": "In early December, Washington treated the world to a spectacle that was hard to stomach.",
-        "image": "https://i.abcnewsfe.com/a/710fed84-d53c-4d33-aedb-2733def91c77/261203_thumbnail_warren_huang.00_01_52_19.Still001_hpMain_4x3.jpg",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-07.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-12-07",
-        "authorName": "Dr. Wallace Lynch"
+        "id": "auto_2026-12-09T04-22_1",
+        "rank": 1,
+        "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
+        "category": "general",
+        "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
+        "source": "BBC Technology",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-09T04-22_2",
+        "rank": 2,
+        "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+        "category": "space",
+        "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was…",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg?w=1010&h=1024&fit=clip",
+        "source": "NASA",
+        "sourceUrl": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-09T04-22_3",
+        "rank": 3,
+        "title": "Pudu Robotics unveils upgraded D9 humanoid and multi-robot Smart Mall at GITEX",
+        "category": "robotics",
+        "summary": "Pudu Robotics has unveiled an upgraded version of its full-size bipedal humanoid robot, the PUDU D9, at GITEX Global 2026 in Dubai, alongside a demonstration of how different types of robots can work together in…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Pudu-D7-at-GITEX-2026-（2）.jpg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/09/pudu-robotics-unveils-upgraded-d9-humanoid-and-multi-robot-smart-mall-at-gitex/108342/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-09T04-22_4",
+        "rank": 4,
+        "title": "Smithsonian Looks to Congress for Approval of New Board",
+        "category": "art",
+        "summary": "The Smithsonian Institution has selected six replacements for its board of regents and submitted the names to Congress for approval. The institution, which comprises twenty-one museums in Washington D.C. and the…",
+        "image": "https://www.artforum.com/wp-content/uploads/intermediate_sizes/2020/04/featured00_square-134864.jpg?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/smithsonian-looks-to-congress-for-approval-of-board-1234765480/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-09T04-22_5",
+        "rank": 5,
+        "title": "STAT+: House’s government funding bill would curb White House effort to control research grants",
+        "category": "biotech",
+        "summary": "Science advocates have become concerned that an extension of the ban would fall by the wayside.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2303766523-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/?utm_campaign=rss",
+        "fromX": false
       }
     ]
   },
@@ -77,6 +118,26 @@
         "source": "Robotics & Automation News",
         "sourceUrl": "https://roboticsandautomationnews.com/2026/12/08/ai-in-operations-management-what-an-ai-analyst-can-and-cant-do-for-multi-site-teams/108294/",
         "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "editorial_2026-12-07",
+    "scannedAt": "2026-12-07T20:13:59.240Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-07",
+        "rank": 0,
+        "title": "When Parasites Put the Builders on Trial",
+        "category": "editorial",
+        "summary": "In early December, Washington treated the world to a spectacle that was hard to stomach.",
+        "image": "https://i.abcnewsfe.com/a/710fed84-d53c-4d33-aedb-2733def91c77/261203_thumbnail_warren_huang.00_01_52_19.Still001_hpMain_4x3.jpg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-07.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-07",
+        "authorName": "Dr. Wallace Lynch"
       }
     ]
   },
