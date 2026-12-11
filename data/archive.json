@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-12-09",
+    "scannedAt": "2026-12-09T19:00:56.807Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-09",
+        "rank": 0,
+        "title": "The Machines Are Speaking in Tongues—Who Holds the Leash?",
+        "category": "editorial",
+        "summary": "AI leaders call for brakes as institutions scramble for oversight.",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Pudu-D7-at-GITEX-2026-（2）.jpg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-09.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-09",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-10T11-38",
     "scannedAt": "2026-12-10T11:38:30.202Z",
     "items": [
