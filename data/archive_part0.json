@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-11T04-49",
+    "scannedAt": "2026-12-11T04:49:24.948Z",
+    "items": [
+      {
+        "id": "auto_2026-12-11T04-49_1",
+        "rank": 1,
+        "title": "Who is Time Person of The Year Dario Amodei?",
+        "category": "general",
+        "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg",
+        "source": "BBC Technology",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-11T04-49_2",
+        "rank": 2,
+        "title": "Advanced Navigation targets European robotics and sensing companies as it opens UK technology center",
+        "category": "robotics",
+        "summary": "Australian autonomous systems specialist Advanced Navigation has opened a new engineering center in Newcastle upon Tyne, UK, and announced plans to acquire European companies specializing in robotics, machine vision,…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Advanced-Navigation-sensor-1.png",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/10/advanced-navigation-targets-european-robotics-and-sensing-companies-as-it-opens-uk-technology-center/108467/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-11T04-49_3",
+        "rank": 3,
+        "title": "Designer Travis London on Turning His Miami Home into a Love Letter Through Art",
+        "category": "art",
+        "summary": "Travis London believes art should be experienced, and the interior designer and founder of Travis London Design Studio is willing to embrace adventure to do so. When London and his husband, Bruce Patrick, bought their…",
+        "image": "https://artsy-media-uploads.s3.amazonaws.com/BLv2lAG9C8BN7-OnYfiqUA%2FMAG_composite+%281%29.jpg",
+        "source": "Artsy",
+        "sourceUrl": "https://www.artsy.net/article/artsy-editorial-designer-travis-london-turning-miami-love-letter-art",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-11T04-49_4",
+        "rank": 4,
+        "title": "First-of-a-kind geothermal heating network to expand in Massachusetts",
+        "category": "energy",
+        "summary": "Customers connected to Framingham, Massachusetts’ first-of-its-kind geothermal network were plenty warm and very happy with their new heating source last winter. Now, utility company Eversource and its nonprofit partner…",
+        "image": "https://img.canarymedia.com/content/uploads/GettyImages-2174938655-copy.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=3424eb4afa6ea0fac8c18ddc0d832a32",
+        "source": "Canary Media",
+        "sourceUrl": "https://www.canarymedia.com/articles/geothermal/framingham-massachusetts-geothermal-heating-cooling-network-expansion",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-11T04-49_5",
+        "rank": 5,
+        "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+        "category": "space",
+        "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of…",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg?w=1024&h=576&fit=clip",
+        "source": "NASA",
+        "sourceUrl": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-10T11-38",
     "scannedAt": "2026-12-10T11:38:30.202Z",
     "items": [
@@ -118,6 +179,26 @@
         "source": "STAT News",
         "sourceUrl": "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss",
         "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "editorial_2026-12-09",
+    "scannedAt": "2026-12-09T19:00:56.807Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-09",
+        "rank": 0,
+        "title": "The Machines Are Speaking in Tongues—Who Holds the Leash?",
+        "category": "editorial",
+        "summary": "AI leaders call for brakes as institutions scramble for oversight.",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Pudu-D7-at-GITEX-2026-（2）.jpg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-09.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-09",
+        "authorName": "Dr. Wallace Lynch"
       }
     ]
   },
@@ -3422,67 +3503,6 @@
         "image": "https://www.sciencedaily.com/images/1920/grilled-salmon-vegetable-salad-close.webp",
         "source": "ScienceDaily",
         "sourceUrl": "https://www.sciencedaily.com/releases/2026/10/261023003337.htm",
-        "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-10-24T22-00",
-    "scannedAt": "2026-10-24T22:00:23.764Z",
-    "items": [
-      {
-        "id": "auto_2026-10-24T22-00_1",
-        "rank": 1,
-        "title": "Blue Planet III is keeping the rough edges in the age of AI",
-        "category": "general",
-        "summary": "BBC's Blue Planet III is looking to prove its authenticity by leaving in the less-than-perfect shots. Previous incarnations of the nature series were defined by their gorgeous, crystal-clear footage that seemed almost…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/blue_planet_iii_episode_03_051_screengrab.avif?quality=90&strip=all&crop=0%2C3.4695867913185%2C100%2C93.060826417363&w=1200",
-        "source": "The Verge",
-        "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1018205/blue-planet-iii-authentic-organic-ai",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-24T22-00_2",
-        "rank": 2,
-        "title": "Precious Moments in the Back Room: Exhibitions of Quiet Pleasure in LA",
-        "category": "art",
-        "summary": "Brazilian landscapes, beige still lifes, dollhouse cutouts, and whispy dreamscapes prove that subtlety can speak volumes.",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/10/Photo-Joshua_White-jwpictures.com-0X9A9429.jpg?w=650",
-        "source": "Artforum",
-        "sourceUrl": "https://www.artforum.com/columns/precious-moments-in-the-back-room-1234762097/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-24T22-00_3",
-        "rank": 3,
-        "title": "Psilocybin Replaces Lost Synapses in Depressed Brains",
-        "category": "neuroscience",
-        "summary": "Does healing the brain with psychedelics require a \"trip\"? A new study shows psilocybin drives synaptic plasticity through Layer 5 pyramidal neurons independently of hallucinogenic signaling, opening the door to…",
-        "image": "https://neurosciencenews.com/files/2026/10/synapses-depression-psilocybin-neuroscience-1155x770.jpg",
-        "source": "Neuroscience News",
-        "sourceUrl": "https://neurosciencenews.com/psilocybin-depression-synapses-32338/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-24T22-00_4",
-        "rank": 4,
-        "title": "NASA’s asteroid Bennu samples reveal a 4.5-billion-year-old secret",
-        "category": "space",
-        "summary": "Tiny samples from asteroid Bennu are rewriting scientists' understanding of how our Solar System formed. New evidence suggests that Bennu was born where material from the inner and outer Solar System mixed, with Jupiter…",
-        "image": "https://www.sciencedaily.com/images/1920/bennu-and-other-asteroids.webp",
-        "source": "ScienceDaily",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/10/261023023734.htm",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-24T22-00_5",
-        "rank": 5,
-        "title": "Opinion: Christina Applegate puts a face on one of the most consequential challenges in neurology",
-        "category": "biotech",
-        "summary": "“The goal is not simply to diagnose MS faster. It is to get the diagnosis right,” writes Bruce Bebo.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/10/AP24016081587973-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/10/24/christina-applegate-multiple-sclerosis-why-ms-misdiagnosis-happens/?utm_campaign=rss",
         "fromX": false
       }
     ]
