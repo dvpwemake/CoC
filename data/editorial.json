@@ -1,27 +1,67 @@
 {
   "published": {
-    "id": "ed_2026-12-10",
-    "publishDate": "2026-12-10",
+    "id": "ed_2026-12-11",
+    "publishDate": "2026-12-11",
     "status": "published",
-    "updatedAt": "2026-12-11T02:20:39.997Z",
-    "title": "High-Stakes Bets in a Foggy Market",
-    "dek": "Capital surges forward while policy, pricing, and governance lag behind.",
+    "updatedAt": "2026-12-11T20:53:04.736Z",
+    "title": "The Architects of Our Next Era",
+    "dek": "From AI leaders to citizen scientists, human agency shapes tomorrow.",
     "authorName": "Dr. Wallace Lynch",
     "authorTitle": "Editor in Chief",
-    "body": "Innovation rarely waits for regulatory clarity, and this week’s headlines capture the friction of building in the dark. Nowhere is that tension sharper than in physical AI: robotics companies pulled in an astonishing $4.05 billion across just 18 funding rounds in November, yet basic commercial realities—like publicly available price tags for humanoid robots—remain stubbornly opaque.\n\nThat same push-and-pull between ambition and uncertainty defines the broader industrial landscape. On Capitol Hill, the House voted to ban sales of Chinese cars in the U.S., a protectionist move critics warn could blunt domestic automakers' global edge. Along the Atlantic coast, a decade after America’s first commercial offshore wind turbines began spinning off Rhode Island, East Coast states are still searching for a viable path forward for clean maritime power. Even in biotech, following a turbulent year, industry watchers suggest that simple stability—rather than flashy disruption—may be the best medicine for 2027.\n\nMeanwhile, healthcare policy is turning into a constitutional and partisan tug-of-war. The Trump administration is urging the Supreme Court to strike down Oregon’s prescription drug pricing transparency law on First Amendment grounds, even as Senator Ron Wyden rallies Democrats to hold the line on lowering drug costs and expanding Medicare.\n\nAway from political gridlock, science and culture continue to probe what sustains human life and meaning. A ten-year study revealed that poor foot sensation is a major, underrecognized mortality risk in older adults, reminding us how quietly peripheral nerve health shapes longevity. Further out, NASA is laying the logistical groundwork for lunar habitation with a new Moon Base transportation contract, while the Roman Space Telescope peers toward our galactic center. Closer to home, new works by Catherine Liu and Claudia Rankine examine the anatomy of injury, and Warsaw’s thriving gallery scene counters the weight of history.\n\nWhether pricing a humanoid robot or charting a lunar supply line, progress demands more than capital—it requires clear rules of the road.",
+    "body": "Recognition has a way of crystallizing an era’s anxieties and ambitions. Naming Anthropic chief Dario Amodei as Time’s Person of the Year underscores a defining reality of 2026: artificial intelligence is no longer a niche engineering pursuit, but the central cultural and geopolitical story of our time—even as breakthroughs spark growing unease.\n\nThat tension between rapid scaling and commercial opacity runs straight through the physical AI sector. Robotics companies pulled in $4.05 billion across 18 funding rounds in November, even as basic price tags for humanoid machines remain scarce. Sensing opportunity, Australian autonomous systems firm Advanced Navigation opened a new UK technology center in Newcastle upon Tyne, eyeing acquisitions across European robotics and machine vision.\n\nYet some of the most meaningful progress comes not from opaque algorithms, but from grounded infrastructure and collective participation. In Framingham, Massachusetts, a pioneering neighborhood geothermal heating and cooling network proved so successful last winter that Eversource and its partners are expanding it—offering a bright contrast to East Coast states still struggling to chart a steady path forward for offshore wind. Even further out, NASA announced that over 1,000 everyday citizen-science volunteers have now co-authored peer-reviewed research papers, while the Roman Space Telescope continues peering toward our galactic center.\n\nMeanwhile, healthcare and biotech navigate their own push-and-pull between transparency and stability. After a turbulent year, industry watchers suggest steady execution may be biotech’s best medicine for 2027, just as the Trump administration urges the Supreme Court to review Oregon’s drug pricing transparency law on First Amendment grounds.\n\nAmidst the policy battles and billion-dollar bets, culture keeps us tethered to the human experience—whether through interior designer Travis London turning his Miami home into a lived-in love letter through art, Catherine Liu and Claudia Rankine examining the nature of injury, or WIRED curating fitness tech for the gym-obsessed. Technology may set the pace, but human intention still writes the story.",
     "paragraphs": [
-      "Innovation rarely waits for regulatory clarity, and this week’s headlines capture the friction of building in the dark. Nowhere is that tension sharper than in physical AI: robotics companies pulled in an astonishing $4.05 billion across just 18 funding rounds in November, yet basic commercial realities—like publicly available price tags for humanoid robots—remain stubbornly opaque.",
-      "That same push-and-pull between ambition and uncertainty defines the broader industrial landscape. On Capitol Hill, the House voted to ban sales of Chinese cars in the U.S., a protectionist move critics warn could blunt domestic automakers' global edge. Along the Atlantic coast, a decade after America’s first commercial offshore wind turbines began spinning off Rhode Island, East Coast states are still searching for a viable path forward for clean maritime power. Even in biotech, following a turbulent year, industry watchers suggest that simple stability—rather than flashy disruption—may be the best medicine for 2027.",
-      "Meanwhile, healthcare policy is turning into a constitutional and partisan tug-of-war. The Trump administration is urging the Supreme Court to strike down Oregon’s prescription drug pricing transparency law on First Amendment grounds, even as Senator Ron Wyden rallies Democrats to hold the line on lowering drug costs and expanding Medicare.",
-      "Away from political gridlock, science and culture continue to probe what sustains human life and meaning. A ten-year study revealed that poor foot sensation is a major, underrecognized mortality risk in older adults, reminding us how quietly peripheral nerve health shapes longevity. Further out, NASA is laying the logistical groundwork for lunar habitation with a new Moon Base transportation contract, while the Roman Space Telescope peers toward our galactic center. Closer to home, new works by Catherine Liu and Claudia Rankine examine the anatomy of injury, and Warsaw’s thriving gallery scene counters the weight of history.",
-      "Whether pricing a humanoid robot or charting a lunar supply line, progress demands more than capital—it requires clear rules of the road."
+      "Recognition has a way of crystallizing an era’s anxieties and ambitions. Naming Anthropic chief Dario Amodei as Time’s Person of the Year underscores a defining reality of 2026: artificial intelligence is no longer a niche engineering pursuit, but the central cultural and geopolitical story of our time—even as breakthroughs spark growing unease.",
+      "That tension between rapid scaling and commercial opacity runs straight through the physical AI sector. Robotics companies pulled in $4.05 billion across 18 funding rounds in November, even as basic price tags for humanoid machines remain scarce. Sensing opportunity, Australian autonomous systems firm Advanced Navigation opened a new UK technology center in Newcastle upon Tyne, eyeing acquisitions across European robotics and machine vision.",
+      "Yet some of the most meaningful progress comes not from opaque algorithms, but from grounded infrastructure and collective participation. In Framingham, Massachusetts, a pioneering neighborhood geothermal heating and cooling network proved so successful last winter that Eversource and its partners are expanding it—offering a bright contrast to East Coast states still struggling to chart a steady path forward for offshore wind. Even further out, NASA announced that over 1,000 everyday citizen-science volunteers have now co-authored peer-reviewed research papers, while the Roman Space Telescope continues peering toward our galactic center.",
+      "Meanwhile, healthcare and biotech navigate their own push-and-pull between transparency and stability. After a turbulent year, industry watchers suggest steady execution may be biotech’s best medicine for 2027, just as the Trump administration urges the Supreme Court to review Oregon’s drug pricing transparency law on First Amendment grounds.",
+      "Amidst the policy battles and billion-dollar bets, culture keeps us tethered to the human experience—whether through interior designer Travis London turning his Miami home into a lived-in love letter through art, Catherine Liu and Claudia Rankine examining the nature of injury, or WIRED curating fitness tech for the gym-obsessed. Technology may set the pace, but human intention still writes the story."
     ],
-    "wordCount": 316,
-    "heroImage": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/humanoid-prices-1.jpg",
-    "heroCredit": "Robotics funding hit $4.05 billion in November as humanoid prices remain opaque",
+    "wordCount": 313,
+    "heroImage": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Advanced-Navigation-sensor-1.png",
+    "heroCredit": "Advanced Navigation targets European robotics and sensing companies as it opens UK technology center",
     "heroSource": "Robotics & Automation News",
-    "heroSourceUrl": "https://roboticsandautomationnews.com/2026/12/10/robotics-funding-hit-4-05-billion-in-november-as-humanoid-prices-remain-opaque/108386/",
+    "heroSourceUrl": "https://roboticsandautomationnews.com/2026/12/10/advanced-navigation-targets-european-robotics-and-sensing-companies-as-it-opens-uk-technology-center/108467/",
     "headlines": [
+      {
+        "title": "Designer Travis London on Turning His Miami Home into a Love Letter Through Art",
+        "source": "Artsy",
+        "category": "art",
+        "sourceUrl": "https://www.artsy.net/article/artsy-editorial-designer-travis-london-turning-miami-love-letter-art",
+        "summary": "Travis London believes art should be experienced, and the interior designer and founder of Travis London Design Studio is willing to embrace adventure to do so. When London and his husband, Bruce Patrick, bought their…",
+        "image": "https://artsy-media-uploads.s3.amazonaws.com/BLv2lAG9C8BN7-OnYfiqUA%2FMAG_composite+%281%29.jpg"
+      },
+      {
+        "title": "First-of-a-kind geothermal heating network to expand in Massachusetts",
+        "source": "Canary Media",
+        "category": "energy",
+        "sourceUrl": "https://www.canarymedia.com/articles/geothermal/framingham-massachusetts-geothermal-heating-cooling-network-expansion",
+        "summary": "Customers connected to Framingham, Massachusetts’ first-of-its-kind geothermal network were plenty warm and very happy with their new heating source last winter. Now, utility company Eversource and its nonprofit partner…",
+        "image": "https://img.canarymedia.com/content/uploads/GettyImages-2174938655-copy.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=3424eb4afa6ea0fac8c18ddc0d832a32"
+      },
+      {
+        "title": "Who is Time Person of The Year Dario Amodei?",
+        "source": "BBC Technology",
+        "category": "general",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+        "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg"
+      },
+      {
+        "title": "Advanced Navigation targets European robotics and sensing companies as it opens UK technology center",
+        "source": "Robotics & Automation News",
+        "category": "robotics",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/10/advanced-navigation-targets-european-robotics-and-sensing-companies-as-it-opens-uk-technology-center/108467/",
+        "summary": "Australian autonomous systems specialist Advanced Navigation has opened a new engineering center in Newcastle upon Tyne, UK, and announced plans to acquire European companies specializing in robotics, machine vision,…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Advanced-Navigation-sensor-1.png"
+      },
+      {
+        "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+        "source": "NASA",
+        "category": "space",
+        "sourceUrl": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+        "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of…",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg?w=1024&h=576&fit=clip"
+      },
       {
         "title": "STAT+: A nontraditional outlook for biotech in 2027",
         "source": "STAT News",
@@ -77,52 +117,35 @@
         "sourceUrl": "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss",
         "summary": "The Trump administration is urging the Supreme Court to review a prescription drug pricing transparency law in Oregon over concerns that it violates the First Amendment.",
         "image": "https://www.statnews.com/wp-content/uploads/2023/12/AdobeStock_21652882-1024x576.jpeg"
-      },
-      {
-        "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
-        "source": "NYT Technology",
-        "category": "general",
-        "sourceUrl": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-        "summary": "Critics warn that the protectionist legislation, which must still pass the Senate, could hinder American automakers’ ability to compete internationally.",
-        "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09biz-china-car-ban-whqt/09biz-china-car-ban-whqt-mediumSquareAt3X.jpg"
-      },
-      {
-        "title": "Poor Foot Sensation Linked to Higher Mortality in Aging",
-        "source": "Neuroscience News",
-        "category": "neuroscience",
-        "sourceUrl": "https://neurosciencenews.com/neurology-foot-sensation-mortality-32471/",
-        "summary": "Loss of sensation in the feet is often viewed primarily as a complication of diabetes, yet a 10-year study reveals that peripheral nerve impairment is a major, underrecognized mortality risk factor across older adults,…",
-        "image": "https://neurosciencenews.com/files/2026/12/Foot-Sensation-as-a-Key-Longevity-Marker-1155x770.jpg"
-      },
-      {
-        "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-        "source": "NASA",
-        "category": "space",
-        "sourceUrl": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-        "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg"
-      },
-      {
-        "title": "The Unbearable Lightness: Around Warsaw's Galleries",
-        "source": "Artforum",
-        "category": "art",
-        "sourceUrl": "https://www.artforum.com/columns/the-unbearable-lightness-1234765282/",
-        "summary": "In Warsaw, a booming art scene counters the weight of history.",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/12/KRAJOBRAZ_WOJNY_wystawa_Bartka_Kielbowicza_fot.-Marta-Ankiersztejn-16.jpg?w=650"
-      },
-      {
-        "title": "STAT+: Wyden memo lays out health care goals and cautions against compromising with GOP",
-        "source": "STAT News",
-        "category": "biotech",
-        "sourceUrl": "https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare/?utm_campaign=rss",
-        "summary": "Oregon Sen. Ron Wyden wants Democrats to lower drug costs, restore ACA subsidies and expand Medicare benefits.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP26154561601645-1-1024x576.jpg"
       }
     ],
-    "publishedAt": "2026-12-11T02:20:39.997Z"
+    "publishedAt": "2026-12-11T20:53:04.736Z"
   },
   "drafts": {},
   "history": [
+    {
+      "id": "ed_2026-12-11",
+      "publishDate": "2026-12-11",
+      "status": "published",
+      "updatedAt": "2026-12-11T20:53:04.736Z",
+      "title": "The Architects of Our Next Era",
+      "dek": "From AI leaders to citizen scientists, human agency shapes tomorrow.",
+      "authorName": "Dr. Wallace Lynch",
+      "authorTitle": "Editor in Chief",
+      "paragraphs": [
+        "Recognition has a way of crystallizing an era’s anxieties and ambitions. Naming Anthropic chief Dario Amodei as Time’s Person of the Year underscores a defining reality of 2026: artificial intelligence is no longer a niche engineering pursuit, but the central cultural and geopolitical story of our time—even as breakthroughs spark growing unease.",
+        "That tension between rapid scaling and commercial opacity runs straight through the physical AI sector. Robotics companies pulled in $4.05 billion across 18 funding rounds in November, even as basic price tags for humanoid machines remain scarce. Sensing opportunity, Australian autonomous systems firm Advanced Navigation opened a new UK technology center in Newcastle upon Tyne, eyeing acquisitions across European robotics and machine vision.",
+        "Yet some of the most meaningful progress comes not from opaque algorithms, but from grounded infrastructure and collective participation. In Framingham, Massachusetts, a pioneering neighborhood geothermal heating and cooling network proved so successful last winter that Eversource and its partners are expanding it—offering a bright contrast to East Coast states still struggling to chart a steady path forward for offshore wind. Even further out, NASA announced that over 1,000 everyday citizen-science volunteers have now co-authored peer-reviewed research papers, while the Roman Space Telescope continues peering toward our galactic center.",
+        "Meanwhile, healthcare and biotech navigate their own push-and-pull between transparency and stability. After a turbulent year, industry watchers suggest steady execution may be biotech’s best medicine for 2027, just as the Trump administration urges the Supreme Court to review Oregon’s drug pricing transparency law on First Amendment grounds.",
+        "Amidst the policy battles and billion-dollar bets, culture keeps us tethered to the human experience—whether through interior designer Travis London turning his Miami home into a lived-in love letter through art, Catherine Liu and Claudia Rankine examining the nature of injury, or WIRED curating fitness tech for the gym-obsessed. Technology may set the pace, but human intention still writes the story."
+      ],
+      "wordCount": 313,
+      "heroImage": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Advanced-Navigation-sensor-1.png",
+      "heroCredit": "Advanced Navigation targets European robotics and sensing companies as it opens UK technology center",
+      "heroSource": "Robotics & Automation News",
+      "heroSourceUrl": "https://roboticsandautomationnews.com/2026/12/10/advanced-navigation-targets-european-robotics-and-sensing-companies-as-it-opens-uk-technology-center/108467/",
+      "publishedAt": "2026-12-11T20:53:04.736Z"
+    },
     {
       "id": "ed_2026-12-10",
       "publishDate": "2026-12-10",
@@ -1433,28 +1456,6 @@
       "heroSource": "ScienceDaily",
       "heroSourceUrl": "https://www.sciencedaily.com/releases/2026/09/260912222856.htm",
       "publishedAt": "2026-09-13T23:25:20.600Z"
-    },
-    {
-      "id": "ed_2026-09-12",
-      "publishDate": "2026-09-12",
-      "status": "published",
-      "updatedAt": "2026-09-12T20:02:12.049Z",
-      "title": "They came back from the estate",
-      "dek": "Two Johnsons stolen in the 1970s. A coal plant the court would not keep running",
-      "authorName": "Dr. Wallace Lynch",
-      "authorTitle": "Editor in Chief",
-      "paragraphs": [
-        "Two Eastman Johnson paintings stolen in the 1970s have been recovered. A Connecticut auction house identified the stolen works in a private estate collection and helped return them. They left as theft. They came back as inventory that someone finally named.",
-        "On Saturday, September 12, 2026, we hold that return to one pressure: what still comes back to the room when the law will not force a plant to stay on, and when a pill misses the mark.",
-        "A pill from AstraZeneca failed to improve outcomes in a closely watched breast cancer trial. The result could limit how the medicine is used. A federal court ruled the Department of Energy acted outside its authority when it forced a Michigan coal plant to keep running last year. The ruling could undercut that order. Dario Amodei called for AI development to slow down, amid concern that models may inflict serious damage worldwide. MIT asked if employees at the leading labs are naming a real possibility, or selling hype. Mercury's surface holds far less silicon dioxide than expected. Ancient lava. A hotter volcanic past. Paris's Picasso museum shortlisted five teams of architects and landscape designers for a sculpture garden of 55 million euros, due by 2030. Balcony solar is this year's clean energy superstar in the United States. Plug in panels. Random rewards made classic game theory contests richer. A humanoid robot took on the monkey bars.",
-        "Paintings that left in the seventies. A plant the court would not keep. A pill that did not move the mark. Convergence is not the recovery of what was stolen. It is whether the room still counts what the law will not force, and what the trial will not prove."
-      ],
-      "wordCount": 284,
-      "heroImage": "https://www.sciencedaily.com/images/1920/planet-mercury-spectra.webp",
-      "heroCredit": "Mercury’s surface reveals a surprisingly fiery past",
-      "heroSource": "ScienceDaily",
-      "heroSourceUrl": "https://www.sciencedaily.com/releases/2026/09/260911003854.htm",
-      "publishedAt": "2026-09-12T20:02:12.049Z"
     }
   ],
   "usedHeroImages": [
@@ -1748,6 +1749,7 @@
     "https://i.abcnewsfe.com/a/710fed84-d53c-4d33-aedb-2733def91c77/261203_thumbnail_warren_huang.00_01_52_19.Still001_hpMain_4x3.jpg",
     "https://neurosciencenews.com/files/2026/12/myelin-compound-ms-neuroscience-1155x770.jpg",
     "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Pudu-D7-at-GITEX-2026-（2）.jpg",
-    "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/humanoid-prices-1.jpg"
+    "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/humanoid-prices-1.jpg",
+    "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Advanced-Navigation-sensor-1.png"
   ]
 }
