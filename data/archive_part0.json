@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-12T00-52",
+    "scannedAt": "2026-12-12T00:52:46.297Z",
+    "items": [
+      {
+        "id": "auto_2026-12-12T00-52_1",
+        "rank": 1,
+        "title": "Ryanair reports data breach, affecting half a million passengers",
+        "category": "general",
+        "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+        "source": "BBC Technology",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-12T00-52_2",
+        "rank": 2,
+        "title": "Interview with AMC Robotics CEO: ‘We’d rather be measured on deployments than demos’",
+        "category": "robotics",
+        "summary": "AMC Robotics is preparing to demonstrate its autonomous quadruped robot and AI-powered robotic arm at CES 2027 in Las Vegas as the company works to expand its commercial robotics operations. The company's Kyro robot…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/amc-robotics-NovaArm-1.png",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/11/interview-with-amc-robotics-ceo-wed-rather-be-measured-on-deployments-than-demos/108590/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-12T00-52_3",
+        "rank": 3,
+        "title": "Emmanuel Macron Sacks President of European and Mediterranean Civilizations Museum",
+        "category": "art",
+        "summary": "French president Emmanuel Macron today fired Pierre-Olivier Costa as president of the Museum of European and Mediterranean Civilizations (Mucem), according to French daily Le Monde. The dismissal, which preempted a…",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/08/GettyImages-2036328763.jpg?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/emmanuel-macron-sacks-president-of-marseille-mucem-1234765769/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-12T00-52_4",
+        "rank": 4,
+        "title": "Preschoolers Seek Out Multiple Voices When Learning New Words",
+        "category": "neuroscience",
+        "summary": "Do young children learn words better from a single familiar voice or a chorus of different speakers? Researchers gave 80 preschoolers control over their own tablet word-learning sessions, finding that 3- and 4-year-olds…",
+        "image": "https://neurosciencenews.com/files/2026/12/Speaker-Traits-Shape-Who-Young-Children-Want-to-Learn-From-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/preschoolers-voices-language-learning-32484/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-12T00-52_5",
+        "rank": 5,
+        "title": "CDC measles death tally now matches what's been reported by states",
+        "category": "biotech",
+        "summary": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-2286228706-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-11T04-49",
     "scannedAt": "2026-12-11T04:49:24.948Z",
     "items": [
@@ -57,6 +118,26 @@
         "source": "NASA",
         "sourceUrl": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
         "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "editorial_2026-12-10",
+    "scannedAt": "2026-12-11T02:20:39.997Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-10",
+        "rank": 0,
+        "title": "High-Stakes Bets in a Foggy Market",
+        "category": "editorial",
+        "summary": "Capital surges forward while policy, pricing, and governance lag behind.",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/humanoid-prices-1.jpg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-10.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-10",
+        "authorName": "Dr. Wallace Lynch"
       }
     ]
   },
@@ -3422,87 +3503,6 @@
         "image": "https://www.nasa.gov/wp-content/uploads/2026/10/1-pia26816-pano-resized-for-web-feature.jpg",
         "source": "NASA",
         "sourceUrl": "https://www.nasa.gov/missions/mars-2020-perseverance/nasas-perseverance-offers-clues-to-protect-crews-from-mars-dust/",
-        "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-10-26",
-    "scannedAt": "2026-10-26T06:04:57.835Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-10-26",
-        "rank": 0,
-        "title": "Frontiers of Precision: From Micro-Mechanisms to Cosmic Giants",
-        "category": "editorial",
-        "summary": "Today’s breakthroughs weave actionable science with profound structural revelations.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/06/GettyImages-2237096018-1024x576.jpg",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-10-26.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-10-26",
-        "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-10-25T22-07",
-    "scannedAt": "2026-10-25T22:07:00.407Z",
-    "items": [
-      {
-        "id": "auto_2026-10-25T22-07_1",
-        "rank": 1,
-        "title": "iFixit's look inside the iPhone Duo may explain those broken screens and hinges",
-        "category": "general",
-        "summary": "As is tradition, iFixit has torn open the latest iPhone and laid its parts bare on a table. It found some interesting details about how Apple might be hiding the crease on the Duo's folding screen and gave it a 5/10…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/iPhone-Duo-layout01.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200",
-        "source": "The Verge",
-        "sourceUrl": "https://www.theverge.com/tech/1018233/ifixit-iphone-duo-teardown-repairability-hinge",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-25T22-07_2",
-        "rank": 2,
-        "title": "How Advanced Shockwave Therapy Technology is Expanding the Possibilities of Non-Invasive Healthcare",
-        "category": "robotics",
-        "summary": "Traditional musculoskeletal care generates over $300 billion in costs each year, and often forces patients to choose between invasive surgical interventions and endless cycles of symptom-masking medication. Advanced…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/softwave-trt-1.png",
-        "source": "Robotics & Automation News",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/10/25/how-advanced-shockwave-therapy-technology-expanding-possibilities-non-invasive-healthcare/106287/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-25T22-07_3",
-        "rank": 3,
-        "title": "Three giant black holes discovered in a galaxy from the dawn of time",
-        "category": "space",
-        "summary": "Astronomers have discovered three actively feeding black holes inside a single galaxy more than 12.5 billion light-years away, revealing a remarkable scene from the universe’s infancy. Two of the black holes are…",
-        "image": "https://www.sciencedaily.com/images/1920/galaxy-with-three-supermassive-black-holes.webp",
-        "source": "ScienceDaily",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/10/261024222000.htm",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-25T22-07_4",
-        "rank": 4,
-        "title": "STAT+: After a cancer vaccine’s first success, the race is on to expand the impact",
-        "category": "biotech",
-        "summary": "After 100 years, there's finally an effective cancer vaccine. Now comes the push to get them to work in more tumor types.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/10/IMG_5891-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/10/25/mrna-cancer-vaccine-merck-moderna-esmo-intismeran-next-applications/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-25T22-07_5",
-        "rank": 5,
-        "title": "Mediterranean diet may boost tiny proteins that protect the heart and brain",
-        "category": "neuroscience",
-        "summary": "Scientists have uncovered a surprising new clue to why the Mediterranean diet is so good for the heart, brain, and healthy aging. Researchers at USC found that older adults who closely followed the diet had higher…",
-        "image": "https://www.sciencedaily.com/images/1920/grilled-salmon-vegetable-salad-close.webp",
-        "source": "ScienceDaily",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/10/261023003337.htm",
         "fromX": false
       }
     ]

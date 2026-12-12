@@ -1,5 +1,86 @@
 [
   {
+    "batchId": "editorial_2026-10-26",
+    "scannedAt": "2026-10-26T06:04:57.835Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-10-26",
+        "rank": 0,
+        "title": "Frontiers of Precision: From Micro-Mechanisms to Cosmic Giants",
+        "category": "editorial",
+        "summary": "Today’s breakthroughs weave actionable science with profound structural revelations.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/06/GettyImages-2237096018-1024x576.jpg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-10-26.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-10-26",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
+    "batchId": "auto_2026-10-25T22-07",
+    "scannedAt": "2026-10-25T22:07:00.407Z",
+    "items": [
+      {
+        "id": "auto_2026-10-25T22-07_1",
+        "rank": 1,
+        "title": "iFixit's look inside the iPhone Duo may explain those broken screens and hinges",
+        "category": "general",
+        "summary": "As is tradition, iFixit has torn open the latest iPhone and laid its parts bare on a table. It found some interesting details about how Apple might be hiding the crease on the Duo's folding screen and gave it a 5/10…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/iPhone-Duo-layout01.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200",
+        "source": "The Verge",
+        "sourceUrl": "https://www.theverge.com/tech/1018233/ifixit-iphone-duo-teardown-repairability-hinge",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-25T22-07_2",
+        "rank": 2,
+        "title": "How Advanced Shockwave Therapy Technology is Expanding the Possibilities of Non-Invasive Healthcare",
+        "category": "robotics",
+        "summary": "Traditional musculoskeletal care generates over $300 billion in costs each year, and often forces patients to choose between invasive surgical interventions and endless cycles of symptom-masking medication. Advanced…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/softwave-trt-1.png",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/10/25/how-advanced-shockwave-therapy-technology-expanding-possibilities-non-invasive-healthcare/106287/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-25T22-07_3",
+        "rank": 3,
+        "title": "Three giant black holes discovered in a galaxy from the dawn of time",
+        "category": "space",
+        "summary": "Astronomers have discovered three actively feeding black holes inside a single galaxy more than 12.5 billion light-years away, revealing a remarkable scene from the universe’s infancy. Two of the black holes are…",
+        "image": "https://www.sciencedaily.com/images/1920/galaxy-with-three-supermassive-black-holes.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/10/261024222000.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-25T22-07_4",
+        "rank": 4,
+        "title": "STAT+: After a cancer vaccine’s first success, the race is on to expand the impact",
+        "category": "biotech",
+        "summary": "After 100 years, there's finally an effective cancer vaccine. Now comes the push to get them to work in more tumor types.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/10/IMG_5891-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/10/25/mrna-cancer-vaccine-merck-moderna-esmo-intismeran-next-applications/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-25T22-07_5",
+        "rank": 5,
+        "title": "Mediterranean diet may boost tiny proteins that protect the heart and brain",
+        "category": "neuroscience",
+        "summary": "Scientists have uncovered a surprising new clue to why the Mediterranean diet is so good for the heart, brain, and healthy aging. Researchers at USC found that older adults who closely followed the diet had higher…",
+        "image": "https://www.sciencedaily.com/images/1920/grilled-salmon-vegetable-salad-close.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/10/261023003337.htm",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-10-24T22-00",
     "scannedAt": "2026-10-24T22:00:23.764Z",
     "items": [
@@ -3300,87 +3381,6 @@
         "source": "STAT News",
         "sourceUrl": "https://www.statnews.com/2026/09/10/trump-affordable-care-act-refund-checks-who-is-eligible/?utm_campaign=rss",
         "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-09-09T22-01",
-    "scannedAt": "2026-09-09T22:01:16.765Z",
-    "items": [
-      {
-        "id": "auto_2026-09-09T22-01_1",
-        "rank": 1,
-        "title": "It’s the year of smartphone price hikes",
-        "category": "general",
-        "summary": "Paying more for a new phone seems almost unavoidable after Apple's event today. The new iPhone 18 Pro and Pro Max start at $1,199 and $1,299, respectively - a $100 price hike over their predecessors. You can't dodge the…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268735_iPhone_18_Pro_NPatel_0005.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "source": "The Verge",
-        "sourceUrl": "https://www.theverge.com/gadgets/993005/smartphone-price-hikes-apple-iphone-18-pro",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-09T22-01_2",
-        "rank": 2,
-        "title": "Coroner releases details of infants who died amid growing Pennsylvania measles outbreak",
-        "category": "biotech",
-        "summary": "The two measles-related deaths in Pennsylvania last month involved infants, and the virus itself caused one of the deaths, a Pennsylvania coroner confirmed Wednesday.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/09/AP26237531065807-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/09/09/coroner-details-infant-deaths-pennsylvania-measles-outbreak/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-09T22-01_3",
-        "rank": 3,
-        "title": "NASA Adds Relativity Space’s Terran R to Launch Services Contract",
-        "category": "space",
-        "summary": "A NASA Launch Services (NLS) II contract has been awarded by the agency to Relativity Space Inc., and its Terran R launch service in accordance with the contract’s on-ramp provision. The Terran R launch service will be…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
-        "source": "NASA",
-        "sourceUrl": "https://www.nasa.gov/news-release/nasa-adds-relativity-spaces-terran-r-to-launch-services-contract/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-09T22-01_4",
-        "rank": 4,
-        "title": "Freelands Foundation Announces £100,000 Annually for Three UK Arts Organizations",
-        "category": "art",
-        "summary": "The Freelands Foundation has awarded £100,000 (approximately $135,000) of unrestricted funding to three organizations annually for the next five years, totaling £1.5m (roughly $2 million). The recipients are…",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/09/Wolverhampton_Art_Gallery_2.jpg?w=650",
-        "source": "Artforum",
-        "sourceUrl": "https://www.artforum.com/news/freelands-awards-recognizes-three-uk-arts-organizations-1234758982/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-09T22-01_5",
-        "rank": 5,
-        "title": "Questionable data center forecasts are driving up Ohio power bills",
-        "category": "energy",
-        "summary": "Ohio has emerged as one of the top states for data center developers, with roughly 100 of the facilities already up and running and nearly 150 more on the way. Many of those planned facilities may never get built, but…",
-        "image": "https://img.canarymedia.com/content/uploads/COL5-AI-Data-Center-Construction-Lewis-Ohio_GettyImages-2226519839.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=20735b02a1eb0e5cc03703a85b9a2cc4",
-        "source": "Canary Media",
-        "sourceUrl": "https://www.canarymedia.com/articles/data-centers/questionable-data-center-forecasts-ohio-power-bills",
-        "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-09-09",
-    "scannedAt": "2026-09-09T19:08:17.913Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-09-09",
-        "rank": 0,
-        "title": "He starts in November",
-        "category": "editorial",
-        "summary": "The rooms he made reachable. Counties with no cardiologist.",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/09/Rob-Stein_Photo-Courtesy-of-the-National-Gallery-of-Art-1-801x1024.jpg.webp?w=650",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-09-09.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-09-09",
-        "authorName": "Dr. Wallace Lynch"
       }
     ]
   }

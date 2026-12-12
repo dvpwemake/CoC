@@ -1,5 +1,86 @@
 [
   {
+    "batchId": "auto_2026-09-09T22-01",
+    "scannedAt": "2026-09-09T22:01:16.765Z",
+    "items": [
+      {
+        "id": "auto_2026-09-09T22-01_1",
+        "rank": 1,
+        "title": "It’s the year of smartphone price hikes",
+        "category": "general",
+        "summary": "Paying more for a new phone seems almost unavoidable after Apple's event today. The new iPhone 18 Pro and Pro Max start at $1,199 and $1,299, respectively - a $100 price hike over their predecessors. You can't dodge the…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268735_iPhone_18_Pro_NPatel_0005.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "source": "The Verge",
+        "sourceUrl": "https://www.theverge.com/gadgets/993005/smartphone-price-hikes-apple-iphone-18-pro",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-09T22-01_2",
+        "rank": 2,
+        "title": "Coroner releases details of infants who died amid growing Pennsylvania measles outbreak",
+        "category": "biotech",
+        "summary": "The two measles-related deaths in Pennsylvania last month involved infants, and the virus itself caused one of the deaths, a Pennsylvania coroner confirmed Wednesday.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/09/AP26237531065807-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/09/09/coroner-details-infant-deaths-pennsylvania-measles-outbreak/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-09T22-01_3",
+        "rank": 3,
+        "title": "NASA Adds Relativity Space’s Terran R to Launch Services Contract",
+        "category": "space",
+        "summary": "A NASA Launch Services (NLS) II contract has been awarded by the agency to Relativity Space Inc., and its Terran R launch service in accordance with the contract’s on-ramp provision. The Terran R launch service will be…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/news-release/nasa-adds-relativity-spaces-terran-r-to-launch-services-contract/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-09T22-01_4",
+        "rank": 4,
+        "title": "Freelands Foundation Announces £100,000 Annually for Three UK Arts Organizations",
+        "category": "art",
+        "summary": "The Freelands Foundation has awarded £100,000 (approximately $135,000) of unrestricted funding to three organizations annually for the next five years, totaling £1.5m (roughly $2 million). The recipients are…",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/09/Wolverhampton_Art_Gallery_2.jpg?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/freelands-awards-recognizes-three-uk-arts-organizations-1234758982/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-09T22-01_5",
+        "rank": 5,
+        "title": "Questionable data center forecasts are driving up Ohio power bills",
+        "category": "energy",
+        "summary": "Ohio has emerged as one of the top states for data center developers, with roughly 100 of the facilities already up and running and nearly 150 more on the way. Many of those planned facilities may never get built, but…",
+        "image": "https://img.canarymedia.com/content/uploads/COL5-AI-Data-Center-Construction-Lewis-Ohio_GettyImages-2226519839.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=20735b02a1eb0e5cc03703a85b9a2cc4",
+        "source": "Canary Media",
+        "sourceUrl": "https://www.canarymedia.com/articles/data-centers/questionable-data-center-forecasts-ohio-power-bills",
+        "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "editorial_2026-09-09",
+    "scannedAt": "2026-09-09T19:08:17.913Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-09-09",
+        "rank": 0,
+        "title": "He starts in November",
+        "category": "editorial",
+        "summary": "The rooms he made reachable. Counties with no cardiologist.",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/09/Rob-Stein_Photo-Courtesy-of-the-National-Gallery-of-Art-1-801x1024.jpg.webp?w=650",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-09-09.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-09-09",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "editorial_2026-09-08",
     "scannedAt": "2026-09-09T05:53:45.421Z",
     "kind": "editorial_archive",
@@ -3259,87 +3340,6 @@
         "isEditorialArchive": true,
         "publishDate": "2026-07-29",
         "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-07-28",
-    "scannedAt": "2026-07-29T00:04:41.805Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-07-28",
-        "rank": 0,
-        "title": "What machines learn to touch—and what civic maps still refuse to erase",
-        "category": "editorial",
-        "summary": "Convergence of machine cognition and civic testimony",
-        "image": "https://neurosciencenews.com/files/2026/07/ai-cognition-neuroscieence-1155x770.jpg",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-07-28.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-07-28",
-        "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-07-28T20-54",
-    "scannedAt": "2026-07-28T20:54:30.064Z",
-    "items": [
-      {
-        "id": "auto_2026-07-28T20-54_1",
-        "rank": 1,
-        "title": "ESA opens call to repurpose Gateway communications module",
-        "category": "space",
-        "summary": "JOHANNESBURG — The European Space Agency is moving ahead with plans to examine the feasibility of repurposing Lunar Link, a communications system developed for NASA’s now-paused Gateway space station, as […] The post…",
-        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/07/gateway-full-configuration-hero-image-121123-scaled.png?fit=1024%2C576&ssl=1",
-        "source": "SpaceNews",
-        "sourceUrl": "https://spacenews.com/esa-opens-call-to-repurpose-gateway-communications-module/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-28T20-54_2",
-        "rank": 2,
-        "title": "Brain-Inspired AI Uses Cognitive Maps",
-        "category": "neuroscience",
-        "summary": "Researchers developed a brain-inspired AI model modeled on hippocampal mechanisms including cognitive maps and stochastic calculations.",
-        "image": "https://neurosciencenews.com/files/2026/07/ai-cognition-neuroscieence-1155x770.jpg",
-        "source": "Neuroscience News",
-        "sourceUrl": "https://neurosciencenews.com/brain-inspired-ai-cognitive-maps-31145/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-28T20-54_3",
-        "rank": 3,
-        "title": "Lucy Sparrow Invokes '90s Supermarket Nostalgia in ‘The Beginning of Convenience’",
-        "category": "art",
-        "summary": "The artist's new exhibition is fully stocked with more than 20,000 handmade felt objects. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as…",
-        "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/07/sparrow-boc-10.jpg",
-        "source": "Colossal",
-        "sourceUrl": "https://www.thisiscolossal.com/2026/07/lucy-sparrow-the-beginning-of-convenience/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-28T20-54_4",
-        "rank": 4,
-        "title": "Six key issues we're watching at Fauci's hearing",
-        "category": "biotech",
-        "summary": "Sen. Rand Paul is forcing Fauci to appear before his Senate panel.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-2155329216-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/07/28/anthony-fauci-senate-testimony-what-to-expect-covid-origin-perjury/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-28T20-54_5",
-        "rank": 5,
-        "title": "Robot Finger Feels in Color",
-        "category": "robotics",
-        "summary": "Imagine running your fingertip over the surface of a U.S. penny. You would feel the ridges of the raised letters and numbers, Abe Lincoln’s bearded side profile, and, if it’s tails, the fluted columns of the Lincoln…",
-        "image": "https://spectrum.ieee.org/media-library/close-up-of-a-sensor-for-a-robotic-fingertip-and-raised-relief-images-of-a-leaf-and-a-u-s-penny.jpg?id=67542077&width=980",
-        "source": "IEEE Spectrum",
-        "sourceUrl": "https://spectrum.ieee.org/robot-finger",
-        "fromX": false
       }
     ]
   }

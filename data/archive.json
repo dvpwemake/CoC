@@ -1,21 +1,62 @@
 [
   {
-    "batchId": "editorial_2026-12-10",
-    "scannedAt": "2026-12-11T02:20:39.997Z",
-    "kind": "editorial_archive",
+    "batchId": "auto_2026-12-12T00-52",
+    "scannedAt": "2026-12-12T00:52:46.297Z",
     "items": [
       {
-        "id": "editorial_2026-12-10",
-        "rank": 0,
-        "title": "High-Stakes Bets in a Foggy Market",
-        "category": "editorial",
-        "summary": "Capital surges forward while policy, pricing, and governance lag behind.",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/humanoid-prices-1.jpg",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-10.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-12-10",
-        "authorName": "Dr. Wallace Lynch"
+        "id": "auto_2026-12-12T00-52_1",
+        "rank": 1,
+        "title": "Ryanair reports data breach, affecting half a million passengers",
+        "category": "general",
+        "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+        "source": "BBC Technology",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-12T00-52_2",
+        "rank": 2,
+        "title": "Interview with AMC Robotics CEO: ‘We’d rather be measured on deployments than demos’",
+        "category": "robotics",
+        "summary": "AMC Robotics is preparing to demonstrate its autonomous quadruped robot and AI-powered robotic arm at CES 2027 in Las Vegas as the company works to expand its commercial robotics operations. The company's Kyro robot…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/amc-robotics-NovaArm-1.png",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/11/interview-with-amc-robotics-ceo-wed-rather-be-measured-on-deployments-than-demos/108590/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-12T00-52_3",
+        "rank": 3,
+        "title": "Emmanuel Macron Sacks President of European and Mediterranean Civilizations Museum",
+        "category": "art",
+        "summary": "French president Emmanuel Macron today fired Pierre-Olivier Costa as president of the Museum of European and Mediterranean Civilizations (Mucem), according to French daily Le Monde. The dismissal, which preempted a…",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/08/GettyImages-2036328763.jpg?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/emmanuel-macron-sacks-president-of-marseille-mucem-1234765769/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-12T00-52_4",
+        "rank": 4,
+        "title": "Preschoolers Seek Out Multiple Voices When Learning New Words",
+        "category": "neuroscience",
+        "summary": "Do young children learn words better from a single familiar voice or a chorus of different speakers? Researchers gave 80 preschoolers control over their own tablet word-learning sessions, finding that 3- and 4-year-olds…",
+        "image": "https://neurosciencenews.com/files/2026/12/Speaker-Traits-Shape-Who-Young-Children-Want-to-Learn-From-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/preschoolers-voices-language-learning-32484/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-12T00-52_5",
+        "rank": 5,
+        "title": "CDC measles death tally now matches what's been reported by states",
+        "category": "biotech",
+        "summary": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-2286228706-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+        "fromX": false
       }
     ]
   },
@@ -77,6 +118,26 @@
         "source": "NASA",
         "sourceUrl": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
         "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "editorial_2026-12-10",
+    "scannedAt": "2026-12-11T02:20:39.997Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-10",
+        "rank": 0,
+        "title": "High-Stakes Bets in a Foggy Market",
+        "category": "editorial",
+        "summary": "Capital surges forward while policy, pricing, and governance lag behind.",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/humanoid-prices-1.jpg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-10.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-10",
+        "authorName": "Dr. Wallace Lynch"
       }
     ]
   },
