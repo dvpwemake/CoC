@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-12T19-00",
+    "scannedAt": "2026-12-12T19:00:08.485Z",
+    "items": [
+      {
+        "id": "auto_2026-12-12T19-00_1",
+        "rank": 1,
+        "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+        "category": "general",
+        "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/glossyRAWshowcase.jpg?quality=90&strip=all&crop=0%2C10.741445188627%2C100%2C78.517109622746&w=1200",
+        "source": "The Verge",
+        "sourceUrl": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-12T19-00_2",
+        "rank": 2,
+        "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+        "category": "biotech",
+        "summary": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/M1080243-Coloured_LM_of_blood_in_sickle_cell_anaemia-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-12T19-00_3",
+        "rank": 3,
+        "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+        "category": "space",
+        "summary": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just…",
+        "image": "https://www.sciencedaily.com/images/1920/roman-fornax-a.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-12T19-00_4",
+        "rank": 4,
+        "title": "Advasolutions shows how existing cold stores can be automated",
+        "category": "robotics",
+        "summary": "Advasolutions says a refrigerated warehouse in Germany was automated while day-to-day operations continued, offering an example of how produce wholesalers can modernize existing facilities without building a new site.…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Advasolutions-fruit-conveyor-1.jpg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/12/advasolutions-shows-how-existing-cold-stores-can-be-automated/108622/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-12T19-00_5",
+        "rank": 5,
+        "title": "Humbled Pioneer Works Lays Out Post-Palantir Plan",
+        "category": "art",
+        "summary": "The leadership of Pioneer Works, the Brooklyn arts nonprofit that sparked outrage after renting its space to ICE-affiliated surveillance and defense-tech company Palantir for a December 3 Christmas party, has issued a…",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-2210470296.jpg?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/pioneer-works-lays-out-post-palantir-plan-1234765706/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "editorial_2026-12-11",
     "scannedAt": "2026-12-11T20:53:04.736Z",
     "kind": "editorial_archive",
@@ -16,67 +77,6 @@
         "isEditorialArchive": true,
         "publishDate": "2026-12-11",
         "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-12-12T00-52",
-    "scannedAt": "2026-12-12T00:52:46.297Z",
-    "items": [
-      {
-        "id": "auto_2026-12-12T00-52_1",
-        "rank": 1,
-        "title": "Ryanair reports data breach, affecting half a million passengers",
-        "category": "general",
-        "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
-        "source": "BBC Technology",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-12T00-52_2",
-        "rank": 2,
-        "title": "Interview with AMC Robotics CEO: ‘We’d rather be measured on deployments than demos’",
-        "category": "robotics",
-        "summary": "AMC Robotics is preparing to demonstrate its autonomous quadruped robot and AI-powered robotic arm at CES 2027 in Las Vegas as the company works to expand its commercial robotics operations. The company's Kyro robot…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/amc-robotics-NovaArm-1.png",
-        "source": "Robotics & Automation News",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/11/interview-with-amc-robotics-ceo-wed-rather-be-measured-on-deployments-than-demos/108590/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-12T00-52_3",
-        "rank": 3,
-        "title": "Emmanuel Macron Sacks President of European and Mediterranean Civilizations Museum",
-        "category": "art",
-        "summary": "French president Emmanuel Macron today fired Pierre-Olivier Costa as president of the Museum of European and Mediterranean Civilizations (Mucem), according to French daily Le Monde. The dismissal, which preempted a…",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/08/GettyImages-2036328763.jpg?w=650",
-        "source": "Artforum",
-        "sourceUrl": "https://www.artforum.com/news/emmanuel-macron-sacks-president-of-marseille-mucem-1234765769/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-12T00-52_4",
-        "rank": 4,
-        "title": "Preschoolers Seek Out Multiple Voices When Learning New Words",
-        "category": "neuroscience",
-        "summary": "Do young children learn words better from a single familiar voice or a chorus of different speakers? Researchers gave 80 preschoolers control over their own tablet word-learning sessions, finding that 3- and 4-year-olds…",
-        "image": "https://neurosciencenews.com/files/2026/12/Speaker-Traits-Shape-Who-Young-Children-Want-to-Learn-From-1155x770.jpg",
-        "source": "Neuroscience News",
-        "sourceUrl": "https://neurosciencenews.com/preschoolers-voices-language-learning-32484/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-12T00-52_5",
-        "rank": 5,
-        "title": "CDC measles death tally now matches what's been reported by states",
-        "category": "biotech",
-        "summary": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-2286228706-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
-        "fromX": false
       }
     ]
   },
