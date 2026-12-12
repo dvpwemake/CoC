@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-12-11",
+    "scannedAt": "2026-12-11T20:53:04.736Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-11",
+        "rank": 0,
+        "title": "The Architects of Our Next Era",
+        "category": "editorial",
+        "summary": "From AI leaders to citizen scientists, human agency shapes tomorrow.",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Advanced-Navigation-sensor-1.png",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-11.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-11",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-12T00-52",
     "scannedAt": "2026-12-12T00:52:46.297Z",
     "items": [

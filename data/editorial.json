@@ -1,27 +1,67 @@
 {
   "published": {
-    "id": "ed_2026-12-11",
-    "publishDate": "2026-12-11",
+    "id": "ed_2026-12-12",
+    "publishDate": "2026-12-12",
     "status": "published",
-    "updatedAt": "2026-12-11T20:53:04.736Z",
-    "title": "The Architects of Our Next Era",
-    "dek": "From AI leaders to citizen scientists, human agency shapes tomorrow.",
+    "updatedAt": "2026-12-12T18:14:06.787Z",
+    "title": "Proof Over Promise Across Converging Frontiers",
+    "dek": "Real-world validation replaces hype across science, power, and machines.",
     "authorName": "Dr. Wallace Lynch",
     "authorTitle": "Editor in Chief",
-    "body": "Recognition has a way of crystallizing an era’s anxieties and ambitions. Naming Anthropic chief Dario Amodei as Time’s Person of the Year underscores a defining reality of 2026: artificial intelligence is no longer a niche engineering pursuit, but the central cultural and geopolitical story of our time—even as breakthroughs spark growing unease.\n\nThat tension between rapid scaling and commercial opacity runs straight through the physical AI sector. Robotics companies pulled in $4.05 billion across 18 funding rounds in November, even as basic price tags for humanoid machines remain scarce. Sensing opportunity, Australian autonomous systems firm Advanced Navigation opened a new UK technology center in Newcastle upon Tyne, eyeing acquisitions across European robotics and machine vision.\n\nYet some of the most meaningful progress comes not from opaque algorithms, but from grounded infrastructure and collective participation. In Framingham, Massachusetts, a pioneering neighborhood geothermal heating and cooling network proved so successful last winter that Eversource and its partners are expanding it—offering a bright contrast to East Coast states still struggling to chart a steady path forward for offshore wind. Even further out, NASA announced that over 1,000 everyday citizen-science volunteers have now co-authored peer-reviewed research papers, while the Roman Space Telescope continues peering toward our galactic center.\n\nMeanwhile, healthcare and biotech navigate their own push-and-pull between transparency and stability. After a turbulent year, industry watchers suggest steady execution may be biotech’s best medicine for 2027, just as the Trump administration urges the Supreme Court to review Oregon’s drug pricing transparency law on First Amendment grounds.\n\nAmidst the policy battles and billion-dollar bets, culture keeps us tethered to the human experience—whether through interior designer Travis London turning his Miami home into a lived-in love letter through art, Catherine Liu and Claudia Rankine examining the nature of injury, or WIRED curating fitness tech for the gym-obsessed. Technology may set the pace, but human intention still writes the story.",
+    "body": "Across art, biotech, energy, robotics, and space, today’s dispatches point to a clear shift: institutions and builders are confronting where paper models, demos, and headlines collide with reality.\n\nIn public health and life sciences, reckoning with ground truth matters. The CDC’s decision to align its measles death tally with state health departments ends a disputed counting gap after a turbulent year for biotech. Heading into 2027, steadier fundamentals—rather than whiplash—look essential as capital moves ahead of policy and pricing guardrails.\n\nThat same test of real-world execution shows up in physical systems. In Massachusetts, a first-of-a-kind geothermal heating network in Framingham is expanding after proving its winter performance alongside Eversource. In robotics, AMC Robotics is aiming to be judged on field deployments rather than trade-show demos ahead of CES 2027, while Advanced Navigation opens a Newcastle engineering hub and eyes European sensing and robotics acquisitions. Meanwhile, Ryanair’s breach affecting half a million passengers and Gumtree’s cyber incident underscore how fragile digital infrastructure remains even as Dario Amodei’s Time Person of the Year spotlight sharpens scrutiny around rapid AI advances.\n\nEven discovery is expanding beyond closed walls. More than 1,000 NASA citizen-science volunteers have now co-authored peer-reviewed papers, echoing how preschoolers actively seek varied voices to lock in new words—a reminder that broader input often strengthens learning. At the same time, cultural stewardship faces sharp friction: Emmanuel Macron’s dismissal of Mucem president Pierre-Olivier Costa contrasts with domestic spaces like Travis London’s Miami home, where art is lived with directly.\n\nTogether, these threads trace a disciplined moment for convergence. Whether in clinical data, thermal grids, autonomous machines, or public culture, lasting credibility comes from what holds up once the spotlight shifts from promise to proof.",
     "paragraphs": [
-      "Recognition has a way of crystallizing an era’s anxieties and ambitions. Naming Anthropic chief Dario Amodei as Time’s Person of the Year underscores a defining reality of 2026: artificial intelligence is no longer a niche engineering pursuit, but the central cultural and geopolitical story of our time—even as breakthroughs spark growing unease.",
-      "That tension between rapid scaling and commercial opacity runs straight through the physical AI sector. Robotics companies pulled in $4.05 billion across 18 funding rounds in November, even as basic price tags for humanoid machines remain scarce. Sensing opportunity, Australian autonomous systems firm Advanced Navigation opened a new UK technology center in Newcastle upon Tyne, eyeing acquisitions across European robotics and machine vision.",
-      "Yet some of the most meaningful progress comes not from opaque algorithms, but from grounded infrastructure and collective participation. In Framingham, Massachusetts, a pioneering neighborhood geothermal heating and cooling network proved so successful last winter that Eversource and its partners are expanding it—offering a bright contrast to East Coast states still struggling to chart a steady path forward for offshore wind. Even further out, NASA announced that over 1,000 everyday citizen-science volunteers have now co-authored peer-reviewed research papers, while the Roman Space Telescope continues peering toward our galactic center.",
-      "Meanwhile, healthcare and biotech navigate their own push-and-pull between transparency and stability. After a turbulent year, industry watchers suggest steady execution may be biotech’s best medicine for 2027, just as the Trump administration urges the Supreme Court to review Oregon’s drug pricing transparency law on First Amendment grounds.",
-      "Amidst the policy battles and billion-dollar bets, culture keeps us tethered to the human experience—whether through interior designer Travis London turning his Miami home into a lived-in love letter through art, Catherine Liu and Claudia Rankine examining the nature of injury, or WIRED curating fitness tech for the gym-obsessed. Technology may set the pace, but human intention still writes the story."
+      "Across art, biotech, energy, robotics, and space, today’s dispatches point to a clear shift: institutions and builders are confronting where paper models, demos, and headlines collide with reality.",
+      "In public health and life sciences, reckoning with ground truth matters. The CDC’s decision to align its measles death tally with state health departments ends a disputed counting gap after a turbulent year for biotech. Heading into 2027, steadier fundamentals—rather than whiplash—look essential as capital moves ahead of policy and pricing guardrails.",
+      "That same test of real-world execution shows up in physical systems. In Massachusetts, a first-of-a-kind geothermal heating network in Framingham is expanding after proving its winter performance alongside Eversource. In robotics, AMC Robotics is aiming to be judged on field deployments rather than trade-show demos ahead of CES 2027, while Advanced Navigation opens a Newcastle engineering hub and eyes European sensing and robotics acquisitions. Meanwhile, Ryanair’s breach affecting half a million passengers and Gumtree’s cyber incident underscore how fragile digital infrastructure remains even as Dario Amodei’s Time Person of the Year spotlight sharpens scrutiny around rapid AI advances.",
+      "Even discovery is expanding beyond closed walls. More than 1,000 NASA citizen-science volunteers have now co-authored peer-reviewed papers, echoing how preschoolers actively seek varied voices to lock in new words—a reminder that broader input often strengthens learning. At the same time, cultural stewardship faces sharp friction: Emmanuel Macron’s dismissal of Mucem president Pierre-Olivier Costa contrasts with domestic spaces like Travis London’s Miami home, where art is lived with directly.",
+      "Together, these threads trace a disciplined moment for convergence. Whether in clinical data, thermal grids, autonomous machines, or public culture, lasting credibility comes from what holds up once the spotlight shifts from promise to proof."
     ],
-    "wordCount": 313,
-    "heroImage": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Advanced-Navigation-sensor-1.png",
-    "heroCredit": "Advanced Navigation targets European robotics and sensing companies as it opens UK technology center",
-    "heroSource": "Robotics & Automation News",
-    "heroSourceUrl": "https://roboticsandautomationnews.com/2026/12/10/advanced-navigation-targets-european-robotics-and-sensing-companies-as-it-opens-uk-technology-center/108467/",
+    "wordCount": 282,
+    "heroImage": "https://neurosciencenews.com/files/2026/12/Speaker-Traits-Shape-Who-Young-Children-Want-to-Learn-From-1155x770.jpg",
+    "heroCredit": "Preschoolers Seek Out Multiple Voices When Learning New Words",
+    "heroSource": "Neuroscience News",
+    "heroSourceUrl": "https://neurosciencenews.com/preschoolers-voices-language-learning-32484/",
     "headlines": [
+      {
+        "title": "Emmanuel Macron Sacks President of European and Mediterranean Civilizations Museum",
+        "source": "Artforum",
+        "category": "art",
+        "sourceUrl": "https://www.artforum.com/news/emmanuel-macron-sacks-president-of-marseille-mucem-1234765769/",
+        "summary": "French president Emmanuel Macron today fired Pierre-Olivier Costa as president of the Museum of European and Mediterranean Civilizations (Mucem), according to French daily Le Monde. The dismissal, which preempted a…",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/08/GettyImages-2036328763.jpg?w=650"
+      },
+      {
+        "title": "CDC measles death tally now matches what's been reported by states",
+        "source": "STAT News",
+        "category": "biotech",
+        "sourceUrl": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+        "summary": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-2286228706-1024x576.jpg"
+      },
+      {
+        "title": "Ryanair reports data breach, affecting half a million passengers",
+        "source": "BBC Technology",
+        "category": "general",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png"
+      },
+      {
+        "title": "Preschoolers Seek Out Multiple Voices When Learning New Words",
+        "source": "Neuroscience News",
+        "category": "neuroscience",
+        "sourceUrl": "https://neurosciencenews.com/preschoolers-voices-language-learning-32484/",
+        "summary": "Do young children learn words better from a single familiar voice or a chorus of different speakers? Researchers gave 80 preschoolers control over their own tablet word-learning sessions, finding that 3- and 4-year-olds…",
+        "image": "https://neurosciencenews.com/files/2026/12/Speaker-Traits-Shape-Who-Young-Children-Want-to-Learn-From-1155x770.jpg"
+      },
+      {
+        "title": "Interview with AMC Robotics CEO: ‘We’d rather be measured on deployments than demos’",
+        "source": "Robotics & Automation News",
+        "category": "robotics",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/11/interview-with-amc-robotics-ceo-wed-rather-be-measured-on-deployments-than-demos/108590/",
+        "summary": "AMC Robotics is preparing to demonstrate its autonomous quadruped robot and AI-powered robotic arm at CES 2027 in Las Vegas as the company works to expand its commercial robotics operations. The company's Kyro robot…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/amc-robotics-NovaArm-1.png"
+      },
       {
         "title": "Designer Travis London on Turning His Miami Home into a Love Letter Through Art",
         "source": "Artsy",
@@ -29,6 +69,14 @@
         "sourceUrl": "https://www.artsy.net/article/artsy-editorial-designer-travis-london-turning-miami-love-letter-art",
         "summary": "Travis London believes art should be experienced, and the interior designer and founder of Travis London Design Studio is willing to embrace adventure to do so. When London and his husband, Bruce Patrick, bought their…",
         "image": "https://artsy-media-uploads.s3.amazonaws.com/BLv2lAG9C8BN7-OnYfiqUA%2FMAG_composite+%281%29.jpg"
+      },
+      {
+        "title": "High-Stakes Bets in a Foggy Market",
+        "source": "Chronicle of Convergence · Editorial",
+        "category": "editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-10.html",
+        "summary": "Capital surges forward while policy, pricing, and governance lag behind.",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/humanoid-prices-1.jpg"
       },
       {
         "title": "First-of-a-kind geothermal heating network to expand in Massachusetts",
@@ -69,60 +117,35 @@
         "sourceUrl": "https://www.statnews.com/2026/12/10/biotech-outlook-2027-clinical-trials-to-watch/?utm_campaign=rss",
         "summary": "2026 was a weird and challenging year for biotech. Stability might be the best antidote for 2027.",
         "image": "https://www.statnews.com/wp-content/uploads/2022/06/AdamsTake_Illustration_MollyFerguson_061322-1024x576.jpg"
-      },
-      {
-        "title": "East Coast states are searching for the way forward on offshore wind",
-        "source": "Canary Media",
-        "category": "energy",
-        "sourceUrl": "https://www.canarymedia.com/articles/offshore-wind/east-coast-states-forward-offshore-wind",
-        "summary": "At the tail end of 2016, America’s first commercial offshore wind farm started spinning near the Rhode Island coast. The five-turbine Block Island project was heralded as a symbol of a cleaner future for the East Coast…",
-        "image": "https://img.canarymedia.com/content/uploads/Block-Island-wind-farm-four-turbines_GettyImages-1233853267.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=fe7e883f79176dcfc86e8fbe13515c1b"
-      },
-      {
-        "title": "Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026)",
-        "source": "WIRED",
-        "category": "general",
-        "sourceUrl": "https://www.wired.com/gallery/gifts-for-gym-bros-2026/",
-        "summary": "Because “as many reps as possible” is their love language.",
-        "image": "https://media.wired.com/photos/6aff478ef2cbbbfa7d0cf0fa/master/pass/The-Best-Gifts-for-Gym-Bros-Who-Never-Skip-Leg-Day.jpg"
-      },
-      {
-        "title": "Robotics funding hit $4.05 billion in November as humanoid prices remain opaque",
-        "source": "Robotics & Automation News",
-        "category": "robotics",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/10/robotics-funding-hit-4-05-billion-in-november-as-humanoid-prices-remain-opaque/108386/",
-        "summary": "Robotics and physical AI companies raised $4.05 billion across 18 US-dollar funding rounds in November, while publicly available prices remain scarce for humanoid robots, according to data compiled by TheTechlantis. The…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/humanoid-prices-1.jpg"
-      },
-      {
-        "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-        "source": "NASA",
-        "category": "space",
-        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-        "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=1024&fit=clip"
-      },
-      {
-        "title": "Everything Hurts",
-        "source": "Artforum",
-        "category": "art",
-        "sourceUrl": "https://www.artforum.com/columns/everything-hurts-catherine-liu-and-claudia-rankine-1234765419/",
-        "summary": "New works by Catherine Liu and Claudia Rankine offer inquiries into injury",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/12/image-resizer.jpg?w=650"
-      },
-      {
-        "title": "STAT+: Trump administration wants the Supreme Court to review Oregon drug pricing transparency law",
-        "source": "STAT News",
-        "category": "biotech",
-        "sourceUrl": "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss",
-        "summary": "The Trump administration is urging the Supreme Court to review a prescription drug pricing transparency law in Oregon over concerns that it violates the First Amendment.",
-        "image": "https://www.statnews.com/wp-content/uploads/2023/12/AdobeStock_21652882-1024x576.jpeg"
       }
     ],
-    "publishedAt": "2026-12-11T20:53:04.736Z"
+    "publishedAt": "2026-12-12T18:14:06.787Z"
   },
   "drafts": {},
   "history": [
+    {
+      "id": "ed_2026-12-12",
+      "publishDate": "2026-12-12",
+      "status": "published",
+      "updatedAt": "2026-12-12T18:14:06.787Z",
+      "title": "Proof Over Promise Across Converging Frontiers",
+      "dek": "Real-world validation replaces hype across science, power, and machines.",
+      "authorName": "Dr. Wallace Lynch",
+      "authorTitle": "Editor in Chief",
+      "paragraphs": [
+        "Across art, biotech, energy, robotics, and space, today’s dispatches point to a clear shift: institutions and builders are confronting where paper models, demos, and headlines collide with reality.",
+        "In public health and life sciences, reckoning with ground truth matters. The CDC’s decision to align its measles death tally with state health departments ends a disputed counting gap after a turbulent year for biotech. Heading into 2027, steadier fundamentals—rather than whiplash—look essential as capital moves ahead of policy and pricing guardrails.",
+        "That same test of real-world execution shows up in physical systems. In Massachusetts, a first-of-a-kind geothermal heating network in Framingham is expanding after proving its winter performance alongside Eversource. In robotics, AMC Robotics is aiming to be judged on field deployments rather than trade-show demos ahead of CES 2027, while Advanced Navigation opens a Newcastle engineering hub and eyes European sensing and robotics acquisitions. Meanwhile, Ryanair’s breach affecting half a million passengers and Gumtree’s cyber incident underscore how fragile digital infrastructure remains even as Dario Amodei’s Time Person of the Year spotlight sharpens scrutiny around rapid AI advances.",
+        "Even discovery is expanding beyond closed walls. More than 1,000 NASA citizen-science volunteers have now co-authored peer-reviewed papers, echoing how preschoolers actively seek varied voices to lock in new words—a reminder that broader input often strengthens learning. At the same time, cultural stewardship faces sharp friction: Emmanuel Macron’s dismissal of Mucem president Pierre-Olivier Costa contrasts with domestic spaces like Travis London’s Miami home, where art is lived with directly.",
+        "Together, these threads trace a disciplined moment for convergence. Whether in clinical data, thermal grids, autonomous machines, or public culture, lasting credibility comes from what holds up once the spotlight shifts from promise to proof."
+      ],
+      "wordCount": 282,
+      "heroImage": "https://neurosciencenews.com/files/2026/12/Speaker-Traits-Shape-Who-Young-Children-Want-to-Learn-From-1155x770.jpg",
+      "heroCredit": "Preschoolers Seek Out Multiple Voices When Learning New Words",
+      "heroSource": "Neuroscience News",
+      "heroSourceUrl": "https://neurosciencenews.com/preschoolers-voices-language-learning-32484/",
+      "publishedAt": "2026-12-12T18:14:06.787Z"
+    },
     {
       "id": "ed_2026-12-11",
       "publishDate": "2026-12-11",
@@ -1432,30 +1455,6 @@
       "heroSourceUrl": "https://www.artsy.net/article/artsy-editorial-pope-leo-xiv-opens-new-installation-jr-vatican-library-facade",
       "publishedAt": "2026-09-15T20:40:32.074Z",
       "updatedAt": "2026-09-15T20:40:32.074Z"
-    },
-    {
-      "id": "ed_2026-09-13",
-      "publishDate": "2026-09-13",
-      "status": "published",
-      "updatedAt": "2026-09-13T23:25:20.600Z",
-      "title": "No majority",
-      "dek": "The forum named the chill. Memphis stacked the pack",
-      "authorName": "Dr. Wallace Lynch",
-      "authorTitle": "Editor in Chief",
-      "paragraphs": [
-        "Patients did not wait for the insert. A Penn team ran a model through more than 400,000 Reddit posts from people on Ozempic, Wegovy, Mounjaro, and Zepbound. Nausea was already in the file. What rose beside it was not: menstrual change, chills, hot flashes, fatigue. Nearly 4 percent of those who named a side effect described a reproductive symptom. The researchers will not say the drugs caused it. They will say the grapevine is faster than the trial.",
-        "The FDA approved Isembyld, Scholar Rock's first treatment aimed at muscle loss in spinal muscular atrophy, for people two and older already on an SMN2 drug. After a year, young patients on the combination gained motor skill. The placebo group declined.",
-        "Alzheimer's is not only plaque and tangle. Carnegie Mellon, Pitt, and Washington found that the 3D fold of DNA is disrupted in several kinds of brain cells. Active and inactive compartments mingle. Nearby contacts weaken.",
-        "Physicists gave no majority to the standard cosmological model. Sixty-eight percent said the Big Bang does not have to be the start of time. NASA asked civilians to train a model to tell a galaxy from a smudge on the instrument.",
-        "While the letters go out, the pack is already on the ground. Satellite images showed 720 Tesla Megapacks at xAI's Memphis hub, a battery the company and the local utility have called the nation's largest. Dario Amodei asked the frontier to slow. Sam Altman and Elon Musk agreed in public. Altman also said a listing now would be ill-advised, and that a system beyond human control is \"absolutely\" possible. The President and the Speaker called the industry overreactive. Dimitris Daskalopoulos gave 51 works, mostly Greek, to museums in Athens, Thessaloniki, Crete, and Edinburgh.",
-        "The rooms take what is offered. The forum already filed what the label did not."
-      ],
-      "wordCount": 303,
-      "heroImage": "https://www.sciencedaily.com/images/1920/woman-face-close-up-surprise-worry-fear.webp",
-      "heroCredit": "AI uncovers hidden Ozempic side effects across 400,000 Reddit posts",
-      "heroSource": "ScienceDaily",
-      "heroSourceUrl": "https://www.sciencedaily.com/releases/2026/09/260912222856.htm",
-      "publishedAt": "2026-09-13T23:25:20.600Z"
     }
   ],
   "usedHeroImages": [
@@ -1750,6 +1749,7 @@
     "https://neurosciencenews.com/files/2026/12/myelin-compound-ms-neuroscience-1155x770.jpg",
     "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Pudu-D7-at-GITEX-2026-（2）.jpg",
     "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/humanoid-prices-1.jpg",
-    "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Advanced-Navigation-sensor-1.png"
+    "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Advanced-Navigation-sensor-1.png",
+    "https://neurosciencenews.com/files/2026/12/Speaker-Traits-Shape-Who-Young-Children-Want-to-Learn-From-1155x770.jpg"
   ]
 }
