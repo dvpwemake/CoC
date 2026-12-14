@@ -36,6 +36,13 @@
       /* ignore */
     }
   }
+  // SEO Hub visits (our own script: city, pages, time, clicks; no cookie, no IP kept).
+  (function () {
+    var v = document.createElement('script');
+    v.defer = true;
+    v.src = 'https://seohub.meet50hub.workers.dev/t.js';
+    document.head.appendChild(v);
+  })();
   fetch('data/site-config.json', { cache: 'no-cache' })
     .then(function (r) {
       return r.ok ? r.json() : null;
