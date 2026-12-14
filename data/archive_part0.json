@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-14T02-41",
+    "scannedAt": "2026-12-14T02:41:56.187Z",
+    "items": [
+      {
+        "id": "auto_2026-12-14T02-41_1",
+        "rank": 1,
+        "title": "U.N. Outlines A.I.’s Potential for Child Harm in New Report",
+        "category": "general",
+        "summary": "The report is intended to guide the development of A.I. safety regulations for children.",
+        "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13biz-AI-UN-qzhp/13biz-AI-UN-qzhp-mediumSquareAt3X.jpg",
+        "source": "NYT Technology",
+        "sourceUrl": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-14T02-41_2",
+        "rank": 2,
+        "title": "STAT+: ASH highlights: Incyte's ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
+        "category": "biotech",
+        "summary": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_5634-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-14T02-41_3",
+        "rank": 3,
+        "title": "Sex-Specific Brain Hotspot Drives Synapse Loss in MS",
+        "category": "neuroscience",
+        "summary": "Myelin loss alone does not explain why disability progresses in multiple sclerosis. Studying the superior colliculus, an overlooked midbrain vision hub, researchers uncovered a striking sex difference: male mice…",
+        "image": "https://neurosciencenews.com/files/2026/12/visual-neuroscience-multiple-sclerosus-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/sex-differences-visual-multiple-sclerosis-32487/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-14T02-41_4",
+        "rank": 4,
+        "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+        "category": "space",
+        "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration.…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004.jpg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-14T02-41_5",
+        "rank": 5,
+        "title": "GITEX 2026 highlights physical AI in cities, transport and factories",
+        "category": "robotics",
+        "summary": "GITEX Global 2026 concluded in Dubai with demonstrations of physical AI spanning urban infrastructure, autonomous mobility and industrial robotics. The event ran at Dubai Exhibition Centre in Expo City Dubai from…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/400386.jpg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/12/gitex-2026-highlights-physical-ai-in-cities-transport-and-factories/108608/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-13T08-14",
     "scannedAt": "2026-12-13T08:14:25.452Z",
     "items": [
@@ -3504,26 +3565,6 @@
         "source": "STAT News",
         "sourceUrl": "https://www.statnews.com/pharmalot/2026/10/27/missouri-ag-warns-lilly-340b-drug-pricing-data/?utm_campaign=rss",
         "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-10-27",
-    "scannedAt": "2026-10-27T17:36:41.394Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-10-27",
-        "rank": 0,
-        "title": "The Fragile Frontier",
-        "category": "editorial",
-        "summary": "Rapid innovation meets real-world friction across art, tech, and medicine.",
-        "image": "https://media.wired.com/photos/6adfd0bd71d0e77d5637708d/master/pass/MCDODYS_UV008.jpg",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-10-27.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-10-27",
-        "authorName": "Dr. Wallace Lynch"
       }
     ]
   }
