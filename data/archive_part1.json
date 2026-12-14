@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-10-27T23-16",
+    "scannedAt": "2026-10-27T23:16:07.343Z",
+    "items": [
+      {
+        "id": "auto_2026-10-27T23-16_1",
+        "rank": 1,
+        "title": "Here’s why the iPhone Duo’s hinge could be cracking the screen",
+        "category": "general",
+        "summary": "Within hours of the iPhone Duo launch last Friday, people reported that the inner screen on some brand new foldable phones was already broken. The issue was similar across many photos shared on social media: some kind…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/iPhone-Duo_208.jpg?quality=90&strip=all&crop=0%2C3.5651957117926%2C100%2C92.869608576415&w=1200",
+        "source": "The Verge",
+        "sourceUrl": "https://www.theverge.com/tech/1020145/iphone-duo-crackgate-broken-screen-hinge",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-27T23-16_2",
+        "rank": 2,
+        "title": "V&A Workers Call Off Strike",
+        "category": "art",
+        "summary": "A planned strike across all four Victoria and Albert Museum (V&A) sites has been suspended after unionized staff received an improved offer from management. Staffers who are members of the Prospect and Public and…",
+        "image": "https://www.artforum.com/wp-content/uploads/2025/11/DESIGN-2025-1.jpg?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/v-and-a-workers-call-off-strike-1234762305/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-27T23-16_3",
+        "rank": 3,
+        "title": "Ukrainian startup, GomSpace test satellite for future communications network",
+        "category": "space",
+        "summary": "The companies said the experimental spacecraft, launched Oct. 1, could lead to a Ukrainian-controlled satellite network The post Ukrainian startup, GomSpace test satellite for future communications network appeared…",
+        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/Screenshot-2026-10-27-at-3.41.11-PM.png?fit=1024%2C588&ssl=1",
+        "source": "SpaceNews",
+        "sourceUrl": "https://spacenews.com/ukrainian-startup-gomspace-test-satellite-for-future-communications-network/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-27T23-16_4",
+        "rank": 4,
+        "title": "Finding the Brain's Mood Switch in Bipolar Disorder",
+        "category": "neuroscience",
+        "summary": "What causes the sudden transition between depression and mania in bipolar disorder? Researchers at USC, Stanford, and Johns Hopkins received a $4.5M BD² grant to study \"retrosplenial switch cells\"—a unique neuronal…",
+        "image": "https://neurosciencenews.com/files/2026/10/bipolar-mood-switch-neuroscience-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/mood-switch-bipolar-neuroscience-32349/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-27T23-16_5",
+        "rank": 5,
+        "title": "STAT+: Missouri AG warns Lilly to stop requiring data from hospitals seeking 340B drug discounts",
+        "category": "biotech",
+        "summary": "Missouri AG told Lilly to stop forcing hospitals to provide claims data to receive discounted medicines under 340B, a sign more states are pushing back against drugmakers.",
+        "image": "https://www.statnews.com/wp-content/uploads/2025/08/GettyImages-2092473213-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/pharmalot/2026/10/27/missouri-ag-warns-lilly-340b-drug-pricing-data/?utm_campaign=rss",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "editorial_2026-10-27",
     "scannedAt": "2026-10-27T17:36:41.394Z",
     "kind": "editorial_archive",
@@ -3381,26 +3442,6 @@
         "source": "IEEE Spectrum",
         "sourceUrl": "https://spectrum.ieee.org/video-friday-disaster-response-robots",
         "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-09-11",
-    "scannedAt": "2026-09-11T06:01:21.782Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-09-11",
-        "rank": 0,
-        "title": "It will stand in the park",
-        "category": "editorial",
-        "summary": "A pavilion for Richter. Livers that look like adult cells.",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/09/5.-Interior-rendering-of-Doha-Pavilion-Gerhard-Richter-Selldorf-Architects.jpg?w=650",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-09-11.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-09-11",
-        "authorName": "Dr. Wallace Lynch"
       }
     ]
   }
