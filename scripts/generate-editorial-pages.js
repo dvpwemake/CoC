@@ -543,9 +543,6 @@ function writeSitemap(dates) {
     { loc: SITE + '/church.html', changefreq: 'monthly', priority: '0.5' },
     { loc: SITE + '/terms.html', changefreq: 'monthly', priority: '0.3' },
     { loc: SITE + '/privacy.html', changefreq: 'monthly', priority: '0.3' },
-    { loc: SITE + '/llms.txt', changefreq: 'weekly', priority: '0.55', lastmod: today },
-    { loc: SITE + '/robots.txt', changefreq: 'monthly', priority: '0.2' },
-    { loc: SITE + '/data/archive.json', changefreq: 'hourly', priority: '0.4', lastmod: today }
   ];
   const edUrls = dates
     .slice()
