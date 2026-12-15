@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-15T17-08",
+    "scannedAt": "2026-12-15T17:08:26.195Z",
+    "items": [
+      {
+        "id": "auto_2026-12-15T17-08_1",
+        "rank": 1,
+        "title": "Glowing Boulders Merge with Modern Tech in ENESS' Otherworldly Installations",
+        "category": "art",
+        "summary": "\"What does the ominous capacity of AI mean for the future of human cultural output?\" Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little…",
+        "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/eness-14.jpeg",
+        "source": "Colossal",
+        "sourceUrl": "https://www.thisiscolossal.com/2026/12/eness-immersive-inflatable-public-installations-technology/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-15T17-08_2",
+        "rank": 2,
+        "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+        "category": "general",
+        "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg",
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-15T17-08_3",
+        "rank": 3,
+        "title": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test",
+        "category": "biotech",
+        "summary": "The FDA for the first time has approved a test meant to screen for multiple types of cancer, green-lighting the Galleri test developed by Grail.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/09/AP6802385202387510-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-15T17-08_4",
+        "rank": 4,
+        "title": "Great Egret at NASA Kennedy",
+        "category": "space",
+        "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-15T17-08_5",
+        "rank": 5,
+        "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+        "category": "ai",
+        "summary": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, leaving behind hidden biological clues that scientists are learning to recognize. Researchers hope artificial intelligence can connect…",
+        "image": "https://www.sciencedaily.com/images/1920/rheumatoid-arthritis-wrist-joint-pain.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-14T20-05",
     "scannedAt": "2026-12-14T20:05:51.926Z",
     "items": [
@@ -3504,26 +3565,6 @@
         "source": "Neuroscience News",
         "sourceUrl": "https://neurosciencenews.com/hugs-emotion-empathy-psychology-32356/",
         "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-10-28",
-    "scannedAt": "2026-10-28T22:36:51.234Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-10-28",
-        "rank": 0,
-        "title": "Breaking Boundaries and Bridging Frontiers",
-        "category": "editorial",
-        "summary": "Technology and science pivot toward bold new horizons.",
-        "image": "https://artsy-media-uploads.s3.amazonaws.com/uBpoQZcDvBxqLR-aTou65Q%2FMAG_Courtesy+of+the+Estate+of+Teruko+Yokoi.+Image+1+of+Teruko+in+her+studio+at+Hotel+Chelsea+in+1959.+Image+credit+Charles+Gimpel_1500x1000.jpg",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-10-28.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-10-28",
-        "authorName": "Dr. Wallace Lynch"
       }
     ]
   }
