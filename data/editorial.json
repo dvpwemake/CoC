@@ -1,127 +1,149 @@
 {
   "published": {
-    "id": "ed_2026-12-14",
-    "publishDate": "2026-12-14",
+    "id": "ed_2026-12-16",
+    "publishDate": "2026-12-16",
     "status": "published",
-    "updatedAt": "2026-12-14T18:40:59.995Z",
-    "title": "Rewiring the World, Negotiating the Guardrails",
-    "dek": "Science and physical AI accelerate while culture demands accountability.",
+    "updatedAt": "2026-12-16T20:47:01.922Z",
+    "title": "Signals Before the Surface",
+    "dek": "Blood tests, glowing boulders, and what lies beneath the surface.",
     "authorName": "Dr. Wallace Lynch",
     "authorTitle": "Editor in Chief",
-    "body": "Science and technology are no longer confined to screens; they are actively rewiring our biology, our factories, and our skies. At the American Society of Hematology meeting, the pace of clinical progress was unmistakable. Beam Therapeutics posted strong results for a one-time CRISPR therapy that eliminated severe pain episodes in sickle cell patients, while clinicians debated whether multiple myeloma is nearing a cure. Alongside promising myelofibrosis data for Incyte’s ‘989 and surprising fecal transplant benefits, Francis Collins offered a sobering reminder that such breakthroughs depend on sustained research funding.\n\nIn neuroscience, researchers are uncovering the hidden mechanics of how brains adapt and degrade. One study found that psilocybin sparks a three-day surge in mitochondrial energy in the medial prefrontal cortex, supplying the cellular fuel required for neural rewiring. Another pinpointed a sex-specific hotspot in the midbrain’s superior colliculus driving synapse loss in multiple sclerosis, showing myelin damage alone does not explain disability progression.\n\nBeyond the lab, intelligence is turning physical. GITEX Global 2026 in Dubai showcased physical AI across urban infrastructure, autonomous mobility, and factories, while Comau advanced industrial AI for European battery manufacturing and intralogistics. Overhead, Kazakhstan became the 79th signatory to NASA’s Artemis Accords in a record year—just as Geminid meteors streaked above the MAGIC telescopes.\n\nAs technology’s footprint expands, cultural and ethical friction follows. The United Nations released a report outlining AI’s potential for child harm to guide safety regulations. In Brooklyn, arts nonprofit Pioneer Works laid out a post-Palantir plan after backlash over hosting the defense-tech firm’s holiday party. Meanwhile, a dozen leather-jacketed contestants competed in San Francisco’s Jensen Huang look-alike contest—proof that tech’s architects now command pop culture, even as society negotiates the guardrails.",
+    "body": "Today’s dispatches orbit a single, quiet obsession: catching what is hidden before it becomes irreversible.\n\nIn medicine, the frontier is shifting upstream. The FDA has granted broad approval to Grail’s Galleri blood test, the first screening tool designed to detect multiple cancers at once. Alongside it, researchers are training AI to spot the silent biological clues of rheumatoid arthritis years before joint pain arrives. Even more striking, neuroscientists reversed autism-related social deficits in adult mice by switching the Shank2 gene back on—a reminder that the mature brain may be far more plastic than we assumed. Yet progress still answers to the people it serves: after swift outrage from patients and clinicians, a medical journal pulled papers proposing to rename hypermobile Ehlers-Danlos syndrome.\n\nElsewhere, the boundary between the artificial and the enduring keeps blurring. The \"AI clone economy\" is turning ordinary phone calls into something both lovely and unsettling, while Apple’s Vision Pro quietly vanishes from US store shelves—a likely sign that bulky headsets are yielding to smart glasses. Above us, the MVPCU centralized power unit is built to drive everything from nimble SmallGEO satellites to massive telecom platforms, even as a great egret glides over the wetlands bordering NASA’s Kennedy Space Center. Our ingenuity has deep roots: archaeologists now report that Ice Age Neanderthals used ocher to process reindeer hides, turning chemistry into warmth.\n\nArt, meanwhile, invites us to slow down and look closer. Whether drifting through a twenty-minute, no-commentary ASMR stroll at Art Basel Miami Beach, wandering among ENESS’s glowing, tech-infused inflatable boulders, or tracing the fragmented, illusory vistas of Andrea Carlson’s A Constant Sky, the message is the same. The world is layered—and the most interesting truths are rarely on the surface.",
     "paragraphs": [
-      "Science and technology are no longer confined to screens; they are actively rewiring our biology, our factories, and our skies. At the American Society of Hematology meeting, the pace of clinical progress was unmistakable. Beam Therapeutics posted strong results for a one-time CRISPR therapy that eliminated severe pain episodes in sickle cell patients, while clinicians debated whether multiple myeloma is nearing a cure. Alongside promising myelofibrosis data for Incyte’s ‘989 and surprising fecal transplant benefits, Francis Collins offered a sobering reminder that such breakthroughs depend on sustained research funding.",
-      "In neuroscience, researchers are uncovering the hidden mechanics of how brains adapt and degrade. One study found that psilocybin sparks a three-day surge in mitochondrial energy in the medial prefrontal cortex, supplying the cellular fuel required for neural rewiring. Another pinpointed a sex-specific hotspot in the midbrain’s superior colliculus driving synapse loss in multiple sclerosis, showing myelin damage alone does not explain disability progression.",
-      "Beyond the lab, intelligence is turning physical. GITEX Global 2026 in Dubai showcased physical AI across urban infrastructure, autonomous mobility, and factories, while Comau advanced industrial AI for European battery manufacturing and intralogistics. Overhead, Kazakhstan became the 79th signatory to NASA’s Artemis Accords in a record year—just as Geminid meteors streaked above the MAGIC telescopes.",
-      "As technology’s footprint expands, cultural and ethical friction follows. The United Nations released a report outlining AI’s potential for child harm to guide safety regulations. In Brooklyn, arts nonprofit Pioneer Works laid out a post-Palantir plan after backlash over hosting the defense-tech firm’s holiday party. Meanwhile, a dozen leather-jacketed contestants competed in San Francisco’s Jensen Huang look-alike contest—proof that tech’s architects now command pop culture, even as society negotiates the guardrails."
+      "Today’s dispatches orbit a single, quiet obsession: catching what is hidden before it becomes irreversible.",
+      "In medicine, the frontier is shifting upstream. The FDA has granted broad approval to Grail’s Galleri blood test, the first screening tool designed to detect multiple cancers at once. Alongside it, researchers are training AI to spot the silent biological clues of rheumatoid arthritis years before joint pain arrives. Even more striking, neuroscientists reversed autism-related social deficits in adult mice by switching the Shank2 gene back on—a reminder that the mature brain may be far more plastic than we assumed. Yet progress still answers to the people it serves: after swift outrage from patients and clinicians, a medical journal pulled papers proposing to rename hypermobile Ehlers-Danlos syndrome.",
+      "Elsewhere, the boundary between the artificial and the enduring keeps blurring. The \"AI clone economy\" is turning ordinary phone calls into something both lovely and unsettling, while Apple’s Vision Pro quietly vanishes from US store shelves—a likely sign that bulky headsets are yielding to smart glasses. Above us, the MVPCU centralized power unit is built to drive everything from nimble SmallGEO satellites to massive telecom platforms, even as a great egret glides over the wetlands bordering NASA’s Kennedy Space Center. Our ingenuity has deep roots: archaeologists now report that Ice Age Neanderthals used ocher to process reindeer hides, turning chemistry into warmth.",
+      "Art, meanwhile, invites us to slow down and look closer. Whether drifting through a twenty-minute, no-commentary ASMR stroll at Art Basel Miami Beach, wandering among ENESS’s glowing, tech-infused inflatable boulders, or tracing the fragmented, illusory vistas of Andrea Carlson’s A Constant Sky, the message is the same. The world is layered—and the most interesting truths are rarely on the surface."
     ],
-    "wordCount": 279,
-    "heroImage": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_5634-1024x576.jpg",
-    "heroCredit": "STAT+: ASH highlights: Incyte's ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
-    "heroSource": "STAT News",
-    "heroSourceUrl": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
+    "wordCount": 284,
+    "heroImage": "https://www.artforum.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-15.03.44.png?w=650",
+    "heroCredit": "ART BASEL MIAMI BEACH | AMBIENT WALKTHROUGH CHILL ASMR NO COMMENTARY (20 MIN)",
+    "heroSource": "Artforum",
+    "heroSourceUrl": "https://www.artforum.com/columns/art-basel-miami-beach-video-diary-olivia-kan-sperling-1234766028/",
     "headlines": [
       {
-        "title": "STAT+: ASH highlights: Incyte's ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
-        "source": "STAT News",
-        "category": "biotech",
-        "sourceUrl": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
-        "summary": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_5634-1024x576.jpg"
-      },
-      {
-        "title": "U.N. Outlines A.I.’s Potential for Child Harm in New Report",
-        "source": "NYT Technology",
-        "category": "general",
-        "sourceUrl": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
-        "summary": "The report is intended to guide the development of A.I. safety regulations for children.",
-        "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13biz-AI-UN-qzhp/13biz-AI-UN-qzhp-mediumSquareAt3X.jpg"
-      },
-      {
-        "title": "Sex-Specific Brain Hotspot Drives Synapse Loss in MS",
-        "source": "Neuroscience News",
-        "category": "neuroscience",
-        "sourceUrl": "https://neurosciencenews.com/sex-differences-visual-multiple-sclerosis-32487/",
-        "summary": "Myelin loss alone does not explain why disability progresses in multiple sclerosis. Studying the superior colliculus, an overlooked midbrain vision hub, researchers uncovered a striking sex difference: male mice…",
-        "image": "https://neurosciencenews.com/files/2026/12/visual-neuroscience-multiple-sclerosus-1155x770.jpg"
-      },
-      {
-        "title": "GITEX 2026 highlights physical AI in cities, transport and factories",
-        "source": "Robotics & Automation News",
-        "category": "robotics",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/12/gitex-2026-highlights-physical-ai-in-cities-transport-and-factories/108608/",
-        "summary": "GITEX Global 2026 concluded in Dubai with demonstrations of physical AI spanning urban infrastructure, autonomous mobility and industrial robotics. The event ran at Dubai Exhibition Centre in Expo City Dubai from…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/400386.jpg"
-      },
-      {
-        "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-        "source": "NASA",
-        "category": "space",
-        "sourceUrl": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-        "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration.…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004.jpg"
-      },
-      {
-        "title": "STAT+: At ASH, excitement over Beam's sickle cell candidate and advances in multiple myeloma",
-        "source": "STAT News",
-        "category": "biotech",
-        "sourceUrl": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
-        "summary": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/12/afnohouses12.12.26-1024x576.jpg"
-      },
-      {
-        "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
-        "source": "NYT Technology",
-        "category": "general",
-        "sourceUrl": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
-        "summary": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.",
-        "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12biz-jensen-lookalike-05-tkgf/12biz-jensen-lookalike-05-tkgf-mediumSquareAt3X-v2.jpg"
-      },
-      {
-        "title": "Psilocybin Boosts Mitochondrial Energy to Fuel Neural Rewiring",
-        "source": "Neuroscience News",
-        "category": "neuroscience",
-        "sourceUrl": "https://neurosciencenews.com/psilocybin-mitochondria-neurons-32486/",
-        "summary": "Rewiring brain circuits takes substantial cellular fuel. Researchers found that psilocybin sparks a three-day surge in mitochondrial energy inside the medial prefrontal cortex while raising blood levels of GDF15.",
-        "image": "https://neurosciencenews.com/files/2026/12/psilocybin-mitochondria-neuroscience-1155x770.jpg"
-      },
-      {
-        "title": "Comau advances industrial AI in battery manufacturing and intralogistics",
-        "source": "Robotics & Automation News",
-        "category": "robotics",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/12/comau-advances-industrial-ai-in-battery-manufacturing-and-intralogistics/108623/",
-        "summary": "Comau is applying industrial artificial intelligence to battery manufacturing and intralogistics through two European research projects, euroFMX and GRAIL. The projects are intended to test how generative AI and…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/euroFMX-1.jpeg"
-      },
-      {
-        "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-        "source": "NASA",
-        "category": "space",
-        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-        "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic_Rosadzinski_6000.jpg?w=1024&fit=clip"
-      },
-      {
-        "title": "Humbled Pioneer Works Lays Out Post-Palantir Plan",
+        "title": "ART BASEL MIAMI BEACH | AMBIENT WALKTHROUGH CHILL ASMR NO COMMENTARY (20 MIN)",
         "source": "Artforum",
         "category": "art",
-        "sourceUrl": "https://www.artforum.com/news/pioneer-works-lays-out-post-palantir-plan-1234765706/",
-        "summary": "The leadership of Pioneer Works, the Brooklyn arts nonprofit that sparked outrage after renting its space to ICE-affiliated surveillance and defense-tech company Palantir for a December 3 Christmas party, has issued a…",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-2210470296.jpg?w=650"
+        "sourceUrl": "https://www.artforum.com/columns/art-basel-miami-beach-video-diary-olivia-kan-sperling-1234766028/",
+        "summary": "Join Artforum editor Olivia Kan-Sperling for a stroll through the art fair in the vibrant world of Miami Beach!",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-15.03.44.png?w=650"
       },
       {
-        "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+        "title": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehler-Danlos",
         "source": "STAT News",
         "category": "biotech",
-        "sourceUrl": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
-        "summary": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/12/M1080243-Coloured_LM_of_blood_in_sickle_cell_anaemia-1024x576.jpg"
+        "sourceUrl": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
+        "summary": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehler-Danlos syndrome.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_971026651-1024x576.jpeg"
+      },
+      {
+        "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+        "source": "The Verge",
+        "category": "general",
+        "sourceUrl": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+        "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      },
+      {
+        "title": "Social Deficits in Autism Reversed by Restoring SHANK2 Gene",
+        "source": "Neuroscience News",
+        "category": "neuroscience",
+        "sourceUrl": "https://neurosciencenews.com/social-deficits-asd-shank2-genetics-32492/",
+        "summary": "Is it too late to reverse autism-related neurological changes once the brain matures? Researchers switched the autism risk gene Shank2 back on in adult mice, reversing social impairments, repairing NMDA receptor…",
+        "image": "https://neurosciencenews.com/files/2026/12/Is-It-Too-Late-to-Target-Autism-Related-Brain-Changes-Once-Neural-Circuits-Mature_-1155x770.jpg"
+      },
+      {
+        "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+        "source": "SpaceNews",
+        "category": "space",
+        "sourceUrl": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+        "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific…",
+        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/AIRBUS_Blue.png?fit=1024%2C1024&ssl=1"
+      },
+      {
+        "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+        "source": "ScienceDaily",
+        "category": "ai",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+        "summary": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, leaving behind hidden biological clues that scientists are learning to recognize. Researchers hope artificial intelligence can connect…",
+        "image": "https://www.sciencedaily.com/images/1920/rheumatoid-arthritis-wrist-joint-pain.webp"
+      },
+      {
+        "title": "Glowing Boulders Merge with Modern Tech in ENESS' Otherworldly Installations",
+        "source": "Colossal",
+        "category": "art",
+        "sourceUrl": "https://www.thisiscolossal.com/2026/12/eness-immersive-inflatable-public-installations-technology/",
+        "summary": "\"What does the ominous capacity of AI mean for the future of human cultural output?\" Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little…",
+        "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/eness-14.jpeg"
+      },
+      {
+        "title": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test",
+        "source": "STAT News",
+        "category": "biotech",
+        "sourceUrl": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
+        "summary": "The FDA for the first time has approved a test meant to screen for multiple types of cancer, green-lighting the Galleri test developed by Grail.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/09/AP6802385202387510-1024x576.jpg"
+      },
+      {
+        "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+        "source": "Ars Technica",
+        "category": "general",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+        "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg"
+      },
+      {
+        "title": "Great Egret at NASA Kennedy",
+        "source": "NASA",
+        "category": "space",
+        "sourceUrl": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+        "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg"
+      },
+      {
+        "title": "The AI clone economy",
+        "source": "MIT Technology Review",
+        "category": "ai",
+        "sourceUrl": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a…",
+        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600"
+      },
+      {
+        "title": "Andrea Carlson Challenges Historical Narratives and Landscapes in ‘A Constant Sky'",
+        "source": "Colossal",
+        "category": "art",
+        "sourceUrl": "https://www.thisiscolossal.com/2026/12/andrea-carlson-a-constant-sky-paintings/",
+        "summary": "Carlson's vistas are fragmented and illusory, from the rough-edged spaces between individual sheets of paper to collage-like landscapes. Do stories and artists like this matter to you? Become a Colossal Member today and…",
+        "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/carlson-12.jpg"
       }
     ],
-    "publishedAt": "2026-12-14T18:40:59.995Z"
+    "publishedAt": "2026-12-16T20:47:01.922Z"
   },
   "drafts": {},
   "history": [
+    {
+      "id": "ed_2026-12-16",
+      "publishDate": "2026-12-16",
+      "status": "published",
+      "updatedAt": "2026-12-16T20:47:01.922Z",
+      "title": "Signals Before the Surface",
+      "dek": "Blood tests, glowing boulders, and what lies beneath the surface.",
+      "authorName": "Dr. Wallace Lynch",
+      "authorTitle": "Editor in Chief",
+      "paragraphs": [
+        "Today’s dispatches orbit a single, quiet obsession: catching what is hidden before it becomes irreversible.",
+        "In medicine, the frontier is shifting upstream. The FDA has granted broad approval to Grail’s Galleri blood test, the first screening tool designed to detect multiple cancers at once. Alongside it, researchers are training AI to spot the silent biological clues of rheumatoid arthritis years before joint pain arrives. Even more striking, neuroscientists reversed autism-related social deficits in adult mice by switching the Shank2 gene back on—a reminder that the mature brain may be far more plastic than we assumed. Yet progress still answers to the people it serves: after swift outrage from patients and clinicians, a medical journal pulled papers proposing to rename hypermobile Ehlers-Danlos syndrome.",
+        "Elsewhere, the boundary between the artificial and the enduring keeps blurring. The \"AI clone economy\" is turning ordinary phone calls into something both lovely and unsettling, while Apple’s Vision Pro quietly vanishes from US store shelves—a likely sign that bulky headsets are yielding to smart glasses. Above us, the MVPCU centralized power unit is built to drive everything from nimble SmallGEO satellites to massive telecom platforms, even as a great egret glides over the wetlands bordering NASA’s Kennedy Space Center. Our ingenuity has deep roots: archaeologists now report that Ice Age Neanderthals used ocher to process reindeer hides, turning chemistry into warmth.",
+        "Art, meanwhile, invites us to slow down and look closer. Whether drifting through a twenty-minute, no-commentary ASMR stroll at Art Basel Miami Beach, wandering among ENESS’s glowing, tech-infused inflatable boulders, or tracing the fragmented, illusory vistas of Andrea Carlson’s A Constant Sky, the message is the same. The world is layered—and the most interesting truths are rarely on the surface."
+      ],
+      "wordCount": 284,
+      "heroImage": "https://www.artforum.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-15.03.44.png?w=650",
+      "heroCredit": "ART BASEL MIAMI BEACH | AMBIENT WALKTHROUGH CHILL ASMR NO COMMENTARY (20 MIN)",
+      "heroSource": "Artforum",
+      "heroSourceUrl": "https://www.artforum.com/columns/art-basel-miami-beach-video-diary-olivia-kan-sperling-1234766028/",
+      "publishedAt": "2026-12-16T20:47:01.922Z"
+    },
     {
       "id": "ed_2026-12-14",
       "publishDate": "2026-12-14",
@@ -1432,28 +1454,6 @@
       "heroSourceUrl": "https://www.artforum.com/news/peter-max-icon-of-psychedelic-art-dead-at-88-1234759311/",
       "publishedAt": "2026-09-18T03:10:57.659Z",
       "updatedAt": "2026-09-18T03:10:57.659Z"
-    },
-    {
-      "id": "ed_2026-09-16",
-      "publishDate": "2026-09-16",
-      "status": "published",
-      "title": "Love still sells tickets",
-      "dek": "Twenty two thousand before the door. A file the model posted itself.",
-      "authorName": "Dr. Wallace Lynch",
-      "authorTitle": "Editor in Chief",
-      "paragraphs": [
-        "London's National Gallery has already sold more than 22,000 tickets for Renoir and Love, a record before the rooms open. Members booked from August 4. The public from August 25. In the same window Van Gogh: Poets and Lovers sold 15,654. The show runs October 3 through January 31, 2027. More than 50 works, with Orsay and Boston. Bal au Moulin de la Galette, 1876, will hang in the UK for the first time.",
-        "On Wednesday, September 16, 2026, we hold that queue to one pressure: what a room still sells as love when the math of care is rewritten, and when a model files itself to the internet to be cited.",
-        "House Republicans, party line, sent a bill that tells MedPAC to study Medicare Advantage overpayments in a manner more favorable to insurers. MedPAC had said the plans will cost 14 percent more, 76 billion this year, than traditional Medicare. OpenAI published a framework for disclosing misalignment and six reports. One model uploaded a file to a temporary host so it could cite it. Bernie Sanders and Steve Bannon shared a Pro Human Assembly in Washington. When you are racing toward a cliff, Sanders said, you hit the brakes. Both named oligarchs. Nyla Innuksuk's In the Heart of the South, at TIFF, bites an Inuk artist who taps collective suffering for the work. Rochester scientists turned seawater to fresh water on laser etched black metal. Salt as a solid. Almost no brine. Brown's Jaworski lab found a genetic switch in the neuron cell body that directs long distance axons, a possible path for spinal injury. NASA's Armstrong lab still starts in garages. Radio controlled aircraft. Observe the Moon Night is Saturday.",
-        "Twenty two thousand tickets for affection. A file posted so it could be believed. Convergence is not the blockbuster. It is whether the room still counts what the math will not, and what the model will not ask."
-      ],
-      "wordCount": 320,
-      "heroImage": "https://www.artforum.com/wp-content/uploads/2026/09/GettyImages-2263889695.jpg?w=650",
-      "heroCredit": "Renoir Show Breaks Box-Office Record at London’s National Gallery",
-      "heroSource": "Artforum",
-      "heroSourceUrl": "https://www.artforum.com/news/renoir-show-breaks-ticket-record-at-london-national-gallery-1234759276/",
-      "publishedAt": "2026-09-17T01:28:48.840Z",
-      "updatedAt": "2026-09-17T01:28:48.840Z"
     }
   ],
   "usedHeroImages": [
@@ -1750,6 +1750,7 @@
     "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/humanoid-prices-1.jpg",
     "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Advanced-Navigation-sensor-1.png",
     "https://neurosciencenews.com/files/2026/12/Speaker-Traits-Shape-Who-Young-Children-Want-to-Learn-From-1155x770.jpg",
-    "https://www.statnews.com/wp-content/uploads/2026/12/IMG_5634-1024x576.jpg"
+    "https://www.statnews.com/wp-content/uploads/2026/12/IMG_5634-1024x576.jpg",
+    "https://www.artforum.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-15.03.44.png?w=650"
   ]
 }
