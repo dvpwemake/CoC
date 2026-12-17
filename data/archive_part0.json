@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-17T03-36",
+    "scannedAt": "2026-12-17T03:36:06.943Z",
+    "items": [
+      {
+        "id": "auto_2026-12-17T03-36_1",
+        "rank": 1,
+        "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+        "category": "general",
+        "summary": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+        "source": "BBC Technology",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-17T03-36_2",
+        "rank": 2,
+        "title": "Gene-editing animal study retracted following death of child",
+        "category": "biotech",
+        "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04134-4 Authors of animal study failed to mention that they gave the therapy to a girl in China who died.",
+        "image": "",
+        "source": "Nature",
+        "sourceUrl": "https://www.nature.com/articles/d41586-026-04134-4",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-17T03-36_3",
+        "rank": 3,
+        "title": "ABB launches OmniCore RobotDriver for physical AI developers",
+        "category": "robotics",
+        "summary": "ABB Robotics has launched OmniCore RobotDriver, a software library designed to make its industrial and collaborative robots more accessible to developers working on physical artificial intelligence. Announced on…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/abb-RobotDriver-III.jpg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/16/abb-launches-omnicore-robotdriver-for-physical-ai-developers/108826/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-17T03-36_4",
+        "rank": 4,
+        "title": "Young Brain Cells Rewire Inhibitory Circuits to Boost Social Memory",
+        "category": "neuroscience",
+        "summary": "Why do we sometimes mix up faces and names? Researchers discovered that four-week-old immature neurons in the adult hippocampus reshape parvalbumin inhibitory circuits and boost sharp-wave ripples to reduce memory…",
+        "image": "https://neurosciencenews.com/files/2026/12/neurogenesis-social-memory-neuroscience-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/neurogenesis-social-memory-32494/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-17T03-36_5",
+        "rank": 5,
+        "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+        "category": "space",
+        "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the…",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=1024&h=1002&fit=clip",
+        "source": "NASA",
+        "sourceUrl": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-16T20-27",
     "scannedAt": "2026-12-16T20:27:03.439Z",
     "items": [
@@ -179,6 +240,26 @@
         "source": "MIT Technology Review",
         "sourceUrl": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
         "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "editorial_2026-12-14",
+    "scannedAt": "2026-12-14T18:40:59.995Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-14",
+        "rank": 0,
+        "title": "Rewiring the World, Negotiating the Guardrails",
+        "category": "editorial",
+        "summary": "Science and physical AI accelerate while culture demands accountability.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_5634-1024x576.jpg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-14.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-14",
+        "authorName": "Dr. Wallace Lynch"
       }
     ]
   },
@@ -3544,87 +3625,6 @@
         "image": "https://www.statnews.com/wp-content/uploads/2026/10/s3___bgmp-arc_arc-feeds_generic-photos_to-arc_ryancoptrial1met-1024x576.jpg",
         "source": "STAT News",
         "sourceUrl": "https://www.statnews.com/2026/10/29/medicaid-work-requirements-judge-blocks-new-limits-medical-frailty/?utm_campaign=rss",
-        "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-10-29",
-    "scannedAt": "2026-10-29T19:52:05.570Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-10-29",
-        "rank": 0,
-        "title": "Crossroads of Innovation and Accountability",
-        "category": "editorial",
-        "summary": "Today’s shifts across policy, technology, and global culture.",
-        "image": "https://artsy-media-uploads.s3.amazonaws.com/TCBXP42Kxc24p9pcnKtmkg%2F992A1169_1500x1000.jpg",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-10-29.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-10-29",
-        "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-10-28T23-40",
-    "scannedAt": "2026-10-28T23:40:19.113Z",
-    "items": [
-      {
-        "id": "auto_2026-10-28T23-40_1",
-        "rank": 1,
-        "title": "Details of thousands of US immigration agents leaked in major hack",
-        "category": "general",
-        "summary": "A group called the Department of Peace released information on more than 41,000 DHS staff.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c03/live/2996f1b0-d318-11f1-ba7d-b5eab6da6837.jpg",
-        "source": "BBC Technology",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq8jzkpjr28vo?at_medium=RSS&at_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-28T23-40_2",
-        "rank": 2,
-        "title": "Challenges mounting to US laws enacted to aid recovery of Nazi-looted art",
-        "category": "art",
-        "summary": "The Thyssen-Bornemisza Collection Foundation in Madrid and the Norton Simon Museum in California are pushing back against recent statutes related to Holocaust-era expropriation claims",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/ddd3dc947ee309ae4fd673bf471b91e6cf0a11d8-2000x1800.jpg?w=140",
-        "source": "The Art Newspaper",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/10/28/thyssen-bornemisza-collection-norton-simon-museum-nazi-loot-lawsuits-us-laws",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-28T23-40_3",
-        "rank": 3,
-        "title": "NASA Welcomes Vietnam as Newest Artemis Accords Signatory",
-        "category": "space",
-        "summary": "The Socialist Republic of Vietnam became the 78th nation to sign the Artemis Accords, joining a growing coalition of like-minded nations committed to the peaceful, transparent, and responsible exploration of space.…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/10/artemis-accords-vietnam-78-102826.jpg",
-        "source": "NASA",
-        "sourceUrl": "https://www.nasa.gov/organizations/oiir/nasa-welcomes-vietnam-as-newest-artemis-accords-signatory/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-28T23-40_4",
-        "rank": 4,
-        "title": "STAT+: Lawmaker wants government watchdog to probe TrumpRx over claims about drug savings",
-        "category": "biotech",
-        "summary": "A House lawmaker asked the Government Accountability Office to review whether the TrumpRx platform has saved Americans any money.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/03/GettyImages-2259515105-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/pharmalot/2026/10/28/lawmaker-wants-gao-probe-trumprx-drug-pricing/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-10-28T23-40_5",
-        "rank": 5,
-        "title": "Why Some People Love Hugs While Others Hate Them",
-        "category": "neuroscience",
-        "summary": "Why do some hugs stay with us while others fade away? A survey of more than 15,000 UK adults published in PLOS One shows that 70% remember hugs for comfort, with empathy, relationship attachment styles, and body…",
-        "image": "https://neurosciencenews.com/files/2026/10/hug-emotion-empathy-social-neuroscience-1155x770.jpg",
-        "source": "Neuroscience News",
-        "sourceUrl": "https://neurosciencenews.com/hugs-emotion-empathy-psychology-32356/",
         "fromX": false
       }
     ]
