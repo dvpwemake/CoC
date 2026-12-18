@@ -1,61 +1,61 @@
 [
   {
-    "batchId": "auto_2026-12-18T10-06",
-    "scannedAt": "2026-12-18T10:06:26.549Z",
+    "batchId": "auto_2026-12-18T16-57",
+    "scannedAt": "2026-12-18T16:57:52.299Z",
     "items": [
       {
-        "id": "auto_2026-12-18T10-06_1",
+        "id": "auto_2026-12-18T16-57_1",
         "rank": 1,
-        "title": "A Fusion Company Put Its Power Plant Design Through Peer Review",
-        "category": "general",
-        "summary": "Xcimer Energy plans to use lasers and molten salt to generate power. Unusually, it’s releasing peer-reviewed papers detailing the science behind its first proposed power plant.",
-        "image": "https://media.wired.com/photos/6b2401b9a24b2adfd642360e/master/pass/20260515-xcimer-006-scaled.jpg",
-        "source": "WIRED",
-        "sourceUrl": "https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-18T10-06_2",
-        "rank": 2,
-        "title": "Exclusive: the story behind an extraordinary photograph taken just after Van Gogh’s funeral in 1890",
-        "category": "art",
-        "summary": "Nine artists, mostly Americans, gathered following the burial in Auvers-sur-Oise, and then posed in a very relaxed mood—in a totally unexpected image discovered in a Swiss archive",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/779d756b0b81dc59fee50e42c936c23b824f1e3f-1098x960.tif?rect=0,0,1098,752&w=140",
-        "source": "The Art Newspaper",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/12/18/exclusive-extraordinary-photograph-taken-just-after-van-goghs-funeral-1890",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-18T10-06_3",
-        "rank": 3,
-        "title": "Opinion: STAT+: Patrick J. Kennedy: We must measure mental health care by whether people get better",
-        "category": "biotech",
-        "summary": "“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Kennedy.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_653705621-1024x576.jpeg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-18T10-06_4",
-        "rank": 4,
-        "title": "New tariffs won’t hit First Solar, but it’s raising panel prices anyway",
+        "title": "The 10 biggest US clean energy stories of 2026",
         "category": "energy",
-        "summary": "Earlier this month, a new era of solar trade protectionism took hold in the U.S., as the federal government set price floors for imported silicon-based panels and their precursor materials. Ostensibly, these tariffs…",
-        "image": "https://img.canarymedia.com/content/uploads/First-Solar-logo-on-phone_GettyImages-2287299576.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=f553b1e759ab2ed351ddbc9f19cd241f",
+        "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. Phew. We’ve nearly made it through a year that started with a war and ended with the passage of America’s most…",
+        "image": "https://img.canarymedia.com/content/uploads/SunZia-turbine-and-transmission-tower_AP26086266459835.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=ac065f34d7a58d385c19f07037c22d6e",
         "source": "Canary Media",
-        "sourceUrl": "https://www.canarymedia.com/articles/solar/new-tariffs-first-solar-prices",
+        "sourceUrl": "https://www.canarymedia.com/articles/clean-energy/biggest-us-clean-energy-stories-2026",
         "fromX": false
       },
       {
-        "id": "auto_2026-12-18T10-06_5",
+        "id": "auto_2026-12-18T16-57_2",
+        "rank": 2,
+        "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+        "category": "general",
+        "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-18T16-57_3",
+        "rank": 3,
+        "title": "Banksy confirms new mural on Welsh vape shop.",
+        "category": "art",
+        "summary": "Banksy has confirmed a new mural in Newport, Wales. The work depicts a smiling yellow hot-air balloon crashing into two electricity pylons, set against a black-and-white background, with silhouetted figures fleeing the…",
+        "image": "https://artsy-media-uploads.s3.amazonaws.com/1zgnE_8GeZBK6AnbPEL3pQ%2FBen+Birchall+Press+Association+ARTS+%28Press+Association+via+AP+Images%29.jpg",
+        "source": "Artsy",
+        "sourceUrl": "https://www.artsy.net/article/artsy-editorial-banksy-confirms-new-mural-welsh-vape-shop",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-18T16-57_4",
+        "rank": 4,
+        "title": "STAT+: Claude ‘conjectures’ some very weird biology",
+        "category": "biotech",
+        "summary": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/06/GettyImages-2271805674-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-18T16-57_5",
         "rank": 5,
-        "title": "Perseverance Update: The Martian Graffiti Artist",
+        "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
         "category": "space",
-        "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its…",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1024&h=869&fit=clip",
+        "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png",
         "source": "NASA",
-        "sourceUrl": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+        "sourceUrl": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
         "fromX": false
       }
     ]
