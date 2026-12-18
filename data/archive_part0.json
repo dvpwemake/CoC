@@ -1,61 +1,61 @@
 [
   {
-    "batchId": "auto_2026-12-18T16-57",
-    "scannedAt": "2026-12-18T16:57:52.299Z",
+    "batchId": "auto_2026-12-18T23-11",
+    "scannedAt": "2026-12-18T23:11:25.655Z",
     "items": [
       {
-        "id": "auto_2026-12-18T16-57_1",
+        "id": "auto_2026-12-18T23-11_1",
         "rank": 1,
-        "title": "The 10 biggest US clean energy stories of 2026",
-        "category": "energy",
-        "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. Phew. We’ve nearly made it through a year that started with a war and ended with the passage of America’s most…",
-        "image": "https://img.canarymedia.com/content/uploads/SunZia-turbine-and-transmission-tower_AP26086266459835.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=ac065f34d7a58d385c19f07037c22d6e",
-        "source": "Canary Media",
-        "sourceUrl": "https://www.canarymedia.com/articles/clean-energy/biggest-us-clean-energy-stories-2026",
+        "title": "Beta Infinity to demonstrate embodied AI systems at CES",
+        "category": "robotics",
+        "summary": "Beijing-based Beta Infinity Intelligence Technology plans to demonstrate an embodied artificial intelligence system at CES 2027, combining a mobile companion robot with tools for collecting data on physical…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Beta-Infinity-embodied-ai.jpeg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980/",
         "fromX": false
       },
       {
-        "id": "auto_2026-12-18T16-57_2",
+        "id": "auto_2026-12-18T23-11_2",
         "rank": 2,
-        "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+        "title": "PBS station learned “important lessons” after losing access to 50TB of data",
         "category": "general",
-        "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+        "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
         "source": "Ars Technica",
-        "sourceUrl": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+        "sourceUrl": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
         "fromX": false
       },
       {
-        "id": "auto_2026-12-18T16-57_3",
+        "id": "auto_2026-12-18T23-11_3",
         "rank": 3,
-        "title": "Banksy confirms new mural on Welsh vape shop.",
-        "category": "art",
-        "summary": "Banksy has confirmed a new mural in Newport, Wales. The work depicts a smiling yellow hot-air balloon crashing into two electricity pylons, set against a black-and-white background, with silhouetted figures fleeing the…",
-        "image": "https://artsy-media-uploads.s3.amazonaws.com/1zgnE_8GeZBK6AnbPEL3pQ%2FBen+Birchall+Press+Association+ARTS+%28Press+Association+via+AP+Images%29.jpg",
-        "source": "Artsy",
-        "sourceUrl": "https://www.artsy.net/article/artsy-editorial-banksy-confirms-new-mural-welsh-vape-shop",
+        "title": "Reversing Memory Protein Shape Restores Youthful Recall",
+        "category": "neuroscience",
+        "summary": "Not all amyloids harm the brain. Researchers used Cryo-EM to track seven near-atomic shapes of the functional amyloid Orb2 across fruit fly adulthood. As aging locks Orb2 into rigid, less effective forms, memory…",
+        "image": "https://neurosciencenews.com/files/2026/12/orb2-memory-aging-neuroscience-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/orb2-memory-aging-genetics-32507/",
         "fromX": false
       },
       {
-        "id": "auto_2026-12-18T16-57_4",
+        "id": "auto_2026-12-18T23-11_4",
         "rank": 4,
-        "title": "STAT+: Claude ‘conjectures’ some very weird biology",
+        "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
         "category": "biotech",
-        "summary": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/06/GettyImages-2271805674-1024x576.jpg",
+        "summary": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP26339548077858-1024x576.jpg",
         "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
+        "sourceUrl": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
         "fromX": false
       },
       {
-        "id": "auto_2026-12-18T16-57_5",
+        "id": "auto_2026-12-18T23-11_5",
         "rank": 5,
-        "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-        "category": "space",
-        "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png",
-        "source": "NASA",
-        "sourceUrl": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+        "title": "New York’s Guggenheim Museum lays off 36 employees",
+        "category": "art",
+        "summary": "The cuts, affecting 14% of the museum’s staff in New York, come one week after the opening of the $1bn Guggenheim Abu Dhabi",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/cf644930a74a76dbfc7c2ddf9b561f2e5c919398-2000x1500.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/18/guggenheim-museum-layoffs-new-york-city-36-employees",
         "fromX": false
       }
     ]
@@ -118,6 +118,26 @@
         "source": "Colossal",
         "sourceUrl": "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune/",
         "fromX": false
+      }
+    ]
+  },
+  {
+    "batchId": "editorial_2026-12-17",
+    "scannedAt": "2026-12-17T20:18:29.988Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-17",
+        "rank": 0,
+        "title": "Recalibrating the Horizon",
+        "category": "editorial",
+        "summary": "Science, space, and culture pivot toward deeper human alignment.",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/geology-utilization-terrain-type-3.png",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-17.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-17",
+        "authorName": "Dr. Wallace Lynch"
       }
     ]
   },
@@ -3626,26 +3646,6 @@
         "source": "NASA",
         "sourceUrl": "https://www.nasa.gov/news-release/nasa-releases-max-power-key-events-for-media-participants/",
         "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-10-30",
-    "scannedAt": "2026-10-30T21:19:05.637Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-10-30",
-        "rank": 0,
-        "title": "Progress and Peril in a Hyperconnected Age",
-        "category": "editorial",
-        "summary": "Institutions unite as AI disrupts the digital economy.",
-        "image": "https://neurosciencenews.com/files/2026/10/preterm-cerebral-development-neuroscience-1155x770.jpg",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-10-30.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-10-30",
-        "authorName": "Dr. Wallace Lynch"
       }
     ]
   }
