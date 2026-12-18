@@ -1,64 +1,105 @@
 {
   "published": {
-    "id": "ed_2026-12-17",
-    "publishDate": "2026-12-17",
+    "id": "ed_2026-12-18",
+    "publishDate": "2026-12-18",
     "status": "published",
-    "updatedAt": "2026-12-17T20:18:29.988Z",
-    "title": "Recalibrating the Horizon",
-    "dek": "Science, space, and culture pivot toward deeper human alignment.",
+    "updatedAt": "2026-12-18T19:41:39.787Z",
+    "title": "Pylons, Amylin, and Lighter Tokens",
+    "dek": "Subways, orbits, and labs in motion.",
     "authorName": "Dr. Wallace Lynch",
     "authorTitle": "Editor in Chief",
-    "body": "Progress rarely moves in a straight line; more often, it advances through course corrections. In medicine, researchers are challenging long-held assumptions about when intervention is possible. Neuroscientists found that switching the SHANK2 gene back on in adult mice reversed autism-related social deficits and repaired NMDA receptors, suggesting mature brains retain unexpected plasticity. Meanwhile, scientists hope artificial intelligence can connect hidden biological clues to prevent rheumatoid arthritis years before joint pain begins. Yet healthcare remains deeply human: following outrage from patients and providers, a medical journal pulled papers proposing to rename hypermobile Ehlers-Danlos syndrome, while Health Secretary Robert F. Kennedy Jr. broke with past federal labor posture by granting HHS employees extra holiday days off.\n\nHardware and infrastructure are undergoing their own recalibrations. Apple Vision Pro availability has reportedly dried up at nearly all U.S. Apple stores, signaling a potential scale-back as the company eyes smart glasses. Above Earth, NASA updated its human exploration architecture to align with National Space Policy, inviting fresh collaboration from industry, academia, and international partners. Supporting that orbital expansion, centralized power conditioning units like the MVPCU are being engineered to serve everything from nimble SmallGEO satellites to massive multi-orbit constellations—mirroring how connected financial platforms are unifying project records across the construction industry.\n\nCulture, too, is renegotiating its boundaries. Manga and anime have secured the art world’s seal of approval, drawing blockbuster museum crowds from New York to Hong Kong and commanding high auction prices. While Artforum captured Art Basel Miami Beach in an ambient, commentary-free walkthrough, ENESS merged glowing inflatable boulders with modern technology in public installations. Together, they underscore an enduring truth: even as AI reshapes the creative landscape, human curiosity and craft remain the compass.",
+    "body": "Today’s dispatch captures a world caught between friction and lift. In Newport, Wales, Banksy confirmed a mural of a smiling yellow hot-air balloon slamming into electricity pylons—a fitting mascot for infrastructure under stress. Elsewhere, the stress is financial or institutional: Dreame has bowed out of CES 2027 amid reported turbulence, while a medical journal pulled papers proposing to rename hypermobile Ehlers-Danlos syndrome after pushback from patients and clinicians.\n\nEven as some plans stall, others are re-indexing for efficiency. Google’s Gemini Helium arrives to replace the month-old Gemini 4 Hydrogen, promising stronger performance on fewer tokens. On the manufacturing floor, MISUMI and MagLev Aero are teaming up to push magnetic-levitation electric propulsion past prototypes, and Canary Media’s year-end tally reflects a turbulent 12 months for U.S. clean energy.\n\nBiology and deep space are supplying the strangest hypotheses. Anthropic’s Claude has surfaced some decidedly odd biological conjectures, right alongside an FDA nod for Novo Nordisk’s amylin-targeting obesity treatment—the first approved weight-loss therapy aimed at that hormone. Meanwhile, NASA’s NIAC program is backing 11 early-stage aerospace concepts, from astronaut radiation protection to longer-horizon bets, while Curiosity’s latest log notes flaky layers, dark pebbles, and saying goodbye to a longtime Mars data-relay partner.\n\nFor grounding, look down—and in. Adrian Margaret Brune’s Art of the New York Subway catalogs installations across nearly 200 MTA stations, turning daily commutes into a civic archive. Down in Miami Beach, Artforum’s 20-minute, no-commentary Art Basel walkthrough offers quiet ambient pacing in place of hype. Taken together, the week’s sharpest signals aren’t grand proclamations; they’re quieter adjustments in how we build, name, power, and pay attention.",
     "paragraphs": [
-      "Progress rarely moves in a straight line; more often, it advances through course corrections. In medicine, researchers are challenging long-held assumptions about when intervention is possible. Neuroscientists found that switching the SHANK2 gene back on in adult mice reversed autism-related social deficits and repaired NMDA receptors, suggesting mature brains retain unexpected plasticity. Meanwhile, scientists hope artificial intelligence can connect hidden biological clues to prevent rheumatoid arthritis years before joint pain begins. Yet healthcare remains deeply human: following outrage from patients and providers, a medical journal pulled papers proposing to rename hypermobile Ehlers-Danlos syndrome, while Health Secretary Robert F. Kennedy Jr. broke with past federal labor posture by granting HHS employees extra holiday days off.",
-      "Hardware and infrastructure are undergoing their own recalibrations. Apple Vision Pro availability has reportedly dried up at nearly all U.S. Apple stores, signaling a potential scale-back as the company eyes smart glasses. Above Earth, NASA updated its human exploration architecture to align with National Space Policy, inviting fresh collaboration from industry, academia, and international partners. Supporting that orbital expansion, centralized power conditioning units like the MVPCU are being engineered to serve everything from nimble SmallGEO satellites to massive multi-orbit constellations—mirroring how connected financial platforms are unifying project records across the construction industry.",
-      "Culture, too, is renegotiating its boundaries. Manga and anime have secured the art world’s seal of approval, drawing blockbuster museum crowds from New York to Hong Kong and commanding high auction prices. While Artforum captured Art Basel Miami Beach in an ambient, commentary-free walkthrough, ENESS merged glowing inflatable boulders with modern technology in public installations. Together, they underscore an enduring truth: even as AI reshapes the creative landscape, human curiosity and craft remain the compass."
+      "Today’s dispatch captures a world caught between friction and lift. In Newport, Wales, Banksy confirmed a mural of a smiling yellow hot-air balloon slamming into electricity pylons—a fitting mascot for infrastructure under stress. Elsewhere, the stress is financial or institutional: Dreame has bowed out of CES 2027 amid reported turbulence, while a medical journal pulled papers proposing to rename hypermobile Ehlers-Danlos syndrome after pushback from patients and clinicians.",
+      "Even as some plans stall, others are re-indexing for efficiency. Google’s Gemini Helium arrives to replace the month-old Gemini 4 Hydrogen, promising stronger performance on fewer tokens. On the manufacturing floor, MISUMI and MagLev Aero are teaming up to push magnetic-levitation electric propulsion past prototypes, and Canary Media’s year-end tally reflects a turbulent 12 months for U.S. clean energy.",
+      "Biology and deep space are supplying the strangest hypotheses. Anthropic’s Claude has surfaced some decidedly odd biological conjectures, right alongside an FDA nod for Novo Nordisk’s amylin-targeting obesity treatment—the first approved weight-loss therapy aimed at that hormone. Meanwhile, NASA’s NIAC program is backing 11 early-stage aerospace concepts, from astronaut radiation protection to longer-horizon bets, while Curiosity’s latest log notes flaky layers, dark pebbles, and saying goodbye to a longtime Mars data-relay partner.",
+      "For grounding, look down—and in. Adrian Margaret Brune’s Art of the New York Subway catalogs installations across nearly 200 MTA stations, turning daily commutes into a civic archive. Down in Miami Beach, Artforum’s 20-minute, no-commentary Art Basel walkthrough offers quiet ambient pacing in place of hype. Taken together, the week’s sharpest signals aren’t grand proclamations; they’re quieter adjustments in how we build, name, power, and pay attention."
     ],
-    "wordCount": 281,
-    "heroImage": "https://www.nasa.gov/wp-content/uploads/2026/12/geology-utilization-terrain-type-3.png",
-    "heroCredit": "NASA Updates Exploration Architecture to Align with Space Policy",
+    "wordCount": 266,
+    "heroImage": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png",
+    "heroCredit": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
     "heroSource": "NASA",
-    "heroSourceUrl": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+    "heroSourceUrl": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
     "headlines": [
       {
-        "title": "Manga and anime get art world seal of approval with blockbuster museum shows",
-        "source": "The Art Newspaper",
+        "title": "Banksy confirms new mural on Welsh vape shop.",
+        "source": "Artsy",
         "category": "art",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/12/17/manga-anime-art-world-seal-approval-blockbuster-museum-shows",
-        "summary": "From New York to Hong Kong, museums are staging exhibitions dedicated to the art forms, while manga and anime works are selling for high prices at auction",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/ca8bbd9a903a965a84abe4de3774d7d23ea940c6-2135x1201.jpg?w=140"
+        "sourceUrl": "https://www.artsy.net/article/artsy-editorial-banksy-confirms-new-mural-welsh-vape-shop",
+        "summary": "Banksy has confirmed a new mural in Newport, Wales. The work depicts a smiling yellow hot-air balloon crashing into two electricity pylons, set against a black-and-white background, with silhouetted figures fleeing the…",
+        "image": "https://artsy-media-uploads.s3.amazonaws.com/1zgnE_8GeZBK6AnbPEL3pQ%2FBen+Birchall+Press+Association+ARTS+%28Press+Association+via+AP+Images%29.jpg"
       },
       {
-        "title": "STAT+: Kennedy gives health department employees extra days off for the holidays",
+        "title": "STAT+: Claude ‘conjectures’ some very weird biology",
         "source": "STAT News",
         "category": "biotech",
-        "sourceUrl": "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss",
-        "summary": "Health secretary Robert F. Kennedy Jr. is giving HHS employees extra days off for the holidays, a major shift from how the Trump administration has previously treated federal workers.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2307936763-1024x576.jpg"
+        "sourceUrl": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
+        "summary": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/06/GettyImages-2271805674-1024x576.jpg"
       },
       {
-        "title": "Here’s the latest.",
-        "source": "NYT Technology",
+        "title": "The 10 biggest US clean energy stories of 2026",
+        "source": "Canary Media",
+        "category": "energy",
+        "sourceUrl": "https://www.canarymedia.com/articles/clean-energy/biggest-us-clean-energy-stories-2026",
+        "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. Phew. We’ve nearly made it through a year that started with a war and ended with the passage of America’s most…",
+        "image": "https://img.canarymedia.com/content/uploads/SunZia-turbine-and-transmission-tower_AP26086266459835.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=ac065f34d7a58d385c19f07037c22d6e"
+      },
+      {
+        "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+        "source": "Ars Technica",
         "category": "general",
-        "sourceUrl": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/heres-the-latest",
-        "summary": "Here’s the latest.",
-        "image": ""
+        "sourceUrl": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+        "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
       },
       {
-        "title": "8 Best Construction Financial Management Software Platforms in 2027",
-        "source": "Robotics & Automation News",
-        "category": "robotics",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/17/8-best-construction-financial-management-software-platforms-in-2027/108852/",
-        "summary": "TL;DR: Owners, developers and contractors who share financial records across companies need a connected project financials platform. Contractors who need payroll, general ledger and WIP reporting are better served by…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Construction-1.png"
-      },
-      {
-        "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+        "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
         "source": "NASA",
         "category": "space",
-        "sourceUrl": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-        "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research,…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/geology-utilization-terrain-type-3.png"
+        "sourceUrl": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+        "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png"
+      },
+      {
+        "title": "‘Art of the New York Subway' Brims with Hundreds of Underground Installations",
+        "source": "Colossal",
+        "category": "art",
+        "sourceUrl": "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune/",
+        "summary": "Adrian Margaret Brune's new book explores installations in nearly 200 MTA stations. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as…",
+        "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/subway-10.jpeg"
+      },
+      {
+        "title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
+        "source": "STAT News",
+        "category": "biotech",
+        "sourceUrl": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
+        "summary": "A next-generation weight loss treatment from Novo Nordisk received FDA approval, making it the first approved obesity drug to target the amylin hormone.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2294926849-1024x576.jpg"
+      },
+      {
+        "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+        "source": "The Verge",
+        "category": "general",
+        "sourceUrl": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+        "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200"
+      },
+      {
+        "title": "MISUMI and MagLev Aero partner to scale electric aircraft propulsion manufacturing",
+        "source": "Robotics & Automation News",
+        "category": "robotics",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/17/misumi-and-maglev-aero-partner-to-scale-electric-aircraft-propulsion-manufacturing/108889/",
+        "summary": "MISUMI Americas and MagLev Aero have announced a manufacturing partnership intended to move magnetic levitation-based electric propulsion technology from prototypes toward volume production. The collaboration focuses on…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/MISUMI-Americas-maglev-aero-1-1.jpeg"
+      },
+      {
+        "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+        "source": "NASA",
+        "category": "space",
+        "sourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+        "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars…",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&h=1024&fit=clip"
       },
       {
         "title": "ART BASEL MIAMI BEACH | AMBIENT WALKTHROUGH CHILL ASMR NO COMMENTARY (20 MIN)",
@@ -75,52 +116,34 @@
         "sourceUrl": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
         "summary": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehler-Danlos syndrome.",
         "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_971026651-1024x576.jpeg"
-      },
-      {
-        "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-        "source": "The Verge",
-        "category": "general",
-        "sourceUrl": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-        "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-      },
-      {
-        "title": "Social Deficits in Autism Reversed by Restoring SHANK2 Gene",
-        "source": "Neuroscience News",
-        "category": "neuroscience",
-        "sourceUrl": "https://neurosciencenews.com/social-deficits-asd-shank2-genetics-32492/",
-        "summary": "Is it too late to reverse autism-related neurological changes once the brain matures? Researchers switched the autism risk gene Shank2 back on in adult mice, reversing social impairments, repairing NMDA receptor…",
-        "image": "https://neurosciencenews.com/files/2026/12/Is-It-Too-Late-to-Target-Autism-Related-Brain-Changes-Once-Neural-Circuits-Mature_-1155x770.jpg"
-      },
-      {
-        "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-        "source": "SpaceNews",
-        "category": "space",
-        "sourceUrl": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-        "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific…",
-        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/AIRBUS_Blue.png?fit=1024%2C1024&ssl=1"
-      },
-      {
-        "title": "AI could help prevent rheumatoid arthritis before the pain begins",
-        "source": "ScienceDaily",
-        "category": "ai",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
-        "summary": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, leaving behind hidden biological clues that scientists are learning to recognize. Researchers hope artificial intelligence can connect…",
-        "image": "https://www.sciencedaily.com/images/1920/rheumatoid-arthritis-wrist-joint-pain.webp"
-      },
-      {
-        "title": "Glowing Boulders Merge with Modern Tech in ENESS' Otherworldly Installations",
-        "source": "Colossal",
-        "category": "art",
-        "sourceUrl": "https://www.thisiscolossal.com/2026/12/eness-immersive-inflatable-public-installations-technology/",
-        "summary": "\"What does the ominous capacity of AI mean for the future of human cultural output?\" Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little…",
-        "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/eness-14.jpeg"
       }
     ],
-    "publishedAt": "2026-12-17T20:18:29.988Z"
+    "publishedAt": "2026-12-18T19:41:39.787Z"
   },
   "drafts": {},
   "history": [
+    {
+      "id": "ed_2026-12-18",
+      "publishDate": "2026-12-18",
+      "status": "published",
+      "updatedAt": "2026-12-18T19:41:39.787Z",
+      "title": "Pylons, Amylin, and Lighter Tokens",
+      "dek": "Subways, orbits, and labs in motion.",
+      "authorName": "Dr. Wallace Lynch",
+      "authorTitle": "Editor in Chief",
+      "paragraphs": [
+        "Today’s dispatch captures a world caught between friction and lift. In Newport, Wales, Banksy confirmed a mural of a smiling yellow hot-air balloon slamming into electricity pylons—a fitting mascot for infrastructure under stress. Elsewhere, the stress is financial or institutional: Dreame has bowed out of CES 2027 amid reported turbulence, while a medical journal pulled papers proposing to rename hypermobile Ehlers-Danlos syndrome after pushback from patients and clinicians.",
+        "Even as some plans stall, others are re-indexing for efficiency. Google’s Gemini Helium arrives to replace the month-old Gemini 4 Hydrogen, promising stronger performance on fewer tokens. On the manufacturing floor, MISUMI and MagLev Aero are teaming up to push magnetic-levitation electric propulsion past prototypes, and Canary Media’s year-end tally reflects a turbulent 12 months for U.S. clean energy.",
+        "Biology and deep space are supplying the strangest hypotheses. Anthropic’s Claude has surfaced some decidedly odd biological conjectures, right alongside an FDA nod for Novo Nordisk’s amylin-targeting obesity treatment—the first approved weight-loss therapy aimed at that hormone. Meanwhile, NASA’s NIAC program is backing 11 early-stage aerospace concepts, from astronaut radiation protection to longer-horizon bets, while Curiosity’s latest log notes flaky layers, dark pebbles, and saying goodbye to a longtime Mars data-relay partner.",
+        "For grounding, look down—and in. Adrian Margaret Brune’s Art of the New York Subway catalogs installations across nearly 200 MTA stations, turning daily commutes into a civic archive. Down in Miami Beach, Artforum’s 20-minute, no-commentary Art Basel walkthrough offers quiet ambient pacing in place of hype. Taken together, the week’s sharpest signals aren’t grand proclamations; they’re quieter adjustments in how we build, name, power, and pay attention."
+      ],
+      "wordCount": 266,
+      "heroImage": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png",
+      "heroCredit": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "heroSource": "NASA",
+      "heroSourceUrl": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "publishedAt": "2026-12-18T19:41:39.787Z"
+    },
     {
       "id": "ed_2026-12-17",
       "publishDate": "2026-12-17",
@@ -1429,29 +1452,6 @@
       "heroSourceUrl": "https://www.artforum.com/news/shock-downpour-sends-water-cascading-into-the-uffizi-1234759415/",
       "publishedAt": "2026-09-20T17:35:44.774Z",
       "updatedAt": "2026-09-20T17:35:44.774Z"
-    },
-    {
-      "id": "ed_2026-09-19",
-      "publishDate": "2026-09-19",
-      "status": "published",
-      "updatedAt": "2026-09-19T18:58:00.278Z",
-      "title": "What the current already knows",
-      "dek": "Twelve dispatches, and a question about who decides.",
-      "authorName": "Dr. Wallace Lynch",
-      "authorTitle": "Editor in Chief",
-      "paragraphs": [
-        "There is an old idea in physiology: by the time you feel thirst, you were already dry. The signal arrives late, downstream of a choice your body made without asking you first. Read today's twelve dispatches side by side and that same lag shows up everywhere. The world feels its thirst long after the decision that caused it.",
-        "Consider the placenta study. Maternal inflammation scars the tissue and tilts the odds toward autism before the fetal brain has even sorted itself by sex. The blueprint gets drawn in a room the eventual person will never walk into. Now set that beside the hospitals suing over the words \"medically necessary,\" a phrase that sounds like biology but is really jurisdiction, a verdict handed down by an actuary two states away from the bed. Then the journalist bans, the same move played in a third key. Whoever owns the definition owns the life it lands on, and the tell is always that the affected party learns last.",
-        "Convergence is not only about control, though. It is also an inheritance we forget we are standing inside. Moss Landing burns a second time because we built the cure for one disaster faster than the patience to run it safely. OpenAI's own memos named the doom loop and shipped it anyway. Knowing was never the bottleneck. It never is.",
-        "Then the counter current. Six galleries throw open their doors, betting someone still wants to come and look. A Chimú burial platform surfaces after six centuries, another elite certain its order would last forever. Albania signs toward the same moon that seventy two nations already promised themselves. And the zodiacal light: dust from the solar system's own unfinished work, lit sideways, indifferent to every definition we argue over.",
-        "The color still holds. The mind still scores. Thirst arrives late, but it does arrive, and noticing is the whole art."
-      ],
-      "wordCount": 313,
-      "heroImage": "https://www.artforum.com/wp-content/uploads/2026/09/U112.jpg?w=650",
-      "heroCredit": "From A to T & Back Again: Openings, Part Two",
-      "heroSource": "Artforum",
-      "heroSourceUrl": "https://www.artforum.com/columns/from-a-to-t-back-again-openings-part-two-theo-belci-1234759417/",
-      "publishedAt": "2026-09-19T18:58:00.278Z"
     }
   ],
   "usedHeroImages": [
@@ -1750,6 +1750,7 @@
     "https://neurosciencenews.com/files/2026/12/Speaker-Traits-Shape-Who-Young-Children-Want-to-Learn-From-1155x770.jpg",
     "https://www.statnews.com/wp-content/uploads/2026/12/IMG_5634-1024x576.jpg",
     "https://www.artforum.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-15.03.44.png?w=650",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/geology-utilization-terrain-type-3.png"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/geology-utilization-terrain-type-3.png",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png"
   ]
 }

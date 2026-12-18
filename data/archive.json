@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-12-17",
+    "scannedAt": "2026-12-17T20:18:29.988Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-17",
+        "rank": 0,
+        "title": "Recalibrating the Horizon",
+        "category": "editorial",
+        "summary": "Science, space, and culture pivot toward deeper human alignment.",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/geology-utilization-terrain-type-3.png",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-17.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-17",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-18T16-57",
     "scannedAt": "2026-12-18T16:57:52.299Z",
     "items": [
