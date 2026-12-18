@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-18T02-50",
+    "scannedAt": "2026-12-18T02:50:30.444Z",
+    "items": [
+      {
+        "id": "auto_2026-12-18T02-50_1",
+        "rank": 1,
+        "title": "Crypto thefts soar past $9bn to new high, researchers say",
+        "category": "general",
+        "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+        "source": "BBC Technology",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-18T02-50_2",
+        "rank": 2,
+        "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+        "category": "space",
+        "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-18T02-50_3",
+        "rank": 3,
+        "title": "Pneura develops soft robotic arm for automatic home EV charging",
+        "category": "robotics",
+        "summary": "Pneura is preparing to demonstrate a home electric vehicle charging robot that connects and disconnects a charging plug automatically. The system, called Arc, uses a flexible robotic arm designed to accommodate…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Pneura-image-1.jpg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/17/pneura-develops-soft-robotic-arm-for-automatic-home-ev-charging/108888/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-18T02-50_4",
+        "rank": 4,
+        "title": "Nation’s first carbon-capture gas plant sparks backlash in Illinois",
+        "category": "energy",
+        "summary": "Construction started last week on the nation’s first natural gas power plant that aims to capture and sequester its carbon dioxide emissions. It’s in the central Illinois city of Decatur, on the site of a massive Archer…",
+        "image": "https://img.canarymedia.com/content/uploads/Decatur-ADM_GettyImages-2226885457.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=3f96e822c61670e14db26b48ef62ac97",
+        "source": "Canary Media",
+        "sourceUrl": "https://www.canarymedia.com/articles/carbon-capture/nations-first-carbon-capture-plant-backlash",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-18T02-50_5",
+        "rank": 5,
+        "title": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
+        "category": "biotech",
+        "summary": "The Trump administration is tightening eligibility for a federal drug discount program after finding some clinics serving people with STD and tuberculosis “misused” it.",
+        "image": "https://www.statnews.com/wp-content/uploads/2022/06/AdobeStock_395000478-1024x576.jpeg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-17T23-11",
     "scannedAt": "2026-12-17T23:11:22.352Z",
     "items": [
