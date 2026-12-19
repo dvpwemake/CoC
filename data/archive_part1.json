@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-10-30T23-18",
+    "scannedAt": "2026-10-30T23:18:59.505Z",
+    "items": [
+      {
+        "id": "auto_2026-10-30T23-18_1",
+        "rank": 1,
+        "title": "Bleu Robotics raises €5 million to scale humanoid robot deployment in factories",
+        "category": "robotics",
+        "summary": "Bleu Robotics, the Paris, France-based startup building AI models for industrial humanoid robots, has raised a €5 million pre-seed round, co-led by Contrarian Ventures and OVNI Capital, with participation from Kvanted,…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/Bleu-Robotics-1.jpeg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/10/30/bleu-robotics-raises-e5-million-to-scale-humanoid-robot-deployment-in-factories/106554/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-30T23-18_2",
+        "rank": 2,
+        "title": "Polymarket and Kalshi Face a Major Accuracy Test: The Midterms",
+        "category": "general",
+        "summary": "Studies have shown that the betting sites can predict races correctly, but their ability to forecast U.S. midterm elections is an important proving ground.",
+        "image": "https://static01.nyt.com/images/2026/10/30/multimedia/30biz-prediction-pmzg/30biz-prediction-pmzg-mediumSquareAt3X.jpg",
+        "source": "NYT Technology",
+        "sourceUrl": "https://www.nytimes.com/2026/10/30/technology/polymarket-kalshi-midterm-elections.html",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-30T23-18_3",
+        "rank": 3,
+        "title": "U.S. Pavilion Sculptures Could Be Stranded Post-Venice Biennale",
+        "category": "art",
+        "summary": "Sculptor Alma Allen's contributions to this year's US Pavilion at the Venice Biennale could be stranded in Italy due to a funding shortfall. Pavilion Commissioner Jenni Parido issued a call to donors seeking funds to…",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/10/GettyImages-2274693666.jpg?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/u-s-pavilion-sculptures-could-be-stranded-venice-biennale-1234762822/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-30T23-18_4",
+        "rank": 4,
+        "title": "Meta strikes deal to help bring a low-carbon cement plant to Missouri",
+        "category": "energy",
+        "summary": "Tech companies say they're seeking low-carbon construction materials to limit the climate impact of their data centers. But very little clean cement or green steel is actually being produced in the U.S. today, and only…",
+        "image": "https://img.canarymedia.com/content/uploads/Fortera-Pour-Images-2-2-edit.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=670c0e717274dc6d549784fca1f93256",
+        "source": "Canary Media",
+        "sourceUrl": "https://www.canarymedia.com/articles/clean-industry/meta-fortera-deal-cement-plant-missouri",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-30T23-18_5",
+        "rank": 5,
+        "title": "NASA Releases MAX POWER Key Events for Media, Participants",
+        "category": "space",
+        "summary": "America’s newest aerospace expo and air show – MAX POWER – is fast approaching, and NASA has announced key events beginning Friday, Nov. 6, and running through Sunday, Nov. 8, hosted on and near the agency’s Kennedy…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/10/grc-2026-c-06389large.jpg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/news-release/nasa-releases-max-power-key-events-for-media-participants/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "editorial_2026-10-30",
     "scannedAt": "2026-10-30T21:19:05.637Z",
     "kind": "editorial_archive",
@@ -3421,67 +3482,6 @@
         "isEditorialArchive": true,
         "publishDate": "2026-09-13",
         "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-09-13T21-50",
-    "scannedAt": "2026-09-13T21:50:18.323Z",
-    "items": [
-      {
-        "id": "auto_2026-09-13T21-50_1",
-        "rank": 1,
-        "title": "Trump and Mike Johnson think the AI industry is overreacting",
-        "category": "general",
-        "summary": "Yesterday, Anthropic CEO Dario Amodei published a lengthy open letter saying it was time to \"pace the frontier\" and slow down AI development. OpenAI's Sam Altman and Elon Musk both agreed, publicly voicing their support…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK466_ELECTION_2024_CVirginia_E.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-        "source": "The Verge",
-        "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/994441/trump-mike-johnson-ai-industry-overreacting",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-13T21-50_2",
-        "rank": 2,
-        "title": "Scientists find a new layer of Alzheimer’s hidden in the genome",
-        "category": "neuroscience",
-        "summary": "Scientists found that the 3D organization of DNA is disrupted in several types of brain cells affected by Alzheimer’s disease, altering how important genes are switched on and off. The discovery reveals a previously…",
-        "image": "https://www.sciencedaily.com/images/1920/neuroscience-brain-puzzle-alzheimers-dementia.webp",
-        "source": "ScienceDaily",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/09/260912220051.htm",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-13T21-50_3",
-        "rank": 3,
-        "title": "Physicists can’t agree on how the Universe works",
-        "category": "space",
-        "summary": "A massive worldwide survey of physicists has revealed surprisingly little agreement about some of the universe’s biggest mysteries. No majority backed the standard cosmological model, a leading explanation for dark…",
-        "image": "https://www.sciencedaily.com/images/1920/quantum-gravity-curved-spacetime-galaxy.webp",
-        "source": "ScienceDaily",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/09/260912220041.htm",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-13T21-50_4",
-        "rank": 4,
-        "title": "AI uncovers hidden Ozempic side effects across 400,000 Reddit posts",
-        "category": "ai",
-        "summary": "AI analysis of 400,000 Reddit posts found that users of drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound reported unexpected symptoms including menstrual changes, chills, hot flashes, and fatigue. Researchers…",
-        "image": "https://www.sciencedaily.com/images/1920/woman-face-close-up-surprise-worry-fear.webp",
-        "source": "ScienceDaily",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/09/260912222856.htm",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-13T21-50_5",
-        "rank": 5,
-        "title": "STAT+: Breast cancer pill from AstraZeneca misses mark in pivotal trial",
-        "category": "biotech",
-        "summary": "A pill from AstraZeneca failed to improve outcomes in closely watched breast cancer study, a result that could limit the use of the medicine.",
-        "image": "https://www.statnews.com/wp-content/uploads/2024/03/GettyImages-1213413730-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/09/12/astrazeneca-breast-cancer-camizestrant-etcamah-serena-4-trail-failure/?utm_campaign=rss",
-        "fromX": false
       }
     ]
   }

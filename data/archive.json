@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-19T02-46",
+    "scannedAt": "2026-12-19T02:46:54.837Z",
+    "items": [
+      {
+        "id": "auto_2026-12-19T02-46_1",
+        "rank": 1,
+        "title": "2027 CES Innovation Award® Honorees Transforming Animal Care - CES 2027",
+        "category": "general",
+        "summary": "2027 CES Innovation Award® Honorees Transforming Animal Care CES 2027",
+        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "source": "CES (ces.tech)",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1YyR2VwbTBmZFNyWUl6anhoaWVfQ1FEYVp6dC1seEtXZk9OaU0zbkpZeHBkSW1qajU1aFJZU0VzVTNUZjNrNEE1MzNjNEdxbTZGbmhqaW90WXhEaWdiSEtmY0ZXb1lyQWdVZHR0QjFkTHJqMVF6UkN4R3g3Z2ZmaDZmQ0JuMzJmQnN5R0MyX3Z1VDRY?oc=5",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-19T02-46_2",
+        "rank": 2,
+        "title": "Beheaded statue of King George V restored in Melbourne",
+        "category": "art",
+        "summary": "Leslie Bowles’s statue of the monarch had its head cut off during a spate of attacks on monuments to colonial figures in 2024",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-19T02-46_3",
+        "rank": 3,
+        "title": "Schneider Electric identifies four industrial automation trends for 2027",
+        "category": "robotics",
+        "summary": "Schneider Electric has identified four trends it expects to shape industrial automation in 2027, including the growing role of physical artificial intelligence, closer integration of energy and production systems, and…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/schneider-electric-ai-1.jpg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/18/schneider-electric-identifies-four-industrial-automation-trends-for-2027/108990/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-19T02-46_4",
+        "rank": 4,
+        "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+        "category": "space",
+        "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-19T02-46_5",
+        "rank": 5,
+        "title": "Virtual Body Helps Brain Models Decode Motor Control",
+        "category": "neuroscience",
+        "summary": "Most computer models of the motor cortex train in isolation without ever moving a limb. The new open-source muSim framework pairs an artificial neural network with a physics-simulated monkey or mouse arm, accurately…",
+        "image": "https://neurosciencenews.com/files/2026/12/virtual-body-motor-control-neuroscience-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/virtual-body-motor-control-neurotech-32506/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-18T23-11",
     "scannedAt": "2026-12-18T23:11:25.655Z",
     "items": [

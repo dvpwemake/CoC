@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-09-13T21-50",
+    "scannedAt": "2026-09-13T21:50:18.323Z",
+    "items": [
+      {
+        "id": "auto_2026-09-13T21-50_1",
+        "rank": 1,
+        "title": "Trump and Mike Johnson think the AI industry is overreacting",
+        "category": "general",
+        "summary": "Yesterday, Anthropic CEO Dario Amodei published a lengthy open letter saying it was time to \"pace the frontier\" and slow down AI development. OpenAI's Sam Altman and Elon Musk both agreed, publicly voicing their support…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK466_ELECTION_2024_CVirginia_E.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+        "source": "The Verge",
+        "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/994441/trump-mike-johnson-ai-industry-overreacting",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-13T21-50_2",
+        "rank": 2,
+        "title": "Scientists find a new layer of Alzheimer’s hidden in the genome",
+        "category": "neuroscience",
+        "summary": "Scientists found that the 3D organization of DNA is disrupted in several types of brain cells affected by Alzheimer’s disease, altering how important genes are switched on and off. The discovery reveals a previously…",
+        "image": "https://www.sciencedaily.com/images/1920/neuroscience-brain-puzzle-alzheimers-dementia.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/09/260912220051.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-13T21-50_3",
+        "rank": 3,
+        "title": "Physicists can’t agree on how the Universe works",
+        "category": "space",
+        "summary": "A massive worldwide survey of physicists has revealed surprisingly little agreement about some of the universe’s biggest mysteries. No majority backed the standard cosmological model, a leading explanation for dark…",
+        "image": "https://www.sciencedaily.com/images/1920/quantum-gravity-curved-spacetime-galaxy.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/09/260912220041.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-13T21-50_4",
+        "rank": 4,
+        "title": "AI uncovers hidden Ozempic side effects across 400,000 Reddit posts",
+        "category": "ai",
+        "summary": "AI analysis of 400,000 Reddit posts found that users of drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound reported unexpected symptoms including menstrual changes, chills, hot flashes, and fatigue. Researchers…",
+        "image": "https://www.sciencedaily.com/images/1920/woman-face-close-up-surprise-worry-fear.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/09/260912222856.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-13T21-50_5",
+        "rank": 5,
+        "title": "STAT+: Breast cancer pill from AstraZeneca misses mark in pivotal trial",
+        "category": "biotech",
+        "summary": "A pill from AstraZeneca failed to improve outcomes in closely watched breast cancer study, a result that could limit the use of the medicine.",
+        "image": "https://www.statnews.com/wp-content/uploads/2024/03/GettyImages-1213413730-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/09/12/astrazeneca-breast-cancer-camizestrant-etcamah-serena-4-trail-failure/?utm_campaign=rss",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-09-12T21-43",
     "scannedAt": "2026-09-12T21:43:18.661Z",
     "items": [
@@ -3421,67 +3482,6 @@
         "isEditorialArchive": true,
         "publishDate": "2026-07-30",
         "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-07-30T20-52",
-    "scannedAt": "2026-07-30T20:52:23.097Z",
-    "items": [
-      {
-        "id": "auto_2026-07-30T20-52_1",
-        "rank": 1,
-        "title": "Psilocybin Therapy Drives 75% PTSD Remission",
-        "category": "neuroscience",
-        "summary": "A new study demonstrates that psilocybin-assisted therapy is safe and achieves a 75% remission rate in veterans with severe, treatment-resistant PTSD.",
-        "image": "https://neurosciencenews.com/files/2026/07/ptsd-psilocybin-neuroscience-1155x770.jpg",
-        "source": "Neuroscience News",
-        "sourceUrl": "https://neurosciencenews.com/psilocybin-ptsd-remission-31159/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-30T20-52_2",
-        "rank": 2,
-        "title": "Capricor's data clash and a fugitive in the C-suite",
-        "category": "biotech",
-        "summary": "Is the FDA taking inconsistent approaches to Duchenne drugs? And how will a new batch of drug executives shake up their companies? Find out on the latest episode of \"The…",
-        "image": "https://www.statnews.com/wp-content/uploads/2024/07/ROL_Rectangle-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/07/30/capricor-duchenne-replimune-melanoma-fugitive-biotech-readout-loud-podcast/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-30T20-52_3",
-        "rank": 3,
-        "title": "Antora snags $550M for heat batteries to run data centers and factories",
-        "category": "energy",
-        "summary": "The startup Antora Energy just raised $550 million to build and deploy more of its heat-storing batteries for powering data centers and cleaning up factories. On Thursday, San Jose, California–based Antora said it…",
-        "image": "https://img.canarymedia.com/content/uploads/BigStone_2.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=bffe29e25a03c562c9a933deb142704b",
-        "source": "Canary Media",
-        "sourceUrl": "https://www.canarymedia.com/articles/climatetech-finance/antora-550m-heat-batteries",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-30T20-52_4",
-        "rank": 4,
-        "title": "K2 Space raises $500 million for commercial, defense satellite expansion",
-        "category": "space",
-        "summary": "The Series D more than doubles the satellite manufacturer’s valuation in seven months and will fund a production ramp to as many as 100 large spacecraft a year The post K2 Space raises $500 million for commercial,…",
-        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/07/1784647241166.jpeg?fit=1024%2C683&ssl=1",
-        "source": "SpaceNews",
-        "sourceUrl": "https://spacenews.com/k2-space-raises-500-million-for-commercial-defense-satellite-expansion/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-30T20-52_5",
-        "rank": 5,
-        "title": "Sculptor Tony Cragg to be awarded the 2026 European Culture Prize.",
-        "category": "art",
-        "summary": "Sir Tony Cragg will receive the prestigious European Culture Prize 2026, the European Cultural Forum announced. eThe award will be presented on September 4th at the Royal Concertgebouw in Amsterdam. Born in Liverpool in…",
-        "image": "https://artsy-media-uploads.s3.amazonaws.com/WlsBgQKbe0NRpkUhXap6tw%2FCRAG.jpg",
-        "source": "Artsy",
-        "sourceUrl": "https://www.artsy.net/article/artsy-editorial-sculptor-tony-cragg-awarded-2026-european-culture-prize",
-        "fromX": false
       }
     ]
   }
