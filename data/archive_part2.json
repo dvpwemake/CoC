@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-09-13",
+    "scannedAt": "2026-09-13T23:25:20.600Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-09-13",
+        "rank": 0,
+        "title": "No majority",
+        "category": "editorial",
+        "summary": "The forum named the chill. Memphis stacked the pack",
+        "image": "https://www.sciencedaily.com/images/1920/woman-face-close-up-surprise-worry-fear.webp",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-09-13.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-09-13",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-09-13T21-50",
     "scannedAt": "2026-09-13T21:50:18.323Z",
     "items": [
@@ -3462,26 +3482,6 @@
         "source": "Colossal",
         "sourceUrl": "https://www.thisiscolossal.com/2026/07/winning-photos-cwas-astrofest-space-astrophotography/",
         "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-07-30",
-    "scannedAt": "2026-07-31T00:29:50.616Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-07-30",
-        "rank": 0,
-        "title": "What no model can seal, and what ground is taught to hold next",
-        "category": "editorial",
-        "summary": "Convergence of provisional trust and second use",
-        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/07/1784647241166.jpeg?fit=1024%2C683&ssl=1",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-07-30.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-07-30",
-        "authorName": "Dr. Wallace Lynch"
       }
     ]
   }

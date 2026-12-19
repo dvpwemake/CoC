@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-10-31T22-52",
+    "scannedAt": "2026-10-31T22:52:32.853Z",
+    "items": [
+      {
+        "id": "auto_2026-10-31T22-52_1",
+        "rank": 1,
+        "title": "How Binance’s $6.3 Billion Hack Went Down",
+        "category": "general",
+        "summary": "A war room. A global conference call. A founder who live-posted about the largest crypto heist in history. Inside a frantic 24 hours at the world’s biggest crypto exchange.",
+        "image": "https://static01.nyt.com/images/2026/11/01/business/00biz-binance-ticktock/00biz-binance-ticktock-mediumSquareAt3X.jpg",
+        "source": "NYT Technology",
+        "sourceUrl": "https://www.nytimes.com/2026/10/31/technology/binance-hack-crypto-north-korea.html",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-31T22-52_2",
+        "rank": 2,
+        "title": "‘First’ insurance policy for domestic humanoid robots in the UK",
+        "category": "robotics",
+        "summary": "Tokio Marine HCC International (TMHCCI), an insurance company based in Houston, Texas, is partnering with Adrian Flux to launch what they say is “the UK’s first domestic humanoid robot household insurance policy”. The…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/LG-cloid-robot-1.jpg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/10/31/first-insurance-policy-for-domestic-humanoid-robots-in-the-uk/106568/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-31T22-52_3",
+        "rank": 3,
+        "title": "APOD: 2026 October 31 – Night on a Spooky Planet",
+        "category": "space",
+        "summary": "APOD Science APOD APOD: 2026 October 31 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
+        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/Hverir_Vetter_1300.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+        "source": "NASA",
+        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-october-31-night-on-a-spooky-planet/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-31T22-52_4",
+        "rank": 4,
+        "title": "Art Toronto reflects Canadian art community’s focus on sustaining domestic ecosystem",
+        "category": "art",
+        "summary": "With around 80% of its exhibitors based in Canada, this edition of the country’s biggest art fair reflects the current “elbows up” attitude of a nation embroiled in a trade war with its neighbour",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/196fd4420de4a7c8036d52cd7dd272ea0e8e48c8-2000x3000.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/10/30/art-toronto-fair-report-canadian-art-focus",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-10-31T22-52_5",
+        "rank": 5,
+        "title": "How Your Brain Saves Nostalgia From Scandals",
+        "category": "neuroscience",
+        "summary": "Can you separate the art from the artist? A new study shows our brains do it automatically: when a beloved creator falls from grace, memory performs \"moral surgery,\" downgrading the person while protecting nostalgic…",
+        "image": "https://neurosciencenews.com/files/2026/10/artist-art-nostalgia-cognitive-dissonance-neuroscience-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/cognitive-dissonance-artists-nostalgia-32364/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-10-30T23-18",
     "scannedAt": "2026-10-30T23:18:59.505Z",
     "items": [
@@ -3462,26 +3523,6 @@
         "source": "MIT Technology Review",
         "sourceUrl": "https://www.technologyreview.com/2026/09/14/1144048/the-ai-industry-has-taken-a-doomer-turn-what-now/",
         "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-09-13",
-    "scannedAt": "2026-09-13T23:25:20.600Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-09-13",
-        "rank": 0,
-        "title": "No majority",
-        "category": "editorial",
-        "summary": "The forum named the chill. Memphis stacked the pack",
-        "image": "https://www.sciencedaily.com/images/1920/woman-face-close-up-surprise-worry-fear.webp",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-09-13.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-09-13",
-        "authorName": "Dr. Wallace Lynch"
       }
     ]
   }
