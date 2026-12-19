@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-12-18",
+    "scannedAt": "2026-12-18T19:41:39.787Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-18",
+        "rank": 0,
+        "title": "Pylons, Amylin, and Lighter Tokens",
+        "category": "editorial",
+        "summary": "Subways, orbits, and labs in motion.",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-18.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-18",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-19T16-05",
     "scannedAt": "2026-12-19T16:05:29.890Z",
     "items": [

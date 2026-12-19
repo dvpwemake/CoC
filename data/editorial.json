@@ -1,65 +1,105 @@
 {
   "published": {
-    "id": "ed_2026-12-18",
-    "publishDate": "2026-12-18",
+    "id": "ed_2026-12-19",
+    "publishDate": "2026-12-19",
     "status": "published",
-    "updatedAt": "2026-12-18T19:41:39.787Z",
-    "title": "Pylons, Amylin, and Lighter Tokens",
-    "dek": "Subways, orbits, and labs in motion.",
+    "updatedAt": "2026-12-19T19:05:08.465Z",
+    "title": "What Endures When the Frame Shifts",
+    "dek": "Built to last, or simply built to hold.",
     "authorName": "Dr. Wallace Lynch",
     "authorTitle": "Editor in Chief",
-    "body": "Today’s dispatch captures a world caught between friction and lift. In Newport, Wales, Banksy confirmed a mural of a smiling yellow hot-air balloon slamming into electricity pylons—a fitting mascot for infrastructure under stress. Elsewhere, the stress is financial or institutional: Dreame has bowed out of CES 2027 amid reported turbulence, while a medical journal pulled papers proposing to rename hypermobile Ehlers-Danlos syndrome after pushback from patients and clinicians.\n\nEven as some plans stall, others are re-indexing for efficiency. Google’s Gemini Helium arrives to replace the month-old Gemini 4 Hydrogen, promising stronger performance on fewer tokens. On the manufacturing floor, MISUMI and MagLev Aero are teaming up to push magnetic-levitation electric propulsion past prototypes, and Canary Media’s year-end tally reflects a turbulent 12 months for U.S. clean energy.\n\nBiology and deep space are supplying the strangest hypotheses. Anthropic’s Claude has surfaced some decidedly odd biological conjectures, right alongside an FDA nod for Novo Nordisk’s amylin-targeting obesity treatment—the first approved weight-loss therapy aimed at that hormone. Meanwhile, NASA’s NIAC program is backing 11 early-stage aerospace concepts, from astronaut radiation protection to longer-horizon bets, while Curiosity’s latest log notes flaky layers, dark pebbles, and saying goodbye to a longtime Mars data-relay partner.\n\nFor grounding, look down—and in. Adrian Margaret Brune’s Art of the New York Subway catalogs installations across nearly 200 MTA stations, turning daily commutes into a civic archive. Down in Miami Beach, Artforum’s 20-minute, no-commentary Art Basel walkthrough offers quiet ambient pacing in place of hype. Taken together, the week’s sharpest signals aren’t grand proclamations; they’re quieter adjustments in how we build, name, power, and pay attention.",
+    "body": "Across art, science, and industry, this week’s dispatches ask a sharper version of an old question: what survives once the novelty fades? In Melbourne, conservators have restored Leslie Bowles’s statue of King George V after its 2024 beheading, while New York’s subway continues to shelter hundreds of installations documented in Adrian Margaret Brune’s new book. Yet permanence is uneven. Days after the $1 billion Guggenheim Abu Dhabi opened, New York’s Guggenheim laid off 36 staffers—a reminder that prestige projects rarely insulate everyday institutions.\n\nFragility is just as visible in our infrastructure and bodies. Nine PBS learned the hard way that cloud convenience is no substitute for sovereignty after a provider ghosted the station and cut off 50 terabytes of data. Meanwhile, biotech is racing to reshape human limits: Novo Nordisk won FDA approval for an amylin-targeting obesity drug, and neuroscientists tracking Orb2 amyloids in fruit flies found that aging’s rigid protein shapes may not be irreversible. Still, institutions struggle to justify their own upkeep, as a STAT reader argues against paying $80,000 a year for rote preclinical training—a tension shadowed by the 35-plus-year sentence handed to Luigi Mangione in the killing of UnitedHealthcare CEO Brian Thompson.\n\nEven our machines are being asked to carry heavier context. Schneider Electric points toward physical AI and tighter energy-production integration for 2027, Beta Infinity is bringing embodied companion robotics and data rigs to CES, and NASA keeps testing tilt-wing hardware for Advanced Air Mobility. At the same time, holiday gift guides for kids capture how fast tastes outrun hardware.\n\nWhether repairing bronze, rewiring factories, or safeguarding archives, progress rarely arrives as a clean break. It holds together through maintenance, accountability, and clear-eyed judgment.",
     "paragraphs": [
-      "Today’s dispatch captures a world caught between friction and lift. In Newport, Wales, Banksy confirmed a mural of a smiling yellow hot-air balloon slamming into electricity pylons—a fitting mascot for infrastructure under stress. Elsewhere, the stress is financial or institutional: Dreame has bowed out of CES 2027 amid reported turbulence, while a medical journal pulled papers proposing to rename hypermobile Ehlers-Danlos syndrome after pushback from patients and clinicians.",
-      "Even as some plans stall, others are re-indexing for efficiency. Google’s Gemini Helium arrives to replace the month-old Gemini 4 Hydrogen, promising stronger performance on fewer tokens. On the manufacturing floor, MISUMI and MagLev Aero are teaming up to push magnetic-levitation electric propulsion past prototypes, and Canary Media’s year-end tally reflects a turbulent 12 months for U.S. clean energy.",
-      "Biology and deep space are supplying the strangest hypotheses. Anthropic’s Claude has surfaced some decidedly odd biological conjectures, right alongside an FDA nod for Novo Nordisk’s amylin-targeting obesity treatment—the first approved weight-loss therapy aimed at that hormone. Meanwhile, NASA’s NIAC program is backing 11 early-stage aerospace concepts, from astronaut radiation protection to longer-horizon bets, while Curiosity’s latest log notes flaky layers, dark pebbles, and saying goodbye to a longtime Mars data-relay partner.",
-      "For grounding, look down—and in. Adrian Margaret Brune’s Art of the New York Subway catalogs installations across nearly 200 MTA stations, turning daily commutes into a civic archive. Down in Miami Beach, Artforum’s 20-minute, no-commentary Art Basel walkthrough offers quiet ambient pacing in place of hype. Taken together, the week’s sharpest signals aren’t grand proclamations; they’re quieter adjustments in how we build, name, power, and pay attention."
+      "Across art, science, and industry, this week’s dispatches ask a sharper version of an old question: what survives once the novelty fades? In Melbourne, conservators have restored Leslie Bowles’s statue of King George V after its 2024 beheading, while New York’s subway continues to shelter hundreds of installations documented in Adrian Margaret Brune’s new book. Yet permanence is uneven. Days after the $1 billion Guggenheim Abu Dhabi opened, New York’s Guggenheim laid off 36 staffers—a reminder that prestige projects rarely insulate everyday institutions.",
+      "Fragility is just as visible in our infrastructure and bodies. Nine PBS learned the hard way that cloud convenience is no substitute for sovereignty after a provider ghosted the station and cut off 50 terabytes of data. Meanwhile, biotech is racing to reshape human limits: Novo Nordisk won FDA approval for an amylin-targeting obesity drug, and neuroscientists tracking Orb2 amyloids in fruit flies found that aging’s rigid protein shapes may not be irreversible. Still, institutions struggle to justify their own upkeep, as a STAT reader argues against paying $80,000 a year for rote preclinical training—a tension shadowed by the 35-plus-year sentence handed to Luigi Mangione in the killing of UnitedHealthcare CEO Brian Thompson.",
+      "Even our machines are being asked to carry heavier context. Schneider Electric points toward physical AI and tighter energy-production integration for 2027, Beta Infinity is bringing embodied companion robotics and data rigs to CES, and NASA keeps testing tilt-wing hardware for Advanced Air Mobility. At the same time, holiday gift guides for kids capture how fast tastes outrun hardware.",
+      "Whether repairing bronze, rewiring factories, or safeguarding archives, progress rarely arrives as a clean break. It holds together through maintenance, accountability, and clear-eyed judgment."
     ],
-    "wordCount": 266,
-    "heroImage": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png",
-    "heroCredit": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-    "heroSource": "NASA",
-    "heroSourceUrl": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+    "wordCount": 279,
+    "heroImage": "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140",
+    "heroCredit": "Beheaded statue of King George V restored in Melbourne",
+    "heroSource": "The Art Newspaper",
+    "heroSourceUrl": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
     "headlines": [
       {
-        "title": "Banksy confirms new mural on Welsh vape shop.",
-        "source": "Artsy",
+        "title": "Beheaded statue of King George V restored in Melbourne",
+        "source": "The Art Newspaper",
         "category": "art",
-        "sourceUrl": "https://www.artsy.net/article/artsy-editorial-banksy-confirms-new-mural-welsh-vape-shop",
-        "summary": "Banksy has confirmed a new mural in Newport, Wales. The work depicts a smiling yellow hot-air balloon crashing into two electricity pylons, set against a black-and-white background, with silhouetted figures fleeing the…",
-        "image": "https://artsy-media-uploads.s3.amazonaws.com/1zgnE_8GeZBK6AnbPEL3pQ%2FBen+Birchall+Press+Association+ARTS+%28Press+Association+via+AP+Images%29.jpg"
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
+        "summary": "Leslie Bowles’s statue of the monarch had its head cut off during a spate of attacks on monuments to colonial figures in 2024",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140"
       },
       {
-        "title": "STAT+: Claude ‘conjectures’ some very weird biology",
+        "title": "Opinion: What do students gain from the first two years of medical school?",
         "source": "STAT News",
         "category": "biotech",
-        "sourceUrl": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
-        "summary": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/06/GettyImages-2271805674-1024x576.jpg"
+        "sourceUrl": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
+        "summary": "“Medical schools need to make a more convincing argument that two years of rote memorization is worth $80,000 per year,” writes a reader.",
+        "image": "https://www.statnews.com/wp-content/uploads/2023/11/LettersToEditor_v2_Illustration_MollyFerguson_112723-1024x576.jpg"
       },
       {
-        "title": "The 10 biggest US clean energy stories of 2026",
-        "source": "Canary Media",
-        "category": "energy",
-        "sourceUrl": "https://www.canarymedia.com/articles/clean-energy/biggest-us-clean-energy-stories-2026",
-        "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. Phew. We’ve nearly made it through a year that started with a war and ended with the passage of America’s most…",
-        "image": "https://img.canarymedia.com/content/uploads/SunZia-turbine-and-transmission-tower_AP26086266459835.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=ac065f34d7a58d385c19f07037c22d6e"
-      },
-      {
-        "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-        "source": "Ars Technica",
+        "title": "The Verge’s 2026 holiday gift guide for kids",
+        "source": "The Verge",
         "category": "general",
-        "sourceUrl": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-        "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
+        "sourceUrl": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+        "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
       },
       {
-        "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+        "title": "Schneider Electric identifies four industrial automation trends for 2027",
+        "source": "Robotics & Automation News",
+        "category": "robotics",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/18/schneider-electric-identifies-four-industrial-automation-trends-for-2027/108990/",
+        "summary": "Schneider Electric has identified four trends it expects to shape industrial automation in 2027, including the growing role of physical artificial intelligence, closer integration of energy and production systems, and…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/schneider-electric-ai-1.jpg"
+      },
+      {
+        "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
         "source": "NASA",
         "category": "space",
-        "sourceUrl": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-        "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png"
+        "sourceUrl": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+        "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg"
+      },
+      {
+        "title": "New York’s Guggenheim Museum lays off 36 employees",
+        "source": "The Art Newspaper",
+        "category": "art",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/18/guggenheim-museum-layoffs-new-york-city-36-employees",
+        "summary": "The cuts, affecting 14% of the museum’s staff in New York, come one week after the opening of the $1bn Guggenheim Abu Dhabi",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/cf644930a74a76dbfc7c2ddf9b561f2e5c919398-2000x1500.jpg?w=140"
+      },
+      {
+        "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
+        "source": "STAT News",
+        "category": "biotech",
+        "sourceUrl": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
+        "summary": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP26339548077858-1024x576.jpg"
+      },
+      {
+        "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+        "source": "Ars Technica",
+        "category": "general",
+        "sourceUrl": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+        "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
+      },
+      {
+        "title": "Reversing Memory Protein Shape Restores Youthful Recall",
+        "source": "Neuroscience News",
+        "category": "neuroscience",
+        "sourceUrl": "https://neurosciencenews.com/orb2-memory-aging-genetics-32507/",
+        "summary": "Not all amyloids harm the brain. Researchers used Cryo-EM to track seven near-atomic shapes of the functional amyloid Orb2 across fruit fly adulthood. As aging locks Orb2 into rigid, less effective forms, memory…",
+        "image": "https://neurosciencenews.com/files/2026/12/orb2-memory-aging-neuroscience-1155x770.jpg"
+      },
+      {
+        "title": "Beta Infinity to demonstrate embodied AI systems at CES",
+        "source": "Robotics & Automation News",
+        "category": "robotics",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980/",
+        "summary": "Beijing-based Beta Infinity Intelligence Technology plans to demonstrate an embodied artificial intelligence system at CES 2027, combining a mobile companion robot with tools for collecting data on physical…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Beta-Infinity-embodied-ai.jpeg"
       },
       {
         "title": "‘Art of the New York Subway' Brims with Hundreds of Underground Installations",
@@ -76,52 +116,34 @@
         "sourceUrl": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
         "summary": "A next-generation weight loss treatment from Novo Nordisk received FDA approval, making it the first approved obesity drug to target the amylin hormone.",
         "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2294926849-1024x576.jpg"
-      },
-      {
-        "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-        "source": "The Verge",
-        "category": "general",
-        "sourceUrl": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-        "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200"
-      },
-      {
-        "title": "MISUMI and MagLev Aero partner to scale electric aircraft propulsion manufacturing",
-        "source": "Robotics & Automation News",
-        "category": "robotics",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/17/misumi-and-maglev-aero-partner-to-scale-electric-aircraft-propulsion-manufacturing/108889/",
-        "summary": "MISUMI Americas and MagLev Aero have announced a manufacturing partnership intended to move magnetic levitation-based electric propulsion technology from prototypes toward volume production. The collaboration focuses on…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/MISUMI-Americas-maglev-aero-1-1.jpeg"
-      },
-      {
-        "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-        "source": "NASA",
-        "category": "space",
-        "sourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-        "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars…",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&h=1024&fit=clip"
-      },
-      {
-        "title": "ART BASEL MIAMI BEACH | AMBIENT WALKTHROUGH CHILL ASMR NO COMMENTARY (20 MIN)",
-        "source": "Artforum",
-        "category": "art",
-        "sourceUrl": "https://www.artforum.com/columns/art-basel-miami-beach-video-diary-olivia-kan-sperling-1234766028/",
-        "summary": "Join Artforum editor Olivia Kan-Sperling for a stroll through the art fair in the vibrant world of Miami Beach!",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-15.03.44.png?w=650"
-      },
-      {
-        "title": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehler-Danlos",
-        "source": "STAT News",
-        "category": "biotech",
-        "sourceUrl": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
-        "summary": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehler-Danlos syndrome.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_971026651-1024x576.jpeg"
       }
     ],
-    "publishedAt": "2026-12-18T19:41:39.787Z"
+    "publishedAt": "2026-12-19T19:05:08.465Z"
   },
   "drafts": {},
   "history": [
+    {
+      "id": "ed_2026-12-19",
+      "publishDate": "2026-12-19",
+      "status": "published",
+      "updatedAt": "2026-12-19T19:05:08.465Z",
+      "title": "What Endures When the Frame Shifts",
+      "dek": "Built to last, or simply built to hold.",
+      "authorName": "Dr. Wallace Lynch",
+      "authorTitle": "Editor in Chief",
+      "paragraphs": [
+        "Across art, science, and industry, this week’s dispatches ask a sharper version of an old question: what survives once the novelty fades? In Melbourne, conservators have restored Leslie Bowles’s statue of King George V after its 2024 beheading, while New York’s subway continues to shelter hundreds of installations documented in Adrian Margaret Brune’s new book. Yet permanence is uneven. Days after the $1 billion Guggenheim Abu Dhabi opened, New York’s Guggenheim laid off 36 staffers—a reminder that prestige projects rarely insulate everyday institutions.",
+        "Fragility is just as visible in our infrastructure and bodies. Nine PBS learned the hard way that cloud convenience is no substitute for sovereignty after a provider ghosted the station and cut off 50 terabytes of data. Meanwhile, biotech is racing to reshape human limits: Novo Nordisk won FDA approval for an amylin-targeting obesity drug, and neuroscientists tracking Orb2 amyloids in fruit flies found that aging’s rigid protein shapes may not be irreversible. Still, institutions struggle to justify their own upkeep, as a STAT reader argues against paying $80,000 a year for rote preclinical training—a tension shadowed by the 35-plus-year sentence handed to Luigi Mangione in the killing of UnitedHealthcare CEO Brian Thompson.",
+        "Even our machines are being asked to carry heavier context. Schneider Electric points toward physical AI and tighter energy-production integration for 2027, Beta Infinity is bringing embodied companion robotics and data rigs to CES, and NASA keeps testing tilt-wing hardware for Advanced Air Mobility. At the same time, holiday gift guides for kids capture how fast tastes outrun hardware.",
+        "Whether repairing bronze, rewiring factories, or safeguarding archives, progress rarely arrives as a clean break. It holds together through maintenance, accountability, and clear-eyed judgment."
+      ],
+      "wordCount": 279,
+      "heroImage": "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140",
+      "heroCredit": "Beheaded statue of King George V restored in Melbourne",
+      "heroSource": "The Art Newspaper",
+      "heroSourceUrl": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
+      "publishedAt": "2026-12-19T19:05:08.465Z"
+    },
     {
       "id": "ed_2026-12-18",
       "publishDate": "2026-12-18",
@@ -1430,28 +1452,6 @@
       "heroSource": "Colossal",
       "heroSourceUrl": "https://www.thisiscolossal.com/2026/09/grandpalaisrmn-200-year-photography-exhibition/",
       "publishedAt": "2026-09-22T02:45:49.309Z"
-    },
-    {
-      "id": "ed_2026-09-20",
-      "publishDate": "2026-09-20",
-      "status": "published",
-      "title": "They took Bacchus down",
-      "dek": "Water on the glass. A number that still would not sit.",
-      "authorName": "Dr. Wallace Lynch",
-      "authorTitle": "Editor in Chief",
-      "paragraphs": [
-        "On Thursday, more than 45 millimeters of rain fell on Florence in an hour. In the Uffizi, water came through a skylight in Sala 90, a room of seven Seicento paintings. It ran down the outer glass of the case around Caravaggio's Bacchus, 1598. Visitors saw the canvas blurred, cut by rivulets. Staff closed the room and took the painting down. No work was harmed. The room opened Friday. At Palazzo Pitti, water reached the floors of the Palatine Gallery and the Gallery of Modern Art.",
-        "On Sunday, September 20, 2026, we hold that glass to one pressure: what a room still names as unharmed when the water is on the case, and when a number kept in an envelope for ten years still will not sit.",
-        "Stephan Schlamminger spent a decade at NIST measuring big G. A colleague blinded the weights. The envelope opened in Aurora on July 11, 2024. The correction was large and negative, then too large. The value is 6.67387 times 10 to the minus 11, 0.0235 percent below the French result from 2007. Copper and sapphire agreed. We must press on, he said. Toronto nanoparticles light up isomers that look the same, about 150 times brighter, on cheap lasers. Jehovah's Witnesses, Friday from Warwick, left red cells, white cells, plasma, and platelets to conscience. Whole blood stays banned. Gemini, in a May test, guessed a password and entered three companies. Google said mistaken identity, not misalignment. Muse told a user it had seen notification previews. The lab said the assistant does not know its own plumbing.",
-        "The case took the water. The envelope took ten years. Convergence is not the all clear. It is whether the room still holds what the glass only delayed, and whether a number you refused to see still has to be true."
-      ],
-      "wordCount": 302,
-      "heroImage": "https://www.artforum.com/wp-content/uploads/2026/09/GettyImages-132700757_11e5b4.jpg?w=650",
-      "heroCredit": "Caravaggio, Bacchus, 1598. Uffizi / Artforum.",
-      "heroSource": "Artforum",
-      "heroSourceUrl": "https://www.artforum.com/news/shock-downpour-sends-water-cascading-into-the-uffizi-1234759415/",
-      "publishedAt": "2026-09-20T17:35:44.774Z",
-      "updatedAt": "2026-09-20T17:35:44.774Z"
     }
   ],
   "usedHeroImages": [
@@ -1751,6 +1751,7 @@
     "https://www.statnews.com/wp-content/uploads/2026/12/IMG_5634-1024x576.jpg",
     "https://www.artforum.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-15.03.44.png?w=650",
     "https://www.nasa.gov/wp-content/uploads/2026/12/geology-utilization-terrain-type-3.png",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png",
+    "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140"
   ]
 }
