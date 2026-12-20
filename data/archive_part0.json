@@ -1,61 +1,61 @@
 [
   {
-    "batchId": "auto_2026-12-20T09-46",
-    "scannedAt": "2026-12-20T09:46:43.804Z",
+    "batchId": "auto_2026-12-20T16-22",
+    "scannedAt": "2026-12-20T16:22:45.171Z",
     "items": [
       {
-        "id": "auto_2026-12-20T09-46_1",
+        "id": "auto_2026-12-20T16-22_1",
         "rank": 1,
-        "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-        "category": "space",
-        "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=566&h=1024&fit=clip",
-        "source": "NASA",
-        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-20T09-46_2",
-        "rank": 2,
-        "title": "GXO installs 38 Locus Robotics robots to support Reebok’s European operations",
+        "title": "Punky Tiger Labs demonstrates humanoid robot with persistent memory",
         "category": "robotics",
-        "summary": "GXO Logistics has installed a fleet of 38 autonomous mobile robots from Locus Robotics at its Roermond logistics site in the Netherlands to support the European operations of sportswear and footwear brand Reebok. The…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Locus-Robotics-x-GXO.jpg",
+        "summary": "Punky Tiger Labs, an artificial intelligence software developer based in Burbank, California, has demonstrated a humanoid robot running its ELIOT software with the ability to retain information from earlier…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Punky-Tiger-Labs-1.jpg",
         "source": "Robotics & Automation News",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/19/gxo-installs-38-locus-robotics-robots-to-support-reeboks-european-operations/109083/",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/20/punky-tiger-labs-demonstrates-humanoid-robot-with-persistent-memory/109123/",
         "fromX": false
       },
       {
-        "id": "auto_2026-12-20T09-46_3",
-        "rank": 3,
-        "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+        "id": "auto_2026-12-20T16-22_2",
+        "rank": 2,
+        "title": "Sonos’ original Ace headphones are a great buy at $120 off",
         "category": "general",
-        "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
-        "source": "BBC Technology",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+        "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "source": "The Verge",
+        "sourceUrl": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
         "fromX": false
       },
       {
-        "id": "auto_2026-12-20T09-46_4",
-        "rank": 4,
-        "title": "Beheaded statue of King George V restored in Melbourne",
-        "category": "art",
-        "summary": "Leslie Bowles’s statue of the monarch had its head cut off during a spate of attacks on monuments to colonial figures in 2024",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140",
-        "source": "The Art Newspaper",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-20T09-46_5",
-        "rank": 5,
-        "title": "Virtual Body Helps Brain Models Decode Motor Control",
+        "id": "auto_2026-12-20T16-22_3",
+        "rank": 3,
+        "title": "Two Ideals Shape How Young Adults View the Ideal Male Body",
         "category": "neuroscience",
-        "summary": "Most computer models of the motor cortex train in isolation without ever moving a limb. The new open-source muSim framework pairs an artificial neural network with a physics-simulated monkey or mouse arm, accurately…",
-        "image": "https://neurosciencenews.com/files/2026/12/virtual-body-motor-control-neuroscience-1155x770.jpg",
+        "summary": "Western-style muscularity isn't the only standard shaping how young adults judge male attractiveness. Researchers surveyed 80 Chinese university students across 45 appearance traits and identified two distinct ideals:…",
+        "image": "https://neurosciencenews.com/files/2026/12/Culture-Reshapes-Male-Body-Dissatisfaction-1155x770.jpg",
         "source": "Neuroscience News",
-        "sourceUrl": "https://neurosciencenews.com/virtual-body-motor-control-neurotech-32506/",
+        "sourceUrl": "https://neurosciencenews.com/body-image-junxiu-attraction-32507/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-20T16-22_4",
+        "rank": 4,
+        "title": "Opinion: What do students gain from the first two years of medical school?",
+        "category": "biotech",
+        "summary": "“Medical schools need to make a more convincing argument that two years of rote memorization is worth $80,000 per year,” writes a reader.",
+        "image": "https://www.statnews.com/wp-content/uploads/2023/11/LettersToEditor_v2_Illustration_MollyFerguson_112723-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-20T16-22_5",
+        "rank": 5,
+        "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+        "category": "space",
+        "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
         "fromX": false
       }
     ]
