@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-21T02-47",
+    "scannedAt": "2026-12-21T02:47:13.422Z",
+    "items": [
+      {
+        "id": "auto_2026-12-21T02-47_1",
+        "rank": 1,
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "category": "general",
+        "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "source": "The Verge",
+        "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-21T02-47_2",
+        "rank": 2,
+        "title": "Nexxis raises A$10.5 million to expand industrial inspection robotics business",
+        "category": "robotics",
+        "summary": "Australian industrial robotics company Nexxis has raised A$10.5 million (approximately US$6.8 million) to expand its fleet of inspection and maintenance robots, increase manufacturing capacity and accelerate its…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/nexxis-maintenance-robots-1.jpg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/20/nexxis-raises-a10-5-million-to-expand-industrial-inspection-robotics-business/109171/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-21T02-47_3",
+        "rank": 3,
+        "title": "Two Ideals Shape How Young Adults View the Ideal Male Body",
+        "category": "neuroscience",
+        "summary": "Western-style muscularity isn't the only standard shaping how young adults judge male attractiveness. Researchers surveyed 80 Chinese university students across 45 appearance traits and identified two distinct ideals:…",
+        "image": "https://neurosciencenews.com/files/2026/12/Culture-Reshapes-Male-Body-Dissatisfaction-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/body-image-junxiu-attraction-32507/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-21T02-47_4",
+        "rank": 4,
+        "title": "Opinion: What do students gain from the first two years of medical school?",
+        "category": "biotech",
+        "summary": "“Medical schools need to make a more convincing argument that two years of rote memorization is worth $80,000 per year,” writes a reader.",
+        "image": "https://www.statnews.com/wp-content/uploads/2023/11/LettersToEditor_v2_Illustration_MollyFerguson_112723-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-21T02-47_5",
+        "rank": 5,
+        "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+        "category": "space",
+        "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-20T22-54",
     "scannedAt": "2026-12-20T22:54:40.598Z",
     "items": [
@@ -3605,67 +3666,6 @@
         "isEditorialArchive": true,
         "publishDate": "2026-11-02",
         "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-11-01T23-09",
-    "scannedAt": "2026-11-01T23:09:42.720Z",
-    "items": [
-      {
-        "id": "auto_2026-11-01T23-09_1",
-        "rank": 1,
-        "title": "NASA hopes the commercial space industry can help save Hubble",
-        "category": "general",
-        "summary": "Gravity is a cruel mistress, slowly dragging the famed telescope ever closer to its ultimate demise with every day. Hubble is in no immediate danger of burning up in the Earth's atmosphere, but its time will run out in…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/13237317/PIA18165_large.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "source": "The Verge",
-        "sourceUrl": "https://www.theverge.com/science/1024239/nasa-commercial-space-save-hubble",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-01T23-09_2",
-        "rank": 2,
-        "title": "Common pesticide linked to 2.5 times the risk of Parkinson’s disease",
-        "category": "neuroscience",
-        "summary": "A UCLA study found that long-term exposure to a common pesticide was linked to more than 2.5 times the risk of Parkinson's disease. Scientists also uncovered how the chemical damages brain cells and identified a…",
-        "image": "https://www.sciencedaily.com/images/1920/parkinsons-disease-neuroscience-body-movement-disorder.webp",
-        "source": "ScienceDaily",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/10/261031013035.htm",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-01T23-09_3",
-        "rank": 3,
-        "title": "Scientists say a forgotten particle may explain why the universe exists",
-        "category": "space",
-        "summary": "A mysterious particle overlooked for decades may hold the key to why matter survived the Big Bang, allowing stars, planets, and life to exist. Scientists believe this forgotten neutrino reshaped the early universe and…",
-        "image": "https://www.sciencedaily.com/images/1920/high-energy-atomic-particle-physics.webp",
-        "source": "ScienceDaily",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/10/261031221201.htm",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-01T23-09_4",
-        "rank": 4,
-        "title": "The Art of Red Tape: On Mary Ellen Carroll",
-        "category": "art",
-        "summary": "On the Conceptual artist's daredevil antics and bureaucratic maneuvers",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/10/ContemporaryArtsMuseumHouston_1___.jpg?w=650",
-        "source": "Artforum",
-        "sourceUrl": "https://www.artforum.com/columns/kat-herriman-mary-ellen-carroll-1234762509/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-01T23-09_5",
-        "rank": 5,
-        "title": "STAT+: The 4 biggest ways the midterms could change health policy, according to policymakers, lobbyists, and experts",
-        "category": "biotech",
-        "summary": "No matter what happens on Election Day, the midterms will have sweeping implications for American health care. More than two dozen experts on what could come next.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/10/GettyImages-2278723692-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/10/31/midterm-election-tipping-point-healthcare-policy/?utm_campaign=rss",
-        "fromX": false
       }
     ]
   }
