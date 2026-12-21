@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-12-19",
+    "scannedAt": "2026-12-19T19:05:08.465Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-19",
+        "rank": 0,
+        "title": "What Endures When the Frame Shifts",
+        "category": "editorial",
+        "summary": "Built to last, or simply built to hold.",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-19.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-19",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-21T02-47",
     "scannedAt": "2026-12-21T02:47:13.422Z",
     "items": [

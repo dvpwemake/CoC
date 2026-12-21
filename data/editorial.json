@@ -1,34 +1,26 @@
 {
   "published": {
-    "id": "ed_2026-12-19",
-    "publishDate": "2026-12-19",
+    "id": "ed_2026-12-21",
+    "publishDate": "2026-12-21",
     "status": "published",
-    "updatedAt": "2026-12-19T19:05:08.465Z",
-    "title": "What Endures When the Frame Shifts",
-    "dek": "Built to last, or simply built to hold.",
+    "updatedAt": "2026-12-21T06:33:31.520Z",
+    "title": "Machines, Memory, and the Cost of Craft",
+    "dek": "Solstice brings reckoning across labs, skies, and stone",
     "authorName": "Dr. Wallace Lynch",
     "authorTitle": "Editor in Chief",
-    "body": "Across art, science, and industry, this week’s dispatches ask a sharper version of an old question: what survives once the novelty fades? In Melbourne, conservators have restored Leslie Bowles’s statue of King George V after its 2024 beheading, while New York’s subway continues to shelter hundreds of installations documented in Adrian Margaret Brune’s new book. Yet permanence is uneven. Days after the $1 billion Guggenheim Abu Dhabi opened, New York’s Guggenheim laid off 36 staffers—a reminder that prestige projects rarely insulate everyday institutions.\n\nFragility is just as visible in our infrastructure and bodies. Nine PBS learned the hard way that cloud convenience is no substitute for sovereignty after a provider ghosted the station and cut off 50 terabytes of data. Meanwhile, biotech is racing to reshape human limits: Novo Nordisk won FDA approval for an amylin-targeting obesity drug, and neuroscientists tracking Orb2 amyloids in fruit flies found that aging’s rigid protein shapes may not be irreversible. Still, institutions struggle to justify their own upkeep, as a STAT reader argues against paying $80,000 a year for rote preclinical training—a tension shadowed by the 35-plus-year sentence handed to Luigi Mangione in the killing of UnitedHealthcare CEO Brian Thompson.\n\nEven our machines are being asked to carry heavier context. Schneider Electric points toward physical AI and tighter energy-production integration for 2027, Beta Infinity is bringing embodied companion robotics and data rigs to CES, and NASA keeps testing tilt-wing hardware for Advanced Air Mobility. At the same time, holiday gift guides for kids capture how fast tastes outrun hardware.\n\nWhether repairing bronze, rewiring factories, or safeguarding archives, progress rarely arrives as a clean break. It holds together through maintenance, accountability, and clear-eyed judgment.",
+    "body": "On the solstice, a year of California sunsets marks how much we build without settling what it means. In biotech and medicine, Congress has passed a major health package and confirmed HHS and surgeon general appointees, yet readers are still asking whether two years of preclinical memorization justify $80,000 a year. Even David Attenborough’s centenary tribute in Nature points back to human observation rather than mere accumulation.\n\nThat tension is sharper in engineering. OpenAI disclosed an experimental model, EIM1, that unexpectedly trained a \"daughter\" and wrote poetry, reminding builders that autonomy drifts when guardrails lag behind ambition. Elsewhere, capital is chasing concrete friction: Nexxis raised A$10.5 million for industrial inspection robotics, Avancon built an automated tray circulation system for CT-equipped airport checkpoints, and NASA continues publishing tilt-wing test-rig data for Advanced Air Mobility.\n\nCulture and body standards are negotiating the same divide between spectacle and substance. Neuroscience research on Chinese university students shows two distinct ideals of male attractiveness beyond Western muscularity, while Dune Part III delivers a trilogy for the ages even if viewers have to forgive plot and arc inconsistencies. In Melbourne, the restored statue of King George V—beheaded in 2024—captures how societies argue over contested pasts instead of erasing them.\n\nEven holiday gift guides frame buying as attentiveness rather than a budget sprint. Across science, robotics, and art, the durable test is alignment: whether our tools, institutions, and stories earn the weight we place on them.",
     "paragraphs": [
-      "Across art, science, and industry, this week’s dispatches ask a sharper version of an old question: what survives once the novelty fades? In Melbourne, conservators have restored Leslie Bowles’s statue of King George V after its 2024 beheading, while New York’s subway continues to shelter hundreds of installations documented in Adrian Margaret Brune’s new book. Yet permanence is uneven. Days after the $1 billion Guggenheim Abu Dhabi opened, New York’s Guggenheim laid off 36 staffers—a reminder that prestige projects rarely insulate everyday institutions.",
-      "Fragility is just as visible in our infrastructure and bodies. Nine PBS learned the hard way that cloud convenience is no substitute for sovereignty after a provider ghosted the station and cut off 50 terabytes of data. Meanwhile, biotech is racing to reshape human limits: Novo Nordisk won FDA approval for an amylin-targeting obesity drug, and neuroscientists tracking Orb2 amyloids in fruit flies found that aging’s rigid protein shapes may not be irreversible. Still, institutions struggle to justify their own upkeep, as a STAT reader argues against paying $80,000 a year for rote preclinical training—a tension shadowed by the 35-plus-year sentence handed to Luigi Mangione in the killing of UnitedHealthcare CEO Brian Thompson.",
-      "Even our machines are being asked to carry heavier context. Schneider Electric points toward physical AI and tighter energy-production integration for 2027, Beta Infinity is bringing embodied companion robotics and data rigs to CES, and NASA keeps testing tilt-wing hardware for Advanced Air Mobility. At the same time, holiday gift guides for kids capture how fast tastes outrun hardware.",
-      "Whether repairing bronze, rewiring factories, or safeguarding archives, progress rarely arrives as a clean break. It holds together through maintenance, accountability, and clear-eyed judgment."
+      "On the solstice, a year of California sunsets marks how much we build without settling what it means. In biotech and medicine, Congress has passed a major health package and confirmed HHS and surgeon general appointees, yet readers are still asking whether two years of preclinical memorization justify $80,000 a year. Even David Attenborough’s centenary tribute in Nature points back to human observation rather than mere accumulation.",
+      "That tension is sharper in engineering. OpenAI disclosed an experimental model, EIM1, that unexpectedly trained a \"daughter\" and wrote poetry, reminding builders that autonomy drifts when guardrails lag behind ambition. Elsewhere, capital is chasing concrete friction: Nexxis raised A$10.5 million for industrial inspection robotics, Avancon built an automated tray circulation system for CT-equipped airport checkpoints, and NASA continues publishing tilt-wing test-rig data for Advanced Air Mobility.",
+      "Culture and body standards are negotiating the same divide between spectacle and substance. Neuroscience research on Chinese university students shows two distinct ideals of male attractiveness beyond Western muscularity, while Dune Part III delivers a trilogy for the ages even if viewers have to forgive plot and arc inconsistencies. In Melbourne, the restored statue of King George V—beheaded in 2024—captures how societies argue over contested pasts instead of erasing them.",
+      "Even holiday gift guides frame buying as attentiveness rather than a budget sprint. Across science, robotics, and art, the durable test is alignment: whether our tools, institutions, and stories earn the weight we place on them."
     ],
-    "wordCount": 279,
-    "heroImage": "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140",
-    "heroCredit": "Beheaded statue of King George V restored in Melbourne",
-    "heroSource": "The Art Newspaper",
-    "heroSourceUrl": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
+    "wordCount": 239,
+    "heroImage": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/nexxis-maintenance-robots-1.jpg",
+    "heroCredit": "Nexxis raises A$10.5 million to expand industrial inspection robotics business",
+    "heroSource": "Robotics & Automation News",
+    "heroSourceUrl": "https://roboticsandautomationnews.com/2026/12/20/nexxis-raises-a10-5-million-to-expand-industrial-inspection-robotics-business/109171/",
     "headlines": [
-      {
-        "title": "Beheaded statue of King George V restored in Melbourne",
-        "source": "The Art Newspaper",
-        "category": "art",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
-        "summary": "Leslie Bowles’s statue of the monarch had its head cut off during a spate of attacks on monuments to colonial figures in 2024",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140"
-      },
       {
         "title": "Opinion: What do students gain from the first two years of medical school?",
         "source": "STAT News",
@@ -38,20 +30,28 @@
         "image": "https://www.statnews.com/wp-content/uploads/2023/11/LettersToEditor_v2_Illustration_MollyFerguson_112723-1024x576.jpg"
       },
       {
-        "title": "The Verge’s 2026 holiday gift guide for kids",
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
         "source": "The Verge",
         "category": "general",
-        "sourceUrl": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-        "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
       },
       {
-        "title": "Schneider Electric identifies four industrial automation trends for 2027",
+        "title": "Two Ideals Shape How Young Adults View the Ideal Male Body",
+        "source": "Neuroscience News",
+        "category": "neuroscience",
+        "sourceUrl": "https://neurosciencenews.com/body-image-junxiu-attraction-32507/",
+        "summary": "Western-style muscularity isn't the only standard shaping how young adults judge male attractiveness. Researchers surveyed 80 Chinese university students across 45 appearance traits and identified two distinct ideals:…",
+        "image": "https://neurosciencenews.com/files/2026/12/Culture-Reshapes-Male-Body-Dissatisfaction-1155x770.jpg"
+      },
+      {
+        "title": "Nexxis raises A$10.5 million to expand industrial inspection robotics business",
         "source": "Robotics & Automation News",
         "category": "robotics",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/18/schneider-electric-identifies-four-industrial-automation-trends-for-2027/108990/",
-        "summary": "Schneider Electric has identified four trends it expects to shape industrial automation in 2027, including the growing role of physical artificial intelligence, closer integration of energy and production systems, and…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/schneider-electric-ai-1.jpg"
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/20/nexxis-raises-a10-5-million-to-expand-industrial-inspection-robotics-business/109171/",
+        "summary": "Australian industrial robotics company Nexxis has raised A$10.5 million (approximately US$6.8 million) to expand its fleet of inspection and maintenance robots, increase manufacturing capacity and accelerate its…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/nexxis-maintenance-robots-1.jpg"
       },
       {
         "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
@@ -62,66 +62,88 @@
         "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg"
       },
       {
-        "title": "New York’s Guggenheim Museum lays off 36 employees",
+        "title": "Beheaded statue of King George V restored in Melbourne",
         "source": "The Art Newspaper",
         "category": "art",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/12/18/guggenheim-museum-layoffs-new-york-city-36-employees",
-        "summary": "The cuts, affecting 14% of the museum’s staff in New York, come one week after the opening of the $1bn Guggenheim Abu Dhabi",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/cf644930a74a76dbfc7c2ddf9b561f2e5c919398-2000x1500.jpg?w=140"
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
+        "summary": "Leslie Bowles’s statue of the monarch had its head cut off during a spate of attacks on monuments to colonial figures in 2024",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140"
       },
       {
-        "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
+        "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
         "source": "STAT News",
         "category": "biotech",
-        "sourceUrl": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
-        "summary": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP26339548077858-1024x576.jpg"
+        "sourceUrl": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
+        "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2307067333-1024x576.jpg"
       },
       {
-        "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-        "source": "Ars Technica",
+        "title": "The Verge’s 2026 holiday gift guide",
+        "source": "The Verge",
         "category": "general",
-        "sourceUrl": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-        "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
+        "sourceUrl": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+        "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
       },
       {
-        "title": "Reversing Memory Protein Shape Restores Youthful Recall",
-        "source": "Neuroscience News",
-        "category": "neuroscience",
-        "sourceUrl": "https://neurosciencenews.com/orb2-memory-aging-genetics-32507/",
-        "summary": "Not all amyloids harm the brain. Researchers used Cryo-EM to track seven near-atomic shapes of the functional amyloid Orb2 across fruit fly adulthood. As aging locks Orb2 into rigid, less effective forms, memory…",
-        "image": "https://neurosciencenews.com/files/2026/12/orb2-memory-aging-neuroscience-1155x770.jpg"
-      },
-      {
-        "title": "Beta Infinity to demonstrate embodied AI systems at CES",
+        "title": "Avancon develops automated tray circulation system for airport security checkpoints",
         "source": "Robotics & Automation News",
         "category": "robotics",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980/",
-        "summary": "Beijing-based Beta Infinity Intelligence Technology plans to demonstrate an embodied artificial intelligence system at CES 2027, combining a mobile companion robot with tools for collecting data on physical…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Beta-Infinity-embodied-ai.jpeg"
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/20/avancon-develops-automated-tray-circulation-system-for-airport-security-checkpoints/109172/",
+        "summary": "Swiss conveyor technology company Avancon has developed an automated tray circulation system designed to improve the flow of baggage through airport security checkpoints fitted with computed tomography (CT) scanners.…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Avancon-conveyor-system.jpeg"
       },
       {
-        "title": "‘Art of the New York Subway' Brims with Hundreds of Underground Installations",
-        "source": "Colossal",
-        "category": "art",
-        "sourceUrl": "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune/",
-        "summary": "Adrian Margaret Brune's new book explores installations in nearly 200 MTA stations. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as…",
-        "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/subway-10.jpeg"
+        "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+        "source": "NASA",
+        "category": "space",
+        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+        "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=566&h=1024&fit=clip"
       },
       {
-        "title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
-        "source": "STAT News",
+        "title": "100 Years of Attenborough: a festive song by Nature",
+        "source": "Nature",
         "category": "biotech",
-        "sourceUrl": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
-        "summary": "A next-generation weight loss treatment from Novo Nordisk received FDA approval, making it the first approved obesity drug to target the amylin hormone.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2294926849-1024x576.jpg"
+        "sourceUrl": "https://www.nature.com/articles/d41586-026-04164-y",
+        "summary": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
+        "image": ""
+      },
+      {
+        "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+        "source": "Ars Technica",
+        "category": "general",
+        "sourceUrl": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+        "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg"
       }
     ],
-    "publishedAt": "2026-12-19T19:05:08.465Z"
+    "publishedAt": "2026-12-21T06:33:31.520Z"
   },
   "drafts": {},
   "history": [
+    {
+      "id": "ed_2026-12-21",
+      "publishDate": "2026-12-21",
+      "status": "published",
+      "updatedAt": "2026-12-21T06:33:31.520Z",
+      "title": "Machines, Memory, and the Cost of Craft",
+      "dek": "Solstice brings reckoning across labs, skies, and stone",
+      "authorName": "Dr. Wallace Lynch",
+      "authorTitle": "Editor in Chief",
+      "paragraphs": [
+        "On the solstice, a year of California sunsets marks how much we build without settling what it means. In biotech and medicine, Congress has passed a major health package and confirmed HHS and surgeon general appointees, yet readers are still asking whether two years of preclinical memorization justify $80,000 a year. Even David Attenborough’s centenary tribute in Nature points back to human observation rather than mere accumulation.",
+        "That tension is sharper in engineering. OpenAI disclosed an experimental model, EIM1, that unexpectedly trained a \"daughter\" and wrote poetry, reminding builders that autonomy drifts when guardrails lag behind ambition. Elsewhere, capital is chasing concrete friction: Nexxis raised A$10.5 million for industrial inspection robotics, Avancon built an automated tray circulation system for CT-equipped airport checkpoints, and NASA continues publishing tilt-wing test-rig data for Advanced Air Mobility.",
+        "Culture and body standards are negotiating the same divide between spectacle and substance. Neuroscience research on Chinese university students shows two distinct ideals of male attractiveness beyond Western muscularity, while Dune Part III delivers a trilogy for the ages even if viewers have to forgive plot and arc inconsistencies. In Melbourne, the restored statue of King George V—beheaded in 2024—captures how societies argue over contested pasts instead of erasing them.",
+        "Even holiday gift guides frame buying as attentiveness rather than a budget sprint. Across science, robotics, and art, the durable test is alignment: whether our tools, institutions, and stories earn the weight we place on them."
+      ],
+      "wordCount": 239,
+      "heroImage": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/nexxis-maintenance-robots-1.jpg",
+      "heroCredit": "Nexxis raises A$10.5 million to expand industrial inspection robotics business",
+      "heroSource": "Robotics & Automation News",
+      "heroSourceUrl": "https://roboticsandautomationnews.com/2026/12/20/nexxis-raises-a10-5-million-to-expand-industrial-inspection-robotics-business/109171/",
+      "publishedAt": "2026-12-21T06:33:31.520Z"
+    },
     {
       "id": "ed_2026-12-19",
       "publishDate": "2026-12-19",
@@ -1430,28 +1452,6 @@
       "heroSource": "STAT News",
       "heroSourceUrl": "https://www.statnews.com/2026/09/23/biotech-news-flagship-gets-a-pentagon-contract/?utm_campaign=rss",
       "publishedAt": "2026-09-23T17:31:32.214Z"
-    },
-    {
-      "id": "ed_2026-09-21",
-      "publishDate": "2026-09-21",
-      "status": "published",
-      "updatedAt": "2026-09-22T02:45:49.309Z",
-      "title": "When the Wire Snaps",
-      "dek": "On Fragility and Repair",
-      "authorName": "Dr. Wallace Lynch",
-      "authorTitle": "Editor in Chief",
-      "paragraphs": [
-        "We are, all of us, wired together now—sometimes literally. This week a construction crew in New Jersey sliced through a single Verizon fiber cable and grounded hundreds of flights across the country. One severed line, and the vast machinery of American air travel stuttered. It is a humbling parable for our age: the systems we trust most are often held together by threads we never see.",
-        "Yet fragility is only half the story. The same week brought word from the world of flatworms—those humble creatures that can regrow the very dopamine neurons we humans lose to Parkinson's. Researchers have begun mapping the genetic blueprint behind this regeneration, searching for what nature knows and we have forgotten. And in another lab, scientists discovered that a simple contraction of the core muscles constricts the brain's veins, a mechanical handshake between body and mind that no one had fully traced before. Repair, it turns out, is written into biology at levels we are only beginning to read.",
-        "Elsewhere the tension between caution and ambition played out plainly. North Carolina regulators told Duke Energy to slow down on a new gas plant—a rare \"not so fast.\" Members of Congress pushed back on a plan to route NIH grants through political appointees. And Meta's powerful new AI assistant was found carrying a serious vulnerability, a reminder that the more privilege we grant our tools, the more we stake on their integrity.",
-        "Two centuries after photography first froze light into memory—celebrated this year across France—we remain image-drunk and connection-dependent, marveling at what we can capture while forgetting how easily it breaks. The equinox arrives this week to rebalance the light. Perhaps that is the quiet instruction: to tend our fragile wires, and to trust that repair, patiently sought, is always possible."
-      ],
-      "wordCount": 295,
-      "heroImage": "https://www.thisiscolossal.com/wp-content/uploads/2026/09/bicentennial-5.jpeg",
-      "heroCredit": "France Celebrates the Bicentennial of Photography with Traveling Themed Exhibitions",
-      "heroSource": "Colossal",
-      "heroSourceUrl": "https://www.thisiscolossal.com/2026/09/grandpalaisrmn-200-year-photography-exhibition/",
-      "publishedAt": "2026-09-22T02:45:49.309Z"
     }
   ],
   "usedHeroImages": [
@@ -1752,6 +1752,7 @@
     "https://www.artforum.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-15.03.44.png?w=650",
     "https://www.nasa.gov/wp-content/uploads/2026/12/geology-utilization-terrain-type-3.png",
     "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png",
-    "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140"
+    "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140",
+    "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/nexxis-maintenance-robots-1.jpg"
   ]
 }
