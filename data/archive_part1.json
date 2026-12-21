@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-11-02",
+    "scannedAt": "2026-11-02T19:49:54.537Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-11-02",
+        "rank": 0,
+        "title": "The Agentic Web Arrives as Comedians Roast the Chatbots",
+        "category": "editorial",
+        "summary": "Automation expands across industries while creators push back through humor.",
+        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/10/MAIN-top.jpg?resize=1200,600",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-11-02.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-11-02",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-11-01T23-09",
     "scannedAt": "2026-11-01T23:09:42.720Z",
     "items": [
@@ -3523,67 +3543,6 @@
         "isEditorialArchive": true,
         "publishDate": "2026-09-15",
         "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-09-14T22-47",
-    "scannedAt": "2026-09-14T22:47:14.457Z",
-    "items": [
-      {
-        "id": "auto_2026-09-14T22-47_1",
-        "rank": 1,
-        "title": "Nvidia’s Jensen Huang Gets Onstage Call From Trump, Who Dismissed A.I. Safety Concerns",
-        "category": "general",
-        "summary": "Mr. Trump called Jensen Huang, Nvidia’s chief executive, while Mr. Huang was onstage in Los Angeles and criticized calls to slow down and regulate A.I.",
-        "image": "https://static01.nyt.com/images/2026/09/14/multimedia/14biz-ai-safety-talk-lhzk/14biz-ai-safety-talk-lhzk-mediumSquareAt3X.jpg",
-        "source": "NYT Technology",
-        "sourceUrl": "https://www.nytimes.com/2026/09/14/technology/trump-ai-safety-jensen-huang.html",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-14T22-47_2",
-        "rank": 2,
-        "title": "Judge blocks Trump administration plans to limit visa length for grad students, postdocs",
-        "category": "biotech",
-        "summary": "A federal judge halted a Trump administration plan to place a four-year cap on the kinds of visas used by graduate students and postdocs",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/02/AdobeStock_228699575-1024x576.jpeg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/09/14/court-halts-dhs-visa-limits-foreign-scholars/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-14T22-47_3",
-        "rank": 3,
-        "title": "California moves to cut red tape for heat pumps, solar, and more",
-        "category": "energy",
-        "summary": "Californians could soon find it easier and cheaper to install rooftop solar, home batteries, and energy-saving heat pumps and heat-pump water heaters. Late last month, the state Legislature passed two…",
-        "image": "https://img.canarymedia.com/content/uploads/Solar-installer-on-roof-Corona-California_GettyImages-957099610.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=993372a0d8efafee7b309001d1cb755e",
-        "source": "Canary Media",
-        "sourceUrl": "https://www.canarymedia.com/articles/heat-pumps/california-to-cut-red-tape-heat-pumps-solar",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-14T22-47_4",
-        "rank": 4,
-        "title": "NBA star Karl-Anthony Towns and model Jordyn Woods to curate Sotheby’s auction.",
-        "category": "art",
-        "summary": "Six-time NBA All-Star Karl-Anthony Towns and entrepreneur and model Jordyn Woods will curate the latest edition of Sotheby’s Contemporary Curated auction, bringing their shared perspective as collectors to the biannual…",
-        "image": "https://artsy-media-uploads.s3.amazonaws.com/-3YKZ5V8N5n8fEx7DjGLDA%2FKarl-Anthony+Towns+and+Jordyn+Woods_Photographs+by+Rick+Wenner+for+Sotheby%27s_9_1500x1000.jpg",
-        "source": "Artsy",
-        "sourceUrl": "https://www.artsy.net/article/artsy-editorial-nba-star-karl-anthony-towns-model-jordyn-woods-curate-sothebys-auction",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-14T22-47_5",
-        "rank": 5,
-        "title": "The AI industry has taken a doomer turn. What now?",
-        "category": "ai",
-        "summary": "This story appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. This weekend, Dario Amodei, CEO of Anthropic, posted an essay calling for a brake on the…",
-        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/260911_AIAlgo.jpg?resize=1200,600",
-        "source": "MIT Technology Review",
-        "sourceUrl": "https://www.technologyreview.com/2026/09/14/1144048/the-ai-industry-has-taken-a-doomer-turn-what-now/",
-        "fromX": false
       }
     ]
   }
