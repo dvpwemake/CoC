@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-22T04-28",
+    "scannedAt": "2026-12-22T04:28:09.812Z",
+    "items": [
+      {
+        "id": "auto_2026-12-22T04-28_1",
+        "rank": 1,
+        "title": "US passes bill to ban prediction market bets on death and war",
+        "category": "general",
+        "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+        "source": "BBC Technology",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-22T04-28_2",
+        "rank": 2,
+        "title": "New documentary gives inside view of Cuban artists’ fight for freedom of expression",
+        "category": "art",
+        "summary": "“#SOSCUBA”, which recently had its world premiere in New York, follows the artist Luis Manuel Otero Alcántara and the rapper Maykel Osorbo as they protest and are imprisoned by the Cuban regime",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/df7648737a2a5dcfac9bee6cdfb953ed1c67049b-2000x911.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/21/soscuba-documentary-freedom-of-expression-artistic-censorship-cuba",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-22T04-28_3",
+        "rank": 3,
+        "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+        "category": "space",
+        "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale…",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
+        "source": "NASA",
+        "sourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-22T04-28_4",
+        "rank": 4,
+        "title": "Xsens integrates motion capture technology with Nvidia's humanoid robot training platform",
+        "category": "robotics",
+        "summary": "Xsens, a Dutch developer of wearable motion capture technology, has introduced an integration with Nvidia Isaac Capture to help robotics developers collect and use human movement data for humanoid robot training. The…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Xsens-Link-and-Unitree-robot-1.png",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/21/xsens-integrates-motion-capture-technology-with-nvidias-humanoid-robot-training-platform/109247/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-22T04-28_5",
+        "rank": 5,
+        "title": "Trump DOE reinstates $189M award for clean cement startup",
+        "category": "energy",
+        "summary": "The Trump administration has reinstated a $189 million grant to the clean cement startup Brimstone — about 1.5 years after the Department of Energy began gutting billions of dollars in federal awards for industrial…",
+        "image": "https://img.canarymedia.com/content/uploads/Brimstone_Cement.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=bb9157fa4270a5328e18d4bae0d643ef",
+        "source": "Canary Media",
+        "sourceUrl": "https://www.canarymedia.com/articles/clean-industry/trump-doe-reinstates-brimstone-climate-award",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-21T20-28",
     "scannedAt": "2026-12-21T20:28:45.856Z",
     "items": [
