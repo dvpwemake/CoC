@@ -1,65 +1,105 @@
 {
   "published": {
-    "id": "ed_2026-12-21",
-    "publishDate": "2026-12-21",
+    "id": "ed_2026-12-22",
+    "publishDate": "2026-12-22",
     "status": "published",
-    "updatedAt": "2026-12-21T18:06:06.994Z",
-    "title": "Borders, Lenses, and What Holds",
-    "dek": "Framing power after federal retreats",
+    "updatedAt": "2026-12-22T05:13:24.309Z",
+    "title": "Thresholds of Consent and Craft",
+    "dek": "Drawing lines where markets, bodies, and memory collide",
     "authorName": "Dr. Wallace Lynch",
     "authorTitle": "Editor in Chief",
-    "body": "Institutions are being asked to hold together even as their outer supports shift. In industrial energy, after two years of federal program rollbacks under the Trump administration, states are writing their own blueprints to decarbonize factories—just as Swiss firm Avancon builds automated tray circulation to keep CT-equipped airport checkpoints moving. In health, Congress has passed a major package and confirmed HHS and surgeon general appointees, while commentators argue that philanthropy and institutions must still defend medical education rooted in equity.\n\nThat question of what gets preserved—and at what price—runs straight through culture and optics. In Melbourne, the restored statue of King George V, beheaded in 2024, shows how civic memory survives friction rather than erasure. Meanwhile, Artsy buyers confronting custom framing costs are forced to decide which materials actually protect a work, a reminder that containers shape value long before display.\n\nEveryday life is also losing its quiet margins. WIRED warns that smart glasses are only one piece of a wider wearable surveillance web, even as The Verge’s holiday guide insists gifts should reflect attention rather than a spending cap. Outside those rooms, Nature’s centenary tribute to David Attenborough and NASA’s views of NGC 1365 and a year of California sunsets offer a wider horizon.\n\nWhether governing heavy industry, classrooms, or monuments, durability rarely comes from standing still. It comes from choosing the right frame—and knowing when the frame itself needs to change.",
+    "body": "Power rarely announces its limits until someone tests them. In Washington, lawmakers moved to ban prediction-market wagers on death and war after controversial contracts drew scrutiny, while Congress passed a sweeping health package and confirmed HHS and surgeon general appointees. Energy policy is equally uneven: the Department of Energy reinstated a $189 million grant for clean-cement startup Brimstone roughly a year and a half after gutting billions in industrial climate awards.\n\nBiology and machines are forcing parallel reckonings over what counts as protection. Neuroscientists have mapped a clearer molecular path behind APOE2’s shield against Alzheimer’s via the translation factor EIF4A1, even as robotics accelerates mimicry—exemplified by Xsens integrating wearable motion capture with Nvidia’s Isaac Capture to train humanoid machines on human movement. Off-world, Curiosity is imaging sediment at Mars’s Valle Grande while SpaceX rolls Super Heavy Booster 24 toward Launch Complex 39A in Florida.\n\nCulture holds the receipts that balance sheets and telemetry ignore. The documentary #SOSCUBA tracks Luis Manuel Otero Alcántara and Maykel Osorbo as dissent meets imprisonment in Cuba, and Melbourne’s restored statue of King George V—beheaded in 2024—shows civic disputes enduring rather than disappearing. By contrast, Poh Sin Studio’s First Light pavilion uses steel and iridescent acrylic to turn refraction into shared space, much like WIRED’s holiday tech guide asks buyers to treat gifts as judgment rather than scale.\n\nWhether entrepreneurs expand customer bases or states debate industrial mandates, progress is judged by restraint. Markets can price almost anything, and code can copy almost any gesture, yet legitimacy still depends on deciding what must remain off-limits.",
     "paragraphs": [
-      "Institutions are being asked to hold together even as their outer supports shift. In industrial energy, after two years of federal program rollbacks under the Trump administration, states are writing their own blueprints to decarbonize factories—just as Swiss firm Avancon builds automated tray circulation to keep CT-equipped airport checkpoints moving. In health, Congress has passed a major package and confirmed HHS and surgeon general appointees, while commentators argue that philanthropy and institutions must still defend medical education rooted in equity.",
-      "That question of what gets preserved—and at what price—runs straight through culture and optics. In Melbourne, the restored statue of King George V, beheaded in 2024, shows how civic memory survives friction rather than erasure. Meanwhile, Artsy buyers confronting custom framing costs are forced to decide which materials actually protect a work, a reminder that containers shape value long before display.",
-      "Everyday life is also losing its quiet margins. WIRED warns that smart glasses are only one piece of a wider wearable surveillance web, even as The Verge’s holiday guide insists gifts should reflect attention rather than a spending cap. Outside those rooms, Nature’s centenary tribute to David Attenborough and NASA’s views of NGC 1365 and a year of California sunsets offer a wider horizon.",
-      "Whether governing heavy industry, classrooms, or monuments, durability rarely comes from standing still. It comes from choosing the right frame—and knowing when the frame itself needs to change."
+      "Power rarely announces its limits until someone tests them. In Washington, lawmakers moved to ban prediction-market wagers on death and war after controversial contracts drew scrutiny, while Congress passed a sweeping health package and confirmed HHS and surgeon general appointees. Energy policy is equally uneven: the Department of Energy reinstated a $189 million grant for clean-cement startup Brimstone roughly a year and a half after gutting billions in industrial climate awards.",
+      "Biology and machines are forcing parallel reckonings over what counts as protection. Neuroscientists have mapped a clearer molecular path behind APOE2’s shield against Alzheimer’s via the translation factor EIF4A1, even as robotics accelerates mimicry—exemplified by Xsens integrating wearable motion capture with Nvidia’s Isaac Capture to train humanoid machines on human movement. Off-world, Curiosity is imaging sediment at Mars’s Valle Grande while SpaceX rolls Super Heavy Booster 24 toward Launch Complex 39A in Florida.",
+      "Culture holds the receipts that balance sheets and telemetry ignore. The documentary #SOSCUBA tracks Luis Manuel Otero Alcántara and Maykel Osorbo as dissent meets imprisonment in Cuba, and Melbourne’s restored statue of King George V—beheaded in 2024—shows civic disputes enduring rather than disappearing. By contrast, Poh Sin Studio’s First Light pavilion uses steel and iridescent acrylic to turn refraction into shared space, much like WIRED’s holiday tech guide asks buyers to treat gifts as judgment rather than scale.",
+      "Whether entrepreneurs expand customer bases or states debate industrial mandates, progress is judged by restraint. Markets can price almost anything, and code can copy almost any gesture, yet legitimacy still depends on deciding what must remain off-limits."
     ],
-    "wordCount": 233,
-    "heroImage": "https://artsy-media-uploads.s3.amazonaws.com/vejBdydLipefUGuwg3ZaPQ%2FMAG_Frame+samples+-+walnut+frames+on+left%2C+maple+frames+with+various+levels+of+white+pickling+stains+on+top%2C+graphite+and+black+frames+on+right%2C+various+shades+of+white+sprayed+finish+frames+on+bottom.+Courtesy+of+DDG+Frameshop.jpg",
-    "heroCredit": "How Much Does It Cost to Frame Art? Framers Break Down the Numbers",
-    "heroSource": "Artsy",
-    "heroSourceUrl": "https://www.artsy.net/article/artsy-editorial-cost-frame-art-framers-break-numbers",
+    "wordCount": 259,
+    "heroImage": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
+    "heroCredit": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+    "heroSource": "NASA",
+    "heroSourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
     "headlines": [
       {
-        "title": "How Much Does It Cost to Frame Art? Framers Break Down the Numbers",
-        "source": "Artsy",
+        "title": "New documentary gives inside view of Cuban artists’ fight for freedom of expression",
+        "source": "The Art Newspaper",
         "category": "art",
-        "sourceUrl": "https://www.artsy.net/article/artsy-editorial-cost-frame-art-framers-break-numbers",
-        "summary": "For a new art buyer, the process of custom framing can raise a surprising number of questions. What materials should you choose? Which upgrades are worth the investment? And how much should you expect to spend? Framing…",
-        "image": "https://artsy-media-uploads.s3.amazonaws.com/vejBdydLipefUGuwg3ZaPQ%2FMAG_Frame+samples+-+walnut+frames+on+left%2C+maple+frames+with+various+levels+of+white+pickling+stains+on+top%2C+graphite+and+black+frames+on+right%2C+various+shades+of+white+sprayed+finish+frames+on+bottom.+Courtesy+of+DDG+Frameshop.jpg"
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/21/soscuba-documentary-freedom-of-expression-artistic-censorship-cuba",
+        "summary": "“#SOSCUBA”, which recently had its world premiere in New York, follows the artist Luis Manuel Otero Alcántara and the rapper Maykel Osorbo as they protest and are imprisoned by the Cuban regime",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/df7648737a2a5dcfac9bee6cdfb953ed1c67049b-2000x911.jpg?w=140"
       },
       {
-        "title": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
-        "source": "STAT News",
-        "category": "biotech",
-        "sourceUrl": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
-        "summary": "“The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.”",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_576976527-1024x576.jpeg"
-      },
-      {
-        "title": "It’s hard to decarbonize factories. These states have blueprints.",
+        "title": "Trump DOE reinstates $189M award for clean cement startup",
         "source": "Canary Media",
         "category": "energy",
-        "sourceUrl": "https://www.canarymedia.com/articles/clean-energy-manufacturing/decarbonize-factories-states-blueprints",
-        "summary": "The Trump administration has scrapped many of the most promising federal programs to decarbonize factories and other energy-hungry facilities over the past two years — but states are pushing ahead anyway. About a…",
-        "image": "https://img.canarymedia.com/content/uploads/Molson-Coors-steam_AP05013007323.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=c87bc92e38b8a940d063f40f040afd3b"
+        "sourceUrl": "https://www.canarymedia.com/articles/clean-industry/trump-doe-reinstates-brimstone-climate-award",
+        "summary": "The Trump administration has reinstated a $189 million grant to the clean cement startup Brimstone — about 1.5 years after the Department of Energy began gutting billions of dollars in federal awards for industrial…",
+        "image": "https://img.canarymedia.com/content/uploads/Brimstone_Cement.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=bb9157fa4270a5328e18d4bae0d643ef"
       },
       {
-        "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
-        "source": "WIRED",
+        "title": "US passes bill to ban prediction market bets on death and war",
+        "source": "BBC Technology",
         "category": "general",
-        "sourceUrl": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
-        "summary": "Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.",
-        "image": "https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg"
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+        "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg"
       },
       {
-        "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+        "title": "Xsens integrates motion capture technology with Nvidia's humanoid robot training platform",
+        "source": "Robotics & Automation News",
+        "category": "robotics",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/21/xsens-integrates-motion-capture-technology-with-nvidias-humanoid-robot-training-platform/109247/",
+        "summary": "Xsens, a Dutch developer of wearable motion capture technology, has introduced an integration with Nvidia Isaac Capture to help robotics developers collect and use human movement data for humanoid robot training. The…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Xsens-Link-and-Unitree-robot-1.png"
+      },
+      {
+        "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
         "source": "NASA",
         "category": "space",
-        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-        "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=1024&h=773&fit=clip"
+        "sourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+        "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale…",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip"
+      },
+      {
+        "title": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
+        "source": "Colossal",
+        "category": "art",
+        "sourceUrl": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
+        "summary": "\"First Light\" is an immersive structure made of steel and iridescent acrylic panels. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little…",
+        "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-5.jpg"
+      },
+      {
+        "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+        "source": "WIRED",
+        "category": "general",
+        "sourceUrl": "https://www.wired.com/story/best-tech-gifts-2026/",
+        "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
+        "image": "https://media.wired.com/photos/6ac974ffd996135719f573b5/master/pass/9%20WIRED-Approved%20Gifts%20for%20the%20Techie%20in%20Your%20Life%20102026%20top%20art%20source%20Amazon.jpg"
+      },
+      {
+        "title": "Longevity Gene APOE2 Protects Against Alzheimer's",
+        "source": "Neuroscience News",
+        "category": "neuroscience",
+        "sourceUrl": "https://neurosciencenews.com/apoe2-neuroprotection-alzheimers-32512/",
+        "summary": "People carrying two copies of APOE2 have a dramatically lower risk of Alzheimer's disease, and scientists now have a clearer molecular explanation. Their study reveals that APOE2 elevates the translation factor EIF4A1,…",
+        "image": "https://neurosciencenews.com/files/2026/12/apoe2-alzheimers-neuroscience-1155x770.jpg"
+      },
+      {
+        "title": "How to Expand Your Business and Reach More Customers",
+        "source": "Robotics & Automation News",
+        "category": "robotics",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/21/how-to-expand-your-business-and-reach-more-customers/109193/",
+        "summary": "Business expansion is an important goal for entrepreneurs who want to increase revenue and build a stronger market presence. As a company grows it gets opportunities to reach new customers and introduce additional…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/retail-jewelry-store-design.jpg"
+      },
+      {
+        "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+        "source": "NASA",
+        "category": "space",
+        "sourceUrl": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+        "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg"
       },
       {
         "title": "Beheaded statue of King George V restored in Melbourne",
@@ -76,52 +116,34 @@
         "sourceUrl": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
         "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning",
         "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2307067333-1024x576.jpg"
-      },
-      {
-        "title": "The Verge’s 2026 holiday gift guide",
-        "source": "The Verge",
-        "category": "general",
-        "sourceUrl": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-        "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-      },
-      {
-        "title": "Avancon develops automated tray circulation system for airport security checkpoints",
-        "source": "Robotics & Automation News",
-        "category": "robotics",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/20/avancon-develops-automated-tray-circulation-system-for-airport-security-checkpoints/109172/",
-        "summary": "Swiss conveyor technology company Avancon has developed an automated tray circulation system designed to improve the flow of baggage through airport security checkpoints fitted with computed tomography (CT) scanners.…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Avancon-conveyor-system.jpeg"
-      },
-      {
-        "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-        "source": "NASA",
-        "category": "space",
-        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-        "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=566&h=1024&fit=clip"
-      },
-      {
-        "title": "100 Years of Attenborough: a festive song by Nature",
-        "source": "Nature",
-        "category": "biotech",
-        "sourceUrl": "https://www.nature.com/articles/d41586-026-04164-y",
-        "summary": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
-        "image": ""
-      },
-      {
-        "title": "What Endures When the Frame Shifts",
-        "source": "Chronicle of Convergence · Editorial",
-        "category": "editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-19.html",
-        "summary": "Built to last, or simply built to hold.",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140"
       }
     ],
-    "publishedAt": "2026-12-21T18:06:06.994Z"
+    "publishedAt": "2026-12-22T05:13:24.309Z"
   },
   "drafts": {},
   "history": [
+    {
+      "id": "ed_2026-12-22",
+      "publishDate": "2026-12-22",
+      "status": "published",
+      "updatedAt": "2026-12-22T05:13:24.309Z",
+      "title": "Thresholds of Consent and Craft",
+      "dek": "Drawing lines where markets, bodies, and memory collide",
+      "authorName": "Dr. Wallace Lynch",
+      "authorTitle": "Editor in Chief",
+      "paragraphs": [
+        "Power rarely announces its limits until someone tests them. In Washington, lawmakers moved to ban prediction-market wagers on death and war after controversial contracts drew scrutiny, while Congress passed a sweeping health package and confirmed HHS and surgeon general appointees. Energy policy is equally uneven: the Department of Energy reinstated a $189 million grant for clean-cement startup Brimstone roughly a year and a half after gutting billions in industrial climate awards.",
+        "Biology and machines are forcing parallel reckonings over what counts as protection. Neuroscientists have mapped a clearer molecular path behind APOE2’s shield against Alzheimer’s via the translation factor EIF4A1, even as robotics accelerates mimicry—exemplified by Xsens integrating wearable motion capture with Nvidia’s Isaac Capture to train humanoid machines on human movement. Off-world, Curiosity is imaging sediment at Mars’s Valle Grande while SpaceX rolls Super Heavy Booster 24 toward Launch Complex 39A in Florida.",
+        "Culture holds the receipts that balance sheets and telemetry ignore. The documentary #SOSCUBA tracks Luis Manuel Otero Alcántara and Maykel Osorbo as dissent meets imprisonment in Cuba, and Melbourne’s restored statue of King George V—beheaded in 2024—shows civic disputes enduring rather than disappearing. By contrast, Poh Sin Studio’s First Light pavilion uses steel and iridescent acrylic to turn refraction into shared space, much like WIRED’s holiday tech guide asks buyers to treat gifts as judgment rather than scale.",
+        "Whether entrepreneurs expand customer bases or states debate industrial mandates, progress is judged by restraint. Markets can price almost anything, and code can copy almost any gesture, yet legitimacy still depends on deciding what must remain off-limits."
+      ],
+      "wordCount": 259,
+      "heroImage": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
+      "heroCredit": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "heroSource": "NASA",
+      "heroSourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "publishedAt": "2026-12-22T05:13:24.309Z"
+    },
     {
       "id": "ed_2026-12-21",
       "publishDate": "2026-12-21",
@@ -1430,28 +1452,6 @@
       "heroSource": "The Art Newspaper",
       "heroSourceUrl": "https://www.theartnewspaper.com/2026/09/24/moca-los-angeles-jonathan-abbott-director-chief-executive",
       "publishedAt": "2026-09-25T05:20:24.133Z"
-    },
-    {
-      "id": "ed_2026-09-23",
-      "publishDate": "2026-09-23",
-      "status": "published",
-      "updatedAt": "2026-09-23T17:31:32.214Z",
-      "title": "Anchoring the Machine",
-      "dek": "Our systems are getting better at hiding underlying chaos—until the illusion breaks",
-      "authorName": "Dr. Wallace Lynch",
-      "authorTitle": "Editor in Chief",
-      "paragraphs": [
-        "Our brains are master illusionists. A new computational model of the visual cortex reveals that cortical feedback loops slash neural chaos by an astonishing 93%. This biological dampening allows us to experience the world as a stable, continuous picture, rather than a flickering barrage of sensory noise.",
-        "We are now engineering society to mimic this neurological trick. Autonomous driving systems are becoming so proficient that human drivers are dangerously overestimating the technology, lulled into complacency by the artificial smoothness of the ride. We increasingly crave systems that manage the chaos for us. It’s why the Pentagon is tapping biotech powerhouse Flagship Pioneering to develop countermeasures against biological threats, and why NOAA is deploying Ethereal Space’s satellites to monitor our volatile environment from orbit. Even corporate media is seeking stability through sheer scale, with Paramount’s mammoth Warner Bros. Discovery merger relying on an aggressive production quota to smooth out market turbulence.",
-        "Yet, the noise always finds a way to bleed through. The cultural sector offers a stark reminder of what happens when our stabilizing mechanisms fail. In Berlin, a toxic mix of real-estate crises and political friction has forced one of the city's most promising galleries to flee to London. Meanwhile, a BBC art-dealing game show has accidentally laid bare a deepening crisis of commodification, forcing us to ask what happens when financial algorithms entirely overwrite aesthetic value. Even New York's current museum building boom can feel like a shiny architectural facade built over a precarious foundation.",
-        "If we want true stability, our innovations must do more than just mask the underlying chaos—they must actively repair it. Roboticist Barbara Mazzolai’s mission to design bio-inspired machines that actually give back to the ecosystem, alongside new HHS initiatives to finally phase out animal testing, point the way forward. The goal shouldn't be to build an autopilot that blinds us to the noise, but to engineer systems that harmonize with the fragile world creating it."
-      ],
-      "wordCount": 321,
-      "heroImage": "https://www.statnews.com/wp-content/uploads/2015/11/ThePentagon_GettyImages-1024x576.jpg",
-      "heroCredit": "STAT+: Flagship gets a Pentagon contract",
-      "heroSource": "STAT News",
-      "heroSourceUrl": "https://www.statnews.com/2026/09/23/biotech-news-flagship-gets-a-pentagon-contract/?utm_campaign=rss",
-      "publishedAt": "2026-09-23T17:31:32.214Z"
     }
   ],
   "usedHeroImages": [
@@ -1754,6 +1754,7 @@
     "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png",
     "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140",
     "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/nexxis-maintenance-robots-1.jpg",
-    "https://artsy-media-uploads.s3.amazonaws.com/vejBdydLipefUGuwg3ZaPQ%2FMAG_Frame+samples+-+walnut+frames+on+left%2C+maple+frames+with+various+levels+of+white+pickling+stains+on+top%2C+graphite+and+black+frames+on+right%2C+various+shades+of+white+sprayed+finish+frames+on+bottom.+Courtesy+of+DDG+Frameshop.jpg"
+    "https://artsy-media-uploads.s3.amazonaws.com/vejBdydLipefUGuwg3ZaPQ%2FMAG_Frame+samples+-+walnut+frames+on+left%2C+maple+frames+with+various+levels+of+white+pickling+stains+on+top%2C+graphite+and+black+frames+on+right%2C+various+shades+of+white+sprayed+finish+frames+on+bottom.+Courtesy+of+DDG+Frameshop.jpg",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip"
   ]
 }
