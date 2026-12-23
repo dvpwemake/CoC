@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-09-15",
+    "scannedAt": "2026-09-15T20:40:32.074Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-09-15",
+        "rank": 0,
+        "title": "He called it a heart",
+        "category": "editorial",
+        "summary": "A seventy meter wave. Four deaths in one state.",
+        "image": "https://artsy-media-uploads.s3.amazonaws.com/rPwPvC6RsOa3SireMCOi1Q%2F4096-3081-max.jpg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-09-15.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-09-15",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-09-14T22-47",
     "scannedAt": "2026-09-14T22:47:14.457Z",
     "items": [
@@ -3543,26 +3563,6 @@
         "source": "Colossal",
         "sourceUrl": "https://www.thisiscolossal.com/2026/07/winning-photos-cwas-astrofest-space-astrophotography/",
         "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-07-30",
-    "scannedAt": "2026-07-31T00:29:50.616Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-07-30",
-        "rank": 0,
-        "title": "What no model can seal, and what ground is taught to hold next",
-        "category": "editorial",
-        "summary": "Convergence of provisional trust and second use",
-        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/07/1784647241166.jpeg?fit=1024%2C683&ssl=1",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-07-30.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-07-30",
-        "authorName": "Dr. Wallace Lynch"
       }
     ]
   }

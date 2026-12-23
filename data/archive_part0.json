@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-23T03-44",
+    "scannedAt": "2026-12-23T03:44:01.612Z",
+    "items": [
+      {
+        "id": "auto_2026-12-23T03-44_1",
+        "rank": 1,
+        "title": "Interview: How Ras Al Khaimah is preparing for autonomous transport",
+        "category": "robotics",
+        "summary": "Ras Al Khaimah, one of the seven emirates of the United Arab Emirates, is exploring how autonomous vehicles could become part of its public transport network, beginning with controlled operations in waterfront…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Ras-Al-Khaimah-Transport-Authority.jpg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/23/interview-how-ras-al-khaimah-is-preparing-for-autonomous-transport/109312/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-23T03-44_2",
+        "rank": 2,
+        "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+        "category": "general",
+        "summary": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
+        "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-trump-chips-01-plzw/22dc-trump-chips-01-plzw-mediumSquareAt3X.jpg",
+        "source": "NYT Technology",
+        "sourceUrl": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-23T03-44_3",
+        "rank": 3,
+        "title": "Printed Matter Cancels 2027 LA Art Book Fair",
+        "category": "art",
+        "summary": "New York–based nonprofit arts publisher and bookstore Printed Matter has announced that it is canceling the 2027 edition of its Los Angeles Art Book Fair as it searches for new digs in its home city. The organization…",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/12/Printed_Matter_Incs_storefront.jpg?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/printed-matter-cancels-2027-los-angeles-art-book-fair-1234766501/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-23T03-44_4",
+        "rank": 4,
+        "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+        "category": "space",
+        "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is…",
+        "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-23T03-44_5",
+        "rank": 5,
+        "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
+        "category": "biotech",
+        "summary": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP26300725760436-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-22T21-06",
     "scannedAt": "2026-12-22T21:06:48.612Z",
     "items": [
@@ -3666,26 +3727,6 @@
         "source": "SpaceNews",
         "sourceUrl": "https://spacenews.com/simera-sense-and-spacemanic-to-collaborate-on-a-new-complete-dual-use-mission-solution/",
         "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-11-03",
-    "scannedAt": "2026-11-03T17:27:35.429Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-11-03",
-        "rank": 0,
-        "title": "Systems of Control and Chaos",
-        "category": "editorial",
-        "summary": "Navigating unpredictability in technology, biology, and the art world.",
-        "image": "https://www.artforum.com/wp-content/uploads/2024/10/Basel-2024.jpeg?w=650",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-11-03.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-11-03",
-        "authorName": "Dr. Wallace Lynch"
       }
     ]
   }

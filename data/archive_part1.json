@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-11-03",
+    "scannedAt": "2026-11-03T17:27:35.429Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-11-03",
+        "rank": 0,
+        "title": "Systems of Control and Chaos",
+        "category": "editorial",
+        "summary": "Navigating unpredictability in technology, biology, and the art world.",
+        "image": "https://www.artforum.com/wp-content/uploads/2024/10/Basel-2024.jpeg?w=650",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-11-03.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-11-03",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-11-02T20-54",
     "scannedAt": "2026-11-02T20:54:41.966Z",
     "items": [
@@ -3584,26 +3604,6 @@
         "source": "NASA",
         "sourceUrl": "https://www.nasa.gov/centers-and-facilities/goddard/celebrate-international-observe-the-moon-night-with-nasa/",
         "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-09-15",
-    "scannedAt": "2026-09-15T20:40:32.074Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-09-15",
-        "rank": 0,
-        "title": "He called it a heart",
-        "category": "editorial",
-        "summary": "A seventy meter wave. Four deaths in one state.",
-        "image": "https://artsy-media-uploads.s3.amazonaws.com/rPwPvC6RsOa3SireMCOi1Q%2F4096-3081-max.jpg",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-09-15.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-09-15",
-        "authorName": "Dr. Wallace Lynch"
       }
     ]
   }
