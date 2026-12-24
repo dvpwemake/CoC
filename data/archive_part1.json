@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-11-03T21-18",
+    "scannedAt": "2026-11-03T21:18:30.765Z",
+    "items": [
+      {
+        "id": "auto_2026-11-03T21-18_1",
+        "rank": 1,
+        "title": "The Internet’s Conspiracy Theorists Are Desperate for Voter Fraud",
+        "category": "general",
+        "summary": "Influencers, watchdogs, and MAGA pundits are convinced that election fraud is everywhere today, despite a lack of apparent evidence.",
+        "image": "https://media.wired.com/photos/6ae50b80941f4f67ee5f2a88/master/pass/GettyImages-2300813713.jpg",
+        "source": "WIRED",
+        "sourceUrl": "https://www.wired.com/story/the-internets-conspiracy-theorists-are-desperate-for-voter-fraud/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-11-03T21-18_2",
+        "rank": 2,
+        "title": "STAT+: Servier’s $1.55 billion muscular dystrophy drug fails first major test",
+        "category": "biotech",
+        "summary": "Servier reports a surprise setback for a drug being tested for a form of muscular dystrophy that lacks treatment.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/11/AP20187431953446-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/11/03/becker-muscular-dystrophy-servier-edgewise-sevasemten-fail/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-11-03T21-18_3",
+        "rank": 3,
+        "title": "5 Standout Shows to See at Small Galleries This November",
+        "category": "art",
+        "summary": "Y el agua cae otra vez/And the Water Falls Again〈水再次落下〉, 2026 Ana Teresa Barboza NUNU FINE ART In this monthly roundup, we spotlight five stellar exhibitions at small and rising galleries. “ Afterglow: From the Residue…",
+        "image": "https://artsy-media-uploads.s3.amazonaws.com/J1_B0WC6IJMtrV-jxZPdwA%2Fdownload+%283%29_1500x1000.jpg",
+        "source": "Artsy",
+        "sourceUrl": "https://www.artsy.net/article/artsy-editorial-5-standout-small-galleries-november-11-03-26",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-11-03T21-18_4",
+        "rank": 4,
+        "title": "Omega-3 DHA Eases Autism Behaviors by Calming Inflammation",
+        "category": "neuroscience",
+        "summary": "Can omega-3 fatty acids reshape brain circuits in autism? A study in Pediatric Discovery demonstrates that DHA reduces repetitive behaviors and restores sociability in early-stress rat models by blocking the prefrontal…",
+        "image": "https://neurosciencenews.com/files/2026/11/dha-autism-behavior-neuroscience-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/dha-inflammation-neurons-asd-behavior-32379/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-11-03T21-18_5",
+        "rank": 5,
+        "title": "Simera Sense and Spacemanic to Collaborate on a New Complete Dual-Use Mission Solution",
+        "category": "space",
+        "summary": "Czech company Spacemanic and Belgian optical leader Simera Sense are teaming up to deliver a new dual-use satellite solution that can compete with bigger and heavier satellites. Simera Sense xScape200 […] The post…",
+        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/simera-space.png?fit=1024%2C1024&ssl=1",
+        "source": "SpaceNews",
+        "sourceUrl": "https://spacenews.com/simera-sense-and-spacemanic-to-collaborate-on-a-new-complete-dual-use-mission-solution/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "editorial_2026-11-03",
     "scannedAt": "2026-11-03T17:27:35.429Z",
     "kind": "editorial_archive",
@@ -3542,67 +3603,6 @@
         "image": "https://www.sciencedaily.com/images/1920/solar-desalination-device-with-laser-etched-superwicking.webp",
         "source": "ScienceDaily",
         "sourceUrl": "https://www.sciencedaily.com/releases/2026/09/260915100137.htm",
-        "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-09-15T22-28",
-    "scannedAt": "2026-09-15T22:28:13.125Z",
-    "items": [
-      {
-        "id": "auto_2026-09-15T22-28_1",
-        "rank": 1,
-        "title": "Steve Bannon and Bernie Sanders Condemn Tech ‘Oligarchs’ and Demand A.I. Reforms",
-        "category": "general",
-        "summary": "At an event in Washington, partisanship took a back seat as elected officials, religious leaders, parents and artists called for reining in artificial intelligence.",
-        "image": "https://static01.nyt.com/images/2026/09/15/multimedia/15biz-ai-bernie-bannon-plmw/15biz-ai-bernie-bannon-plmw-mediumSquareAt3X.jpg",
-        "source": "NYT Technology",
-        "sourceUrl": "https://www.nytimes.com/2026/09/15/us/steve-bannon-bernie-sanders-ai.html",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-15T22-28_2",
-        "rank": 2,
-        "title": "A biting satire of the art world’s transactional wokeness",
-        "category": "art",
-        "summary": "Nyla Innuksuk’s “In the Heart of the South” grapples irreverently with the fraught ethics of an Inuk artist tapping into narratives of collective suffering for her work",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/533d734a4c2506df0a88fedf4b203a24f6498a62-2000x832.jpg?w=140",
-        "source": "The Art Newspaper",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/09/15/nyla-innuksuk-toronto-international-film-festival-in-the-heart-of-the-south",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-15T22-28_3",
-        "rank": 3,
-        "title": "Central Genetic Switch Controls Long-Distance Axon Navigation",
-        "category": "neuroscience",
-        "summary": "Neuroscientists discover that genetic switches inside neuron cell bodies direct axon pathfinding, opening new paths for spinal injury repair.",
-        "image": "https://neurosciencenews.com/files/2026/09/axon-reach-genetics-sci-neurology-1155x770.jpg",
-        "source": "Neuroscience News",
-        "sourceUrl": "https://neurosciencenews.com/axons-sci-genetics-31214/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-15T22-28_4",
-        "rank": 4,
-        "title": "Roundtables: Could AI really kill us all?",
-        "category": "ai",
-        "summary": "Listen to the session or watch below Employees at the world's leading AI labs are saying there's a real possibility that advanced AI could destroy humanity. Are they right? Or is this more scaremongering and hype? Watch…",
-        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/September.26_Roundtables-Assets-2.png?resize=1200,600",
-        "source": "MIT Technology Review",
-        "sourceUrl": "https://www.technologyreview.com/2026/09/15/1143936/roundtables-will-ai-really-kill-us-all/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-09-15T22-28_5",
-        "rank": 5,
-        "title": "Celebrate International Observe the Moon Night with NASA",
-        "category": "space",
-        "summary": "In April, the world watched as four humans circled the Moon for the first time in over 50 years with NASA's Artemis II mission. On Saturday, Sept. 19, the public is invited to look up again with NASA events across the…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/09/55314049769-13385da00b-k.jpg",
-        "source": "NASA",
-        "sourceUrl": "https://www.nasa.gov/centers-and-facilities/goddard/celebrate-international-observe-the-moon-night-with-nasa/",
         "fromX": false
       }
     ]
