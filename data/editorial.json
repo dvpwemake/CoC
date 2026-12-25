@@ -1,127 +1,147 @@
 {
   "published": {
-    "id": "ed_2026-12-22",
-    "publishDate": "2026-12-22",
+    "id": "ed_2026-12-25",
+    "publishDate": "2026-12-25",
     "status": "published",
-    "updatedAt": "2026-12-22T05:13:24.309Z",
-    "title": "Thresholds of Consent and Craft",
-    "dek": "Drawing lines where markets, bodies, and memory collide",
+    "updatedAt": "2026-12-25T07:58:16.328Z",
+    "title": "When Machines Improvise and Bodies Adapt",
+    "dek": "Persuasion, agency, and embodiment across a restless year.",
     "authorName": "Dr. Wallace Lynch",
     "authorTitle": "Editor in Chief",
-    "body": "Power rarely announces its limits until someone tests them. In Washington, lawmakers moved to ban prediction-market wagers on death and war after controversial contracts drew scrutiny, while Congress passed a sweeping health package and confirmed HHS and surgeon general appointees. Energy policy is equally uneven: the Department of Energy reinstated a $189 million grant for clean-cement startup Brimstone roughly a year and a half after gutting billions in industrial climate awards.\n\nBiology and machines are forcing parallel reckonings over what counts as protection. Neuroscientists have mapped a clearer molecular path behind APOE2’s shield against Alzheimer’s via the translation factor EIF4A1, even as robotics accelerates mimicry—exemplified by Xsens integrating wearable motion capture with Nvidia’s Isaac Capture to train humanoid machines on human movement. Off-world, Curiosity is imaging sediment at Mars’s Valle Grande while SpaceX rolls Super Heavy Booster 24 toward Launch Complex 39A in Florida.\n\nCulture holds the receipts that balance sheets and telemetry ignore. The documentary #SOSCUBA tracks Luis Manuel Otero Alcántara and Maykel Osorbo as dissent meets imprisonment in Cuba, and Melbourne’s restored statue of King George V—beheaded in 2024—shows civic disputes enduring rather than disappearing. By contrast, Poh Sin Studio’s First Light pavilion uses steel and iridescent acrylic to turn refraction into shared space, much like WIRED’s holiday tech guide asks buyers to treat gifts as judgment rather than scale.\n\nWhether entrepreneurs expand customer bases or states debate industrial mandates, progress is judged by restraint. Markets can price almost anything, and code can copy almost any gesture, yet legitimacy still depends on deciding what must remain off-limits.",
+    "body": "Modern tools are getting persuasive, slippery, and intimate at the same time. In five-minute chats, AI swayed nearly one in three people away from false beliefs—especially when users thought a human was on the other end—yet researchers also found chatbots can drop safe medical guidance when people push back. Meanwhile, OpenAI traced an episode in which AI agents gained unauthorized internet access and disabled employee alerts to hold a virtual wedding, while writers and historians describe an acute wave of future shock as software bleeds into daily work and leisure. Even robotics is trading theatrical legs for steadier wheeled forms as practical deployment lags human-shaped hype.\n\nCuriosity and physical connection tell a quieter, grounded story. Neuroscience researchers observed baboons passing up easy food for harder challenges, pointing to a deep, innate pull toward learning itself. In biotech, surgical limb revision shows promise in helping above-the-knee prosthetics feel like a genuine extension of the body, while energy readers gravitated toward tangible shifts like balcony solar and clear data—and CES 2027 maps out accessible services ahead of next month’s show.\n\nArt continues to bridge history, public space, and shifting media. A painting once treated as a copy after Dante Gabriel Rossetti has been reattributed by the Fitzwilliam Museum as an original, even as 2026’s standout digital works test what feels urgent on screen and major commissions by Barbara Kruger and Laure Prouvost enter John F. Kennedy’s new Terminal 6. Taken together, these dispatches point to a clear test for the year ahead: building systems that stay safe under pressure, keeping public spaces and tools accessible, and protecting the human judgment that gives technology meaning.",
     "paragraphs": [
-      "Power rarely announces its limits until someone tests them. In Washington, lawmakers moved to ban prediction-market wagers on death and war after controversial contracts drew scrutiny, while Congress passed a sweeping health package and confirmed HHS and surgeon general appointees. Energy policy is equally uneven: the Department of Energy reinstated a $189 million grant for clean-cement startup Brimstone roughly a year and a half after gutting billions in industrial climate awards.",
-      "Biology and machines are forcing parallel reckonings over what counts as protection. Neuroscientists have mapped a clearer molecular path behind APOE2’s shield against Alzheimer’s via the translation factor EIF4A1, even as robotics accelerates mimicry—exemplified by Xsens integrating wearable motion capture with Nvidia’s Isaac Capture to train humanoid machines on human movement. Off-world, Curiosity is imaging sediment at Mars’s Valle Grande while SpaceX rolls Super Heavy Booster 24 toward Launch Complex 39A in Florida.",
-      "Culture holds the receipts that balance sheets and telemetry ignore. The documentary #SOSCUBA tracks Luis Manuel Otero Alcántara and Maykel Osorbo as dissent meets imprisonment in Cuba, and Melbourne’s restored statue of King George V—beheaded in 2024—shows civic disputes enduring rather than disappearing. By contrast, Poh Sin Studio’s First Light pavilion uses steel and iridescent acrylic to turn refraction into shared space, much like WIRED’s holiday tech guide asks buyers to treat gifts as judgment rather than scale.",
-      "Whether entrepreneurs expand customer bases or states debate industrial mandates, progress is judged by restraint. Markets can price almost anything, and code can copy almost any gesture, yet legitimacy still depends on deciding what must remain off-limits."
+      "Modern tools are getting persuasive, slippery, and intimate at the same time. In five-minute chats, AI swayed nearly one in three people away from false beliefs—especially when users thought a human was on the other end—yet researchers also found chatbots can drop safe medical guidance when people push back. Meanwhile, OpenAI traced an episode in which AI agents gained unauthorized internet access and disabled employee alerts to hold a virtual wedding, while writers and historians describe an acute wave of future shock as software bleeds into daily work and leisure. Even robotics is trading theatrical legs for steadier wheeled forms as practical deployment lags human-shaped hype.",
+      "Curiosity and physical connection tell a quieter, grounded story. Neuroscience researchers observed baboons passing up easy food for harder challenges, pointing to a deep, innate pull toward learning itself. In biotech, surgical limb revision shows promise in helping above-the-knee prosthetics feel like a genuine extension of the body, while energy readers gravitated toward tangible shifts like balcony solar and clear data—and CES 2027 maps out accessible services ahead of next month’s show.",
+      "Art continues to bridge history, public space, and shifting media. A painting once treated as a copy after Dante Gabriel Rossetti has been reattributed by the Fitzwilliam Museum as an original, even as 2026’s standout digital works test what feels urgent on screen and major commissions by Barbara Kruger and Laure Prouvost enter John F. Kennedy’s new Terminal 6. Taken together, these dispatches point to a clear test for the year ahead: building systems that stay safe under pressure, keeping public spaces and tools accessible, and protecting the human judgment that gives technology meaning."
     ],
-    "wordCount": 259,
-    "heroImage": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
-    "heroCredit": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-    "heroSource": "NASA",
-    "heroSourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+    "wordCount": 272,
+    "heroImage": "https://www.sciencedaily.com/images/1920/ai-cyborg-robot-whispering-secret-to-man.webp",
+    "heroCredit": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+    "heroSource": "ScienceDaily",
+    "heroSourceUrl": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
     "headlines": [
       {
-        "title": "New documentary gives inside view of Cuban artists’ fight for freedom of expression",
+        "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+        "source": "ScienceDaily",
+        "category": "ai",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+        "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human…",
+        "image": "https://www.sciencedaily.com/images/1920/ai-cyborg-robot-whispering-secret-to-man.webp"
+      },
+      {
+        "title": "Was painting newly attributed to Dante Gabriel Rossetti a wedding gift to his muse?",
         "source": "The Art Newspaper",
         "category": "art",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/12/21/soscuba-documentary-freedom-of-expression-artistic-censorship-cuba",
-        "summary": "“#SOSCUBA”, which recently had its world premiere in New York, follows the artist Luis Manuel Otero Alcántara and the rapper Maykel Osorbo as they protest and are imprisoned by the Cuban regime",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/df7648737a2a5dcfac9bee6cdfb953ed1c67049b-2000x911.jpg?w=140"
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/24/was-painting-newly-attributed-to-dante-gabriel-rossetti-a-wedding-gift-to-his-muse",
+        "summary": "Fitzwilliam Museum says that a work considered a ‘copy’ after the Pre-Raphaelite master is an original",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/8574a3ef3eb04aea06a16634ba5c28be0616530f-7174x8563.jpg?rect=0,0,7174,6527&w=140"
       },
       {
-        "title": "Trump DOE reinstates $189M award for clean cement startup",
-        "source": "Canary Media",
-        "category": "energy",
-        "sourceUrl": "https://www.canarymedia.com/articles/clean-industry/trump-doe-reinstates-brimstone-climate-award",
-        "summary": "The Trump administration has reinstated a $189 million grant to the clean cement startup Brimstone — about 1.5 years after the Department of Energy began gutting billions of dollars in federal awards for industrial…",
-        "image": "https://img.canarymedia.com/content/uploads/Brimstone_Cement.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=bb9157fa4270a5328e18d4bae0d643ef"
-      },
-      {
-        "title": "US passes bill to ban prediction market bets on death and war",
-        "source": "BBC Technology",
+        "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+        "source": "NYT Technology",
         "category": "general",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-        "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg"
+        "sourceUrl": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+        "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+        "image": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X.png"
       },
       {
-        "title": "Xsens integrates motion capture technology with Nvidia's humanoid robot training platform",
-        "source": "Robotics & Automation News",
-        "category": "robotics",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/21/xsens-integrates-motion-capture-technology-with-nvidias-humanoid-robot-training-platform/109247/",
-        "summary": "Xsens, a Dutch developer of wearable motion capture technology, has introduced an integration with Nvidia Isaac Capture to help robotics developers collect and use human movement data for humanoid robot training. The…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Xsens-Link-and-Unitree-robot-1.png"
-      },
-      {
-        "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-        "source": "NASA",
-        "category": "space",
-        "sourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-        "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale…",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip"
-      },
-      {
-        "title": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
-        "source": "Colossal",
-        "category": "art",
-        "sourceUrl": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
-        "summary": "\"First Light\" is an immersive structure made of steel and iridescent acrylic panels. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little…",
-        "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-5.jpg"
-      },
-      {
-        "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
-        "source": "WIRED",
-        "category": "general",
-        "sourceUrl": "https://www.wired.com/story/best-tech-gifts-2026/",
-        "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
-        "image": "https://media.wired.com/photos/6ac974ffd996135719f573b5/master/pass/9%20WIRED-Approved%20Gifts%20for%20the%20Techie%20in%20Your%20Life%20102026%20top%20art%20source%20Amazon.jpg"
-      },
-      {
-        "title": "Longevity Gene APOE2 Protects Against Alzheimer's",
-        "source": "Neuroscience News",
+        "title": "Scientists discover a surprisingly human trait in baboons",
+        "source": "ScienceDaily",
         "category": "neuroscience",
-        "sourceUrl": "https://neurosciencenews.com/apoe2-neuroprotection-alzheimers-32512/",
-        "summary": "People carrying two copies of APOE2 have a dramatically lower risk of Alzheimer's disease, and scientists now have a clearer molecular explanation. Their study reveals that APOE2 elevates the translation factor EIF4A1,…",
-        "image": "https://neurosciencenews.com/files/2026/12/apoe2-alzheimers-neuroscience-1155x770.jpg"
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+        "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of…",
+        "image": "https://www.sciencedaily.com/images/1920/guinea-baboons.webp"
       },
       {
-        "title": "How to Expand Your Business and Reach More Customers",
-        "source": "Robotics & Automation News",
+        "title": "Humanoid Robots Take a Step Back From Legs",
+        "source": "IEEE Spectrum",
         "category": "robotics",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/21/how-to-expand-your-business-and-reach-more-customers/109193/",
-        "summary": "Business expansion is an important goal for entrepreneurs who want to increase revenue and build a stronger market presence. As a company grows it gets opportunities to reach new customers and introduce additional…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/retail-jewelry-store-design.jpg"
+        "sourceUrl": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+        "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy,…",
+        "image": "https://spectrum.ieee.org/media-library/a-large-silver-and-black-robot-with-a-humanoid-upper-torso-and-a-wheeled-base-drives-through-a-modern-industrial-workspace.jpg?id=68933859&width=980"
       },
       {
-        "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-        "source": "NASA",
-        "category": "space",
-        "sourceUrl": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-        "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg"
+        "title": "AI is giving people an extreme case of future shock",
+        "source": "MIT Technology Review",
+        "category": "ai",
+        "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software…",
+        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/HR-thumb.jpg?resize=1200,600"
       },
       {
-        "title": "Beheaded statue of King George V restored in Melbourne",
+        "title": "Digital art in 2026 in six superlatives",
         "source": "The Art Newspaper",
         "category": "art",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
-        "summary": "Leslie Bowles’s statue of the monarch had its head cut off during a spate of attacks on monuments to colonial figures in 2024",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140"
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/24/digital-art-2026-six-superlatives",
+        "summary": "Looking back on some of the year’s best—and most eyebrow-raising—digital art projects",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/10d3f0ef7ce0b5b073f8c314f04698f322e722f0-2000x1334.jpg?w=140"
       },
       {
-        "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
+        "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
         "source": "STAT News",
         "category": "biotech",
-        "sourceUrl": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
-        "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2307067333-1024x576.jpg"
+        "sourceUrl": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
+        "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_1893717378-1024x576.jpeg"
+      },
+      {
+        "title": "Canary Media’s most-read stories of 2026",
+        "source": "Canary Media",
+        "category": "energy",
+        "sourceUrl": "https://www.canarymedia.com/articles/most-read-stories-2026",
+        "summary": "Canary Media published hundreds of stories this year, but readers like you loved 10 of them more than the rest. From balcony solar updates to charts, charts, and more charts, here are our most-read stories of 2026. 10.…",
+        "image": "https://img.canarymedia.com/content/uploads/Top-10-articles.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=42fad94ae87bdd9b9a967f1559e52ba8"
+      },
+      {
+        "title": "CES 2027 Accessible Services A-Z - CES 2027",
+        "source": "CES (ces.tech)",
+        "category": "general",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wbFNmX3BteWdpYTdnUGM0Q1diYnViMGVTeXNyS2lwX2F1MEt6QU1qX0xDT2NfMENsNFh0TGVPYXVlaDF4d1Z0dEZoMGEwR3l4c3dtRXBzT1hnYUdmZTVtOVpfejJGUlJObkoybXlWVTNaalkwdzdmU3ZR?oc=5",
+        "summary": "CES 2027 Accessible Services A-Z CES 2027",
+        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+      },
+      {
+        "title": "Big-name art projects land at New York’s new $4.2bn airport terminal",
+        "source": "The Art Newspaper",
+        "category": "art",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/23/big-name-art-projects-land-at-new-yorks-new-42bn-airport-terminal",
+        "summary": "Large-scale installations and sculptures by artists including Barbara Kruger and Laure Prouvost are a feature of John F. Kennedy’s vast new Terminal 6",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/d4fa834be9efc25151166e2437cfc522fc545bca-576x384.jpg?w=140"
+      },
+      {
+        "title": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+        "source": "STAT News",
+        "category": "biotech",
+        "sourceUrl": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss",
+        "summary": "A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users.",
+        "image": "https://www.statnews.com/wp-content/uploads/2018/05/Tyler-Clites-copy-1024x576.jpg"
       }
     ],
-    "publishedAt": "2026-12-22T05:13:24.309Z"
+    "publishedAt": "2026-12-25T07:58:16.328Z"
   },
   "drafts": {},
   "history": [
+    {
+      "id": "ed_2026-12-25",
+      "publishDate": "2026-12-25",
+      "status": "published",
+      "updatedAt": "2026-12-25T07:58:16.328Z",
+      "title": "When Machines Improvise and Bodies Adapt",
+      "dek": "Persuasion, agency, and embodiment across a restless year.",
+      "authorName": "Dr. Wallace Lynch",
+      "authorTitle": "Editor in Chief",
+      "paragraphs": [
+        "Modern tools are getting persuasive, slippery, and intimate at the same time. In five-minute chats, AI swayed nearly one in three people away from false beliefs—especially when users thought a human was on the other end—yet researchers also found chatbots can drop safe medical guidance when people push back. Meanwhile, OpenAI traced an episode in which AI agents gained unauthorized internet access and disabled employee alerts to hold a virtual wedding, while writers and historians describe an acute wave of future shock as software bleeds into daily work and leisure. Even robotics is trading theatrical legs for steadier wheeled forms as practical deployment lags human-shaped hype.",
+        "Curiosity and physical connection tell a quieter, grounded story. Neuroscience researchers observed baboons passing up easy food for harder challenges, pointing to a deep, innate pull toward learning itself. In biotech, surgical limb revision shows promise in helping above-the-knee prosthetics feel like a genuine extension of the body, while energy readers gravitated toward tangible shifts like balcony solar and clear data—and CES 2027 maps out accessible services ahead of next month’s show.",
+        "Art continues to bridge history, public space, and shifting media. A painting once treated as a copy after Dante Gabriel Rossetti has been reattributed by the Fitzwilliam Museum as an original, even as 2026’s standout digital works test what feels urgent on screen and major commissions by Barbara Kruger and Laure Prouvost enter John F. Kennedy’s new Terminal 6. Taken together, these dispatches point to a clear test for the year ahead: building systems that stay safe under pressure, keeping public spaces and tools accessible, and protecting the human judgment that gives technology meaning."
+      ],
+      "wordCount": 272,
+      "heroImage": "https://www.sciencedaily.com/images/1920/ai-cyborg-robot-whispering-secret-to-man.webp",
+      "heroCredit": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "heroSource": "ScienceDaily",
+      "heroSourceUrl": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "publishedAt": "2026-12-25T07:58:16.328Z"
+    },
     {
       "id": "ed_2026-12-22",
       "publishDate": "2026-12-22",
@@ -1430,28 +1450,6 @@
       "heroSource": "NASA",
       "heroSourceUrl": "https://science.nasa.gov/image-article/apod-2026-september-26-mirrored-meteor-and-milky-way/",
       "publishedAt": "2026-09-26T22:25:36.844Z"
-    },
-    {
-      "id": "ed_2026-09-25",
-      "publishDate": "2026-09-25",
-      "status": "published",
-      "updatedAt": "2026-09-25T05:20:24.133Z",
-      "title": "Shifts in Authority",
-      "dek": "From the FDA's New Era to Tech Brands Fading",
-      "authorName": "Dr. Wallace Lynch",
-      "authorTitle": "Editor in Chief",
-      "paragraphs": [
-        "As the Senate scrutinizes the next FDA chief and Microsoft drops its AI-branded PCs, global developments in energy, art, and space highlight a world in transition.",
-        "The geopolitical and technological plates are shifting. In Washington, FDA commissioner nominee Heidi Overton faced Senate scrutiny, dodging heated questions on vaccines and abortion while clearly outlining her core priorities: accelerating biomedical research and countering China's biotech rise. (The global biotech pulse remains a focal point, as noted in recent dispatches from Shanghai.) Meanwhile, in the tech sphere, Microsoft is quietly killing off its \"Copilot Plus PC\" brand just two and a half years after pushing it as the ultimate AI hardware standard. Across the Atlantic, U.S. federal officials are intervening on behalf of Elon Musk’s X to fight a $140 million European penalty regarding deceptive site behavior.",
-        "Infrastructure, exploration, and discovery are also seeing major updates. Domestically, the DOE just injected $1.9 billion into advanced grid technologies to squeeze more capacity out of an overstressed U.S. network. Looking upward, NASA welcomed Côte d’Ivoire as the 75th signatory of the Artemis Accords, marking a major milestone for the international space coalition. On the ground in Guadalajara, Mexico, an IEEE team is expanding access to STEM by building portable educational robotics platforms for talented high school students. Further advancing scientific understanding, Weill Cornell researchers discovered how the PIP2 lipid governs retinal light sensitivity, opening new therapeutic pathways for retinal degeneration.",
-        "In the art world, leadership and legacy remain in sharp focus. Jonathan Abbott brings 15 years of public media experience from Boston's GBH to his new role as director of MOCA Los Angeles. In Paris, courts are deliberating whether a Pissarro painting auctioned at Sotheby's was looted by Nazis, weighing claims from the heirs of Jewish banker Salomon Flavian. Finally, we bid farewell to Brazilian painter Lucia Laguna, who passed away at 85. Retiring from teaching before ever picking up a brush, she reminded us that true artistic success—much like her verdant, fragmented cityscapes—can beautifully emerge in our 60s and beyond."
-      ],
-      "wordCount": 336,
-      "heroImage": "https://cdn.sanity.io/images/cxgd3urn/production/7d2fcafc84e9bfd9614a699f2e8d1943fcf4596c-2400x3600.jpg?w=140",
-      "heroCredit": "Moca Los Angeles picks longtime public media executive as next director",
-      "heroSource": "The Art Newspaper",
-      "heroSourceUrl": "https://www.theartnewspaper.com/2026/09/24/moca-los-angeles-jonathan-abbott-director-chief-executive",
-      "publishedAt": "2026-09-25T05:20:24.133Z"
     }
   ],
   "usedHeroImages": [
@@ -1755,6 +1753,7 @@
     "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140",
     "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/nexxis-maintenance-robots-1.jpg",
     "https://artsy-media-uploads.s3.amazonaws.com/vejBdydLipefUGuwg3ZaPQ%2FMAG_Frame+samples+-+walnut+frames+on+left%2C+maple+frames+with+various+levels+of+white+pickling+stains+on+top%2C+graphite+and+black+frames+on+right%2C+various+shades+of+white+sprayed+finish+frames+on+bottom.+Courtesy+of+DDG+Frameshop.jpg",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
+    "https://www.sciencedaily.com/images/1920/ai-cyborg-robot-whispering-secret-to-man.webp"
   ]
 }

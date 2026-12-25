@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-12-22",
+    "scannedAt": "2026-12-22T05:13:24.309Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-22",
+        "rank": 0,
+        "title": "Thresholds of Consent and Craft",
+        "category": "editorial",
+        "summary": "Drawing lines where markets, bodies, and memory collide",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-22.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-22",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-25T03-30",
     "scannedAt": "2026-12-25T03:30:56.088Z",
     "items": [
