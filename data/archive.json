@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-25T03-30",
+    "scannedAt": "2026-12-25T03:30:56.088Z",
+    "items": [
+      {
+        "id": "auto_2026-12-25T03-30_1",
+        "rank": 1,
+        "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+        "category": "general",
+        "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+        "image": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X.png",
+        "source": "NYT Technology",
+        "sourceUrl": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-25T03-30_2",
+        "rank": 2,
+        "title": "Humanoid Robots Take a Step Back From Legs",
+        "category": "robotics",
+        "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy,…",
+        "image": "https://spectrum.ieee.org/media-library/a-large-silver-and-black-robot-with-a-humanoid-upper-torso-and-a-wheeled-base-drives-through-a-modern-industrial-workspace.jpg?id=68933859&width=980",
+        "source": "IEEE Spectrum",
+        "sourceUrl": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-25T03-30_3",
+        "rank": 3,
+        "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+        "category": "ai",
+        "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human…",
+        "image": "https://www.sciencedaily.com/images/1920/ai-cyborg-robot-whispering-secret-to-man.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-25T03-30_4",
+        "rank": 4,
+        "title": "Was painting newly attributed to Dante Gabriel Rossetti a wedding gift to his muse?",
+        "category": "art",
+        "summary": "Fitzwilliam Museum says that a work considered a ‘copy’ after the Pre-Raphaelite master is an original",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/8574a3ef3eb04aea06a16634ba5c28be0616530f-7174x8563.jpg?rect=0,0,7174,6527&w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/24/was-painting-newly-attributed-to-dante-gabriel-rossetti-a-wedding-gift-to-his-muse",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-25T03-30_5",
+        "rank": 5,
+        "title": "Scientists discover a surprisingly human trait in baboons",
+        "category": "neuroscience",
+        "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of…",
+        "image": "https://www.sciencedaily.com/images/1920/guinea-baboons.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-24T23-48",
     "scannedAt": "2026-12-24T23:48:45.323Z",
     "items": [
