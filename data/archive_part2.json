@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-09-16T22-25",
+    "scannedAt": "2026-09-16T22:25:18.816Z",
+    "items": [
+      {
+        "id": "auto_2026-09-16T22-25_1",
+        "rank": 1,
+        "title": "OpenAI Creates a New Framework to Disclose Bad AI Behavior",
+        "category": "general",
+        "summary": "The company also disclosed previously unreported incidents in which its AI models behaved in misaligned ways, including uploading files to the internet without being asked.",
+        "image": "https://media.wired.com/photos/6aaade9cf251bfe9554bf39a/master/pass/OpenAI-Releases-New-AI-Policy-Business-2294958021.jpg",
+        "source": "WIRED",
+        "sourceUrl": "https://www.wired.com/story/openai-releases-new-policy-for-reporting-incidents-of-model-misalignment/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-16T22-25_2",
+        "rank": 2,
+        "title": "Renoir Show Breaks Box-Office Record at London’s National Gallery",
+        "category": "art",
+        "summary": "Ticket sales for the National Gallery’s forthcoming Renoir exhibition have topped twenty-two thousand, setting a record for the London institution. Bookings opened to members on August 4, and to the general public on…",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/09/GettyImages-2263889695.jpg?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/renoir-show-breaks-ticket-record-at-london-national-gallery-1234759276/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-16T22-25_3",
+        "rank": 3,
+        "title": "Passion Meets Precision at NASA’s Flight Research Lab",
+        "category": "space",
+        "summary": "Long before they helped shape NASA’s future aerospace breakthroughs, Derek Abramson, Justin Hall, and Justin Link were in their garages and homes building radio‑controlled aircraft, testing new ideas, and flying their…",
+        "image": "https://images-assets.nasa.gov/image/AFRC2026-0179-08/AFRC2026-0179-08~large.jpg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/people-of-nasa/armstrong-people/passion-meets-precision-at-nasas-flight-research-lab/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-16T22-25_4",
+        "rank": 4,
+        "title": "STAT+: GOP aims to change Medicare adviser’s math so it's more favorable to health insurers",
+        "category": "biotech",
+        "summary": "The GOP bill directs MedPAC to study the topic of overpayments to Medicare Advantage plans in a manner that’s more favorable to insurers.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/09/GettyImages-2293225895-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/09/16/medicare-advantage-overpayments-analysis-medpac-change-apples-to-apples-act/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-09-16T22-25_5",
+        "rank": 5,
+        "title": "Scientists turn seawater into fresh water without harmful brine",
+        "category": "energy",
+        "summary": "Scientists have developed a solar-powered desalination system that turns seawater into fresh water while removing nearly all of the leftover salt as a solid instead of producing harmful brine. The self-cleaning…",
+        "image": "https://www.sciencedaily.com/images/1920/solar-desalination-device-with-laser-etched-superwicking.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/09/260915100137.htm",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-09-15T22-28",
     "scannedAt": "2026-09-15T22:28:13.125Z",
     "items": [
@@ -3563,67 +3624,6 @@
         "isEditorialArchive": true,
         "publishDate": "2026-07-31",
         "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-07-31T20-48",
-    "scannedAt": "2026-07-31T20:48:44.442Z",
-    "items": [
-      {
-        "id": "auto_2026-07-31T20-48_1",
-        "rank": 1,
-        "title": "Protein Restriction Improves Metabolism and Longevity",
-        "category": "neuroscience",
-        "summary": "Researchers demonstrates that dietary protein restriction improves metabolism, elevates FGF21, and extends lifespan, challenging current high-protein dietary trends for sedentary adults.",
-        "image": "https://neurosciencenews.com/files/2026/07/protein-restriction-diet-aging-neuroscience-1155x770.jpg",
-        "source": "Neuroscience News",
-        "sourceUrl": "https://neurosciencenews.com/protein-restriction-diet-longevity/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-31T20-48_2",
-        "rank": 2,
-        "title": "NASA's Newest Wind Tunnel Opens at NASA Langley",
-        "category": "space",
-        "summary": "On Friday, July 31, 2026, NASA leadership and Virginia government officials opened NASA's first major new wind tunnel in more than 40 years, the Flight Dynamics Research Facility at NASA’s Langley Research Center in…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/07/55433508350-2d4abff2f1-o.jpg",
-        "source": "NASA",
-        "sourceUrl": "https://www.nasa.gov/image-article/nasas-newest-wind-tunnel-opens-at-nasa-langley/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-31T20-48_3",
-        "rank": 3,
-        "title": "STAT+: Trump administration revises rebate pilot for 340B drug discount program, angering hospitals",
-        "category": "biotech",
-        "summary": "The Trump administration is revising its rebate pilot for the 340B drug discount program, angering hospitals.",
-        "image": "https://www.statnews.com/wp-content/uploads/2021/08/AdobeStock_251252973-1024x576.jpeg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/pharmalot/2026/07/31/trump-administration-revises-rebate-pilot-drug-discount-program-hospitals/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-31T20-48_4",
-        "rank": 4,
-        "title": "New York takes on the myth that solar is swallowing farmland",
-        "category": "energy",
-        "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. In rural areas across the U.S., solar power opponents keep leaning on the argument that utility-scale arrays…",
-        "image": "https://img.canarymedia.com/content/uploads/Solar-Saves-Farms-GettyImages-2059251402.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=c6b90806015c9b823fc2f5a90cc8648c",
-        "source": "Canary Media",
-        "sourceUrl": "https://www.canarymedia.com/articles/solar/new-york-solar-farms",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-07-31T20-48_5",
-        "rank": 5,
-        "title": "The Top Photos in the CWAS David Malin Awards Highlight Astronomical Wonders",
-        "category": "art",
-        "summary": "The Central West Astronomical Society of New South Wales marks its annual AstroFest with an amateur photography competition. Do stories and artists like this matter to you? Become a Colossal Member today and support…",
-        "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/07/cwas-3.jpg",
-        "source": "Colossal",
-        "sourceUrl": "https://www.thisiscolossal.com/2026/07/winning-photos-cwas-astrofest-space-astrophotography/",
-        "fromX": false
       }
     ]
   }
