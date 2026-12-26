@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-11-05T19-05",
+    "scannedAt": "2026-11-05T19:05:56.168Z",
+    "items": [
+      {
+        "id": "auto_2026-11-05T19-05_1",
+        "rank": 1,
+        "title": "STAT+: Novartis cites cases of previously unknown tumors possibly tied to its SMA gene therapy",
+        "category": "biotech",
+        "summary": "Novartis has acknowledged seven previously unknown instances in which tumors were found in children who were treated with its spinal muscular atrophy therapy, Zolgensma.",
+        "image": "https://www.statnews.com/wp-content/uploads/2021/05/ks051621_SMA_31-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/11/05/novartis-sma-zolgensma-tumor-case-reports/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-11-05T19-05_2",
+        "rank": 2,
+        "title": "Is MAHA dying—or will it be reborn? What's next after crushing midterm losses?",
+        "category": "general",
+        "summary": "RFK Jr.'s Make America Healthy Again movement was in trouble before voting began.",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2301676134-1024x648.jpg",
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/health/2026/11/is-maha-dying-or-will-it-be-reborn-whats-next-after-crushing-midterm-losses/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-11-05T19-05_3",
+        "rank": 3,
+        "title": "French authorities investigate claim of fraud over Picasso plates and medallions on sale",
+        "category": "art",
+        "summary": "Move comes after artist’s heirs lodged formal complaint over objects related to commissions from the 1950s",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/904cfc597c9c2df5f5b9f97f44413d60f7d721b2-3543x2344.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/11/05/french-authorities-investigate-claim-of-fraud-over-picasso-plates-and-medallions-on-sale",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-11-05T19-05_4",
+        "rank": 4,
+        "title": "The Acoustic Science of What Makes a Great Singer",
+        "category": "neuroscience",
+        "summary": "What separates a good opera singer from a great one in the ears of competition judges? Keio University researchers simulated a live vocal competition, revealing that the 2–4 kHz \"singer’s formant\" and sex-specific…",
+        "image": "https://neurosciencenews.com/files/2026/11/vocalist-auditory-neuroscience-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/tacoustic-science-singers-auditory-neuroscience-32386/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-11-05T19-05_5",
+        "rank": 5,
+        "title": "Cork Takes the Heat So DRACO’s Data Can Survive",
+        "category": "space",
+        "summary": "Mozelos, Portugal, September 2, 2026 – Amorim Cork Solutions is contributing its P50 cork-based thermal protection material to DRACO, a European Space Agency (ESA) mission designed to capture rare in-flight […] The post…",
+        "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/2019-99-Amorim-Logos-UN-Vertical-Cork-Solutions-Green-scaled.png?fit=1024%2C500&ssl=1",
+        "source": "SpaceNews",
+        "sourceUrl": "https://spacenews.com/cork-takes-the-heat-so-dracos-data-can-survive/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "editorial_2026-11-04",
     "scannedAt": "2026-11-04T19:22:17.538Z",
     "kind": "editorial_archive",
@@ -3603,26 +3664,6 @@
         "sourceUrl": "https://chronicleofconvergence.com/e/2026-09-18.html",
         "isEditorialArchive": true,
         "publishDate": "2026-09-18",
-        "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-09-16",
-    "scannedAt": "2026-09-17T01:28:48.840Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-09-16",
-        "rank": 0,
-        "title": "Love still sells tickets",
-        "category": "editorial",
-        "summary": "Twenty two thousand before the door. A file the model posted itself.",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/09/GettyImages-2263889695.jpg?w=650",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-09-16.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-09-16",
         "authorName": "Dr. Wallace Lynch"
       }
     ]
