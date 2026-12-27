@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-11-05",
+    "scannedAt": "2026-11-05T23:13:22.383Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-11-05",
+        "rank": 0,
+        "title": "The Resilient Spark: Navigating Progress, Friction, and Grace",
+        "category": "editorial",
+        "summary": "Bridging scientific ambition, artistic heritage, and daily human trade-offs.",
+        "image": "https://neurosciencenews.com/files/2026/11/vocalist-auditory-neuroscience-1155x770.jpg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-11-05.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-11-05",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-11-05T19-05",
     "scannedAt": "2026-11-05T19:05:56.168Z",
     "items": [
@@ -3645,26 +3665,6 @@
         "source": "NASA",
         "sourceUrl": "https://www.nasa.gov/news-release/nasa-invites-media-to-albania-artemis-accords-signing-ceremony/",
         "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-09-18",
-    "scannedAt": "2026-09-18T03:10:57.659Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-09-18",
-        "rank": 0,
-        "title": "The color still holds",
-        "category": "editorial",
-        "summary": "Day-Glo. A mind that still scores.",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/09/Max-Painting-Lady-Liberty-at-The-White-House.jpg?w=650",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-09-18.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-09-18",
-        "authorName": "Dr. Wallace Lynch"
       }
     ]
   }
