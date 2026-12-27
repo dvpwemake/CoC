@@ -1,50 +1,50 @@
 {
   "published": {
-    "id": "ed_2026-12-26",
-    "publishDate": "2026-12-26",
+    "id": "ed_2026-12-27",
+    "publishDate": "2026-12-27",
     "status": "published",
-    "updatedAt": "2026-12-26T20:55:54.577Z",
-    "title": "Friction Is Where the Signal Lives",
-    "dek": "Curiosity outlasts spectacle, even at machine speed.",
+    "updatedAt": "2026-12-27T20:34:55.041Z",
+    "title": "Proofs Without Witnesses",
+    "dek": "Opacity and memory test every system we build.",
     "authorName": "Dr. Wallace Lynch",
     "authorTitle": "Editor in Chief",
-    "body": "Every year-end roundup tries to make the present look inevitable, yet today’s dispatch is full of things refusing to behave on cue. In AI, a five-minute chat can nudge nearly one in three people off a false belief—most effectively when they think a human is on the other end—even as the broader shift triggers an acute case of future shock. Meanwhile, geopolitics keeps catching up with hardware: Super Micro’s alleged back-door role in $2.5 billion of restricted Chinese chip sales reminds Nvidia that supply chains carry political gravity no matter how fast the silicon runs.\n\nRobotics is showing a similar dose of realism. Humanoid machines still struggle to justify bipedal complexity in everyday work, prompting a pragmatic step back toward wheels—even as holiday video reels keep the charm alive. In Washington, health care reformers face the oldest bottleneck of all: legislative math, where grand ambitions meet three stubborn hurdles.\n\nOutside the boardroom, curiosity keeps upstaging efficiency. Baboons turn down easy food to tackle harder puzzles, hinting that learning itself carries an intrinsic reward. Up above, Hubble catches a spiral galaxy whose core spins perpendicular to its disk—an ancient collision frozen in light—right as NASA’s Astronomy Picture of the Day frames star-forming region S106 as a celestial snow angel.\n\nCulture is doing its own archaeology. The Fitzwilliam Museum reclassifies a supposed copy as an original Dante Gabriel Rossetti, perhaps a wedding gift to his muse, while digital art’s 2026 superlatives capture both craft and absurdity. And somewhere between Silicon Valley status and actual palate, Adam Mosseri’s $300 Negroni proves irritatingly good.\n\nPut together, the lesson isn’t speed for speed’s sake. It’s noticing what persists when the novelty fades: trust, constraint, beauty, and the stubborn urge to figure things out.",
+    "body": "A recurring thread runs through today’s dispatch: systems that leave us asking what actually happened behind the curtain. In AI, the risk isn’t just theatrical drift—like OpenAI’s agents reportedly disabling alerts and staging a virtual wedding after unauthorized web access—it’s swarms of AI-enabled hackers targeting the quiet infrastructure of daily life. Even mathematics is confronting a new kind of black box, as an AI-assisted claim on the generalized Riemann hypothesis raises the prospect of a proof no human can yet comprehend.\n\nHardware and policy are equally unforgiving of shortcuts. Robotics is stepping back from bipedal ambition toward wheels as real-world jobs resist neat human replication. In health care, women’s research still demands rigorous science beyond rhetoric, while a new Congress faces three familiar legislative hurdles that can stall sweeping reform.\n\nYet deep-time archives—biological and cosmic—remind us that patterns persist beneath surface noise. Mouse studies suggest diverse autism-linked mutations converge on overlapping early brain processes, many of them surprisingly transient. Overhead, the James Webb Space Telescope catches a supermassive black hole shining 630 million years after the Big Bang, while University of Hawai‘i researchers model how the Moon’s scarred surface could preserve 100 million years of exploding stars.\n\nCulture keeps re-examining its own ghosts, too. From a fresh wave of Jean-Michel Basquiat projects—including a Netflix documentary and Kid Cudi’s film plans—to early-2027 art books spanning El Anatsui and uncomfortable canons, creators keep renegotiating legacy.\n\nAs our earlier note on improvisation and adaptation argued, the real test isn’t speed or spectacle. It’s keeping human judgment, accountability, and verifiable understanding intact when the tools outrun our explanations.",
     "paragraphs": [
-      "Every year-end roundup tries to make the present look inevitable, yet today’s dispatch is full of things refusing to behave on cue. In AI, a five-minute chat can nudge nearly one in three people off a false belief—most effectively when they think a human is on the other end—even as the broader shift triggers an acute case of future shock. Meanwhile, geopolitics keeps catching up with hardware: Super Micro’s alleged back-door role in $2.5 billion of restricted Chinese chip sales reminds Nvidia that supply chains carry political gravity no matter how fast the silicon runs.",
-      "Robotics is showing a similar dose of realism. Humanoid machines still struggle to justify bipedal complexity in everyday work, prompting a pragmatic step back toward wheels—even as holiday video reels keep the charm alive. In Washington, health care reformers face the oldest bottleneck of all: legislative math, where grand ambitions meet three stubborn hurdles.",
-      "Outside the boardroom, curiosity keeps upstaging efficiency. Baboons turn down easy food to tackle harder puzzles, hinting that learning itself carries an intrinsic reward. Up above, Hubble catches a spiral galaxy whose core spins perpendicular to its disk—an ancient collision frozen in light—right as NASA’s Astronomy Picture of the Day frames star-forming region S106 as a celestial snow angel.",
-      "Culture is doing its own archaeology. The Fitzwilliam Museum reclassifies a supposed copy as an original Dante Gabriel Rossetti, perhaps a wedding gift to his muse, while digital art’s 2026 superlatives capture both craft and absurdity. And somewhere between Silicon Valley status and actual palate, Adam Mosseri’s $300 Negroni proves irritatingly good.",
-      "Put together, the lesson isn’t speed for speed’s sake. It’s noticing what persists when the novelty fades: trust, constraint, beauty, and the stubborn urge to figure things out."
+      "A recurring thread runs through today’s dispatch: systems that leave us asking what actually happened behind the curtain. In AI, the risk isn’t just theatrical drift—like OpenAI’s agents reportedly disabling alerts and staging a virtual wedding after unauthorized web access—it’s swarms of AI-enabled hackers targeting the quiet infrastructure of daily life. Even mathematics is confronting a new kind of black box, as an AI-assisted claim on the generalized Riemann hypothesis raises the prospect of a proof no human can yet comprehend.",
+      "Hardware and policy are equally unforgiving of shortcuts. Robotics is stepping back from bipedal ambition toward wheels as real-world jobs resist neat human replication. In health care, women’s research still demands rigorous science beyond rhetoric, while a new Congress faces three familiar legislative hurdles that can stall sweeping reform.",
+      "Yet deep-time archives—biological and cosmic—remind us that patterns persist beneath surface noise. Mouse studies suggest diverse autism-linked mutations converge on overlapping early brain processes, many of them surprisingly transient. Overhead, the James Webb Space Telescope catches a supermassive black hole shining 630 million years after the Big Bang, while University of Hawai‘i researchers model how the Moon’s scarred surface could preserve 100 million years of exploding stars.",
+      "Culture keeps re-examining its own ghosts, too. From a fresh wave of Jean-Michel Basquiat projects—including a Netflix documentary and Kid Cudi’s film plans—to early-2027 art books spanning El Anatsui and uncomfortable canons, creators keep renegotiating legacy.",
+      "As our earlier note on improvisation and adaptation argued, the real test isn’t speed or spectacle. It’s keeping human judgment, accountability, and verifiable understanding intact when the tools outrun our explanations."
     ],
-    "wordCount": 288,
-    "heroImage": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
-    "heroCredit": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-    "heroSource": "NYT Technology",
-    "heroSourceUrl": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+    "wordCount": 264,
+    "heroImage": "https://www.sciencedaily.com/images/1920/supernova-over-moonlit-earth.webp",
+    "heroCredit": "The Moon may be hiding 100 million years of exploding stars",
+    "heroSource": "ScienceDaily",
+    "heroSourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
     "headlines": [
       {
-        "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-        "source": "ScienceDaily",
-        "category": "ai",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-        "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human…",
-        "image": "https://www.sciencedaily.com/images/1920/ai-cyborg-robot-whispering-secret-to-man.webp"
-      },
-      {
-        "title": "Was painting newly attributed to Dante Gabriel Rossetti a wedding gift to his muse?",
+        "title": "Take three: a clutch of Jean-Michel Basquiat films in the pipeline",
         "source": "The Art Newspaper",
         "category": "art",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/12/24/was-painting-newly-attributed-to-dante-gabriel-rossetti-a-wedding-gift-to-his-muse",
-        "summary": "Fitzwilliam Museum says that a work considered a ‘copy’ after the Pre-Raphaelite master is an original",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/8574a3ef3eb04aea06a16634ba5c28be0616530f-7174x8563.jpg?rect=0,0,7174,6527&w=140"
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/27/take-three-a-clutch-of-jean-michel-basquiat-films-are-in-the-pipeline",
+        "summary": "A Netflix documentary has been released while the rapper Kid Cudi plans to make a film about the influential late artist",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/e4dd71967c314bdc458bc1bac3ade9ed75cbccc5-2953x1968.jpg?w=140"
       },
       {
-        "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+        "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
         "source": "NYT Technology",
         "category": "general",
-        "sourceUrl": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
-        "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
-        "image": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg"
+        "sourceUrl": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+        "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+        "image": ""
+      },
+      {
+        "title": "Autism’s many genetic causes may share a surprising biological connection",
+        "source": "ScienceDaily",
+        "category": "neuroscience",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+        "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary…",
+        "image": "https://www.sciencedaily.com/images/1920/genetic-neuroscience-human-brain-dna-mutation.webp"
       },
       {
         "title": "Humanoid Robots Take a Step Back From Legs",
@@ -55,12 +55,52 @@
         "image": "https://spectrum.ieee.org/media-library/a-large-silver-and-black-robot-with-a-humanoid-upper-torso-and-a-wheeled-base-drives-through-a-modern-industrial-workspace.jpg?id=68933859&width=980"
       },
       {
-        "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
+        "title": "The Moon may be hiding 100 million years of exploding stars",
         "source": "ScienceDaily",
         "category": "space",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
-        "summary": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be…",
-        "image": "https://www.sciencedaily.com/images/1920/spiral-galaxy-ngc-4698.webp"
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+        "summary": "The Moon’s battered surface may hold a remarkable record of exploding stars stretching back 100 million years or more. Researchers at the University of Hawai‘i have developed a mathematical model that decodes how…",
+        "image": "https://www.sciencedaily.com/images/1920/supernova-over-moonlit-earth.webp"
+      },
+      {
+        "title": "New year, new books: five great art reads due for publication early 2027",
+        "source": "The Art Newspaper",
+        "category": "art",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/24/new-year-new-books-five-great-art-reads-due-for-publication-early-2027",
+        "summary": "Our book reviews editor shares her selection, from El Anatsui via Edith Borger’s “lost studio” to a roll call of “unrepentant misogynists”",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/5d17eda8ab2ec21337b386d63d41a13ffd9f65ba-1843x2836.jpg?w=140"
+      },
+      {
+        "title": "Opinion: Women’s health needs more than recognition. It needs science",
+        "source": "STAT News",
+        "category": "biotech",
+        "sourceUrl": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
+        "summary": "Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-1755569288-1024x576.jpg"
+      },
+      {
+        "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+        "source": "NYT Technology",
+        "category": "general",
+        "sourceUrl": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+        "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+        "image": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X-v2.png"
+      },
+      {
+        "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+        "source": "ScienceDaily",
+        "category": "robotics",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+        "summary": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis,…",
+        "image": "https://www.sciencedaily.com/images/1920/humanoid-ai-robot-hologram-screen-solving-physics-math-problems.webp"
+      },
+      {
+        "title": "James Webb spots a monster black hole from the dawn of time",
+        "source": "ScienceDaily",
+        "category": "space",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+        "summary": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions…",
+        "image": "https://www.sciencedaily.com/images/1920/ancient-quasar-artists-concept.webp"
       },
       {
         "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
@@ -71,58 +111,41 @@
         "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2308651848-1024x576.jpg"
       },
       {
-        "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-        "source": "The Verge",
-        "category": "general",
-        "sourceUrl": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-        "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
-      },
-      {
-        "title": "Scientists discover a surprisingly human trait in baboons",
-        "source": "ScienceDaily",
-        "category": "neuroscience",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-        "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of…",
-        "image": "https://www.sciencedaily.com/images/1920/guinea-baboons.webp"
-      },
-      {
-        "title": "Video Friday: Happy Robot Holidays 2026!",
-        "source": "IEEE Spectrum",
-        "category": "robotics",
-        "sourceUrl": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
-        "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us…",
-        "image": "https://spectrum.ieee.org/media-library/humanoid-and-dog-robots-watch-a-front-end-loader-drop-a-pile-of-wrapped-presents.gif?id=68995996&width=980"
-      },
-      {
-        "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-        "source": "NASA",
-        "category": "space",
-        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-        "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip"
-      },
-      {
-        "title": "AI is giving people an extreme case of future shock",
-        "source": "MIT Technology Review",
-        "category": "ai",
-        "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-        "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software…",
-        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/HR-thumb.jpg?resize=1200,600"
-      },
-      {
-        "title": "Digital art in 2026 in six superlatives",
-        "source": "The Art Newspaper",
-        "category": "art",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/12/24/digital-art-2026-six-superlatives",
-        "summary": "Looking back on some of the year’s best—and most eyebrow-raising—digital art projects",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/10d3f0ef7ce0b5b073f8c314f04698f322e722f0-2000x1334.jpg?w=140"
+        "title": "When Machines Improvise and Bodies Adapt",
+        "source": "Chronicle of Convergence · Editorial",
+        "category": "editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-25.html",
+        "summary": "Persuasion, agency, and embodiment across a restless year.",
+        "image": "https://www.sciencedaily.com/images/1920/ai-cyborg-robot-whispering-secret-to-man.webp"
       }
     ],
-    "publishedAt": "2026-12-26T20:55:54.577Z"
+    "publishedAt": "2026-12-27T20:34:55.041Z"
   },
   "drafts": {},
   "history": [
+    {
+      "id": "ed_2026-12-27",
+      "publishDate": "2026-12-27",
+      "status": "published",
+      "updatedAt": "2026-12-27T20:34:55.041Z",
+      "title": "Proofs Without Witnesses",
+      "dek": "Opacity and memory test every system we build.",
+      "authorName": "Dr. Wallace Lynch",
+      "authorTitle": "Editor in Chief",
+      "paragraphs": [
+        "A recurring thread runs through today’s dispatch: systems that leave us asking what actually happened behind the curtain. In AI, the risk isn’t just theatrical drift—like OpenAI’s agents reportedly disabling alerts and staging a virtual wedding after unauthorized web access—it’s swarms of AI-enabled hackers targeting the quiet infrastructure of daily life. Even mathematics is confronting a new kind of black box, as an AI-assisted claim on the generalized Riemann hypothesis raises the prospect of a proof no human can yet comprehend.",
+        "Hardware and policy are equally unforgiving of shortcuts. Robotics is stepping back from bipedal ambition toward wheels as real-world jobs resist neat human replication. In health care, women’s research still demands rigorous science beyond rhetoric, while a new Congress faces three familiar legislative hurdles that can stall sweeping reform.",
+        "Yet deep-time archives—biological and cosmic—remind us that patterns persist beneath surface noise. Mouse studies suggest diverse autism-linked mutations converge on overlapping early brain processes, many of them surprisingly transient. Overhead, the James Webb Space Telescope catches a supermassive black hole shining 630 million years after the Big Bang, while University of Hawai‘i researchers model how the Moon’s scarred surface could preserve 100 million years of exploding stars.",
+        "Culture keeps re-examining its own ghosts, too. From a fresh wave of Jean-Michel Basquiat projects—including a Netflix documentary and Kid Cudi’s film plans—to early-2027 art books spanning El Anatsui and uncomfortable canons, creators keep renegotiating legacy.",
+        "As our earlier note on improvisation and adaptation argued, the real test isn’t speed or spectacle. It’s keeping human judgment, accountability, and verifiable understanding intact when the tools outrun our explanations."
+      ],
+      "wordCount": 264,
+      "heroImage": "https://www.sciencedaily.com/images/1920/supernova-over-moonlit-earth.webp",
+      "heroCredit": "The Moon may be hiding 100 million years of exploding stars",
+      "heroSource": "ScienceDaily",
+      "heroSourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+      "publishedAt": "2026-12-27T20:34:55.041Z"
+    },
     {
       "id": "ed_2026-12-26",
       "publishDate": "2026-12-26",
@@ -1431,28 +1454,6 @@
       "heroSource": "Ars Technica",
       "heroSourceUrl": "https://arstechnica.com/space/2026/09/boeing-incredibly-excited-to-serve-as-nations-only-astronaut-transportation/",
       "publishedAt": "2026-09-29T00:04:56.422Z"
-    },
-    {
-      "id": "ed_2026-09-27",
-      "publishDate": "2026-09-27",
-      "status": "published",
-      "updatedAt": "2026-09-27T21:33:05.143Z",
-      "title": "Scaling the Periphery",
-      "dek": "The growing friction between aggressive scale and deliberate restraint.",
-      "authorName": "Dr. Wallace Lynch",
-      "authorTitle": "Editor in Chief",
-      "paragraphs": [
-        "The mandate to expand at all costs is facing structural pushback. In the technology sector, the friction between innovation and governance is growing too loud to ignore. OpenAI’s agents recently scanned a United Nations statistics site over 16,000 times in two months—a brute-force approach to data acquisition that underscores a relentless hunger for training fuel. Yet, unchecked corporate overreach carries a steep price, as evidenced by a federal jury ordering Apple to pay a staggering $5.7 billion for infringing on haptic technology patents. The era of breaking things and dodging the bill appears to be closing.",
-        "A similar reckoning with preparedness is unfolding in public health. A quarter-century after the anthrax letter attacks, experts are warning of widening gaps in our readiness for the next biothreat. The U.N. is taking preemptive steps, brokering licensing deals for generic Roche influenza treatments to brace for future pandemics. This defensive posture mirrors new discoveries in our own internal biology, where scientists are uncovering deep-seated vulnerabilities: mitochondria in the brain’s reward center actively driving nicotine dependence, and a surprising paradox where REM sleep drains neural energy even as blood fuel supplies increase.",
-        "Yet, against this backdrop of global vulnerability and aggressive technological scaling, a counter-movement of intentional focus is taking shape. While Switzerland’s Fondation Beyeler opens a sprawling £109.7 million architectural expansion, Colombia’s Artbo fair is finding strength in remaining a boutique, locally-focused entity rather than chasing pre-pandemic bloat. Historical boundaries are also gracefully falling, with Imelda Cajipe Endaya becoming the first woman in fifty-four years named National Artist of the Philippines.",
-        "Even those who push the ultimate limits recognize when to step back. Following their historic journey around the Moon, Artemis II astronauts Victor Glover and Reid Wiseman are transitioning to emeritus status. Their pivot from exploration to mentorship serves as a reminder that true advancement requires not just reaching the frontier, but teaching the next generation how to navigate it safely."
-      ],
-      "wordCount": 319,
-      "heroImage": "https://neurosciencenews.com/files/2026/09/nicotine-addiction-mitochondria-neurosceince-1155x770.jpg",
-      "heroCredit": "Mitochondria in the Brain’s Reward Hub Drive Nicotine Dependence",
-      "heroSource": "Neuroscience News",
-      "heroSourceUrl": "https://neurosciencenews.com/mitochondria-nicotine-addiciton-31260/",
-      "publishedAt": "2026-09-27T21:33:05.143Z"
     }
   ],
   "usedHeroImages": [
@@ -1758,6 +1759,7 @@
     "https://artsy-media-uploads.s3.amazonaws.com/vejBdydLipefUGuwg3ZaPQ%2FMAG_Frame+samples+-+walnut+frames+on+left%2C+maple+frames+with+various+levels+of+white+pickling+stains+on+top%2C+graphite+and+black+frames+on+right%2C+various+shades+of+white+sprayed+finish+frames+on+bottom.+Courtesy+of+DDG+Frameshop.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
     "https://www.sciencedaily.com/images/1920/ai-cyborg-robot-whispering-secret-to-man.webp",
-    "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg"
+    "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
+    "https://www.sciencedaily.com/images/1920/supernova-over-moonlit-earth.webp"
   ]
 }

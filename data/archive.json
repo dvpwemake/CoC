@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-12-26",
+    "scannedAt": "2026-12-26T20:55:54.577Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-12-26",
+        "rank": 0,
+        "title": "Friction Is Where the Signal Lives",
+        "category": "editorial",
+        "summary": "Curiosity outlasts spectacle, even at machine speed.",
+        "image": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-12-26.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-12-26",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-27T17-31",
     "scannedAt": "2026-12-27T17:31:43.703Z",
     "items": [
