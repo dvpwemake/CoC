@@ -1,61 +1,61 @@
 [
   {
-    "batchId": "auto_2026-12-27T10-45",
-    "scannedAt": "2026-12-27T10:45:37.329Z",
+    "batchId": "auto_2026-12-27T17-31",
+    "scannedAt": "2026-12-27T17:31:43.703Z",
     "items": [
       {
-        "id": "auto_2026-12-27T10-45_1",
+        "id": "auto_2026-12-27T17-31_1",
         "rank": 1,
-        "title": "It’s Official. I’m a Widget Guy Now",
+        "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
         "category": "general",
-        "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-        "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
-        "source": "WIRED",
-        "sourceUrl": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+        "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+        "image": "",
+        "source": "NYT Technology",
+        "sourceUrl": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
         "fromX": false
       },
       {
-        "id": "auto_2026-12-27T10-45_2",
+        "id": "auto_2026-12-27T17-31_2",
         "rank": 2,
-        "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+        "title": "The Moon may be hiding 100 million years of exploding stars",
         "category": "space",
-        "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=768&h=1024&fit=clip",
-        "source": "NASA",
-        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-27T10-45_3",
-        "rank": 3,
-        "title": "STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All'",
-        "category": "biotech",
-        "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2308444734-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-27T10-45_4",
-        "rank": 4,
-        "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
-        "category": "neuroscience",
-        "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss,…",
-        "image": "https://www.sciencedaily.com/images/1920/anatomy-vagus-nerve-digestive-system.webp",
+        "summary": "The Moon’s battered surface may hold a remarkable record of exploding stars stretching back 100 million years or more. Researchers at the University of Hawai‘i have developed a mathematical model that decodes how…",
+        "image": "https://www.sciencedaily.com/images/1920/supernova-over-moonlit-earth.webp",
         "source": "ScienceDaily",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
         "fromX": false
       },
       {
-        "id": "auto_2026-12-27T10-45_5",
-        "rank": 5,
-        "title": "Manhattan District Attorney Returns Looted Artifacts to Six Countries",
+        "id": "auto_2026-12-27T17-31_3",
+        "rank": 3,
+        "title": "Take three: a clutch of Jean-Michel Basquiat films in the pipeline",
         "category": "art",
-        "summary": "Manhattan District Attorney Alvin L. Bragg, Jr., announced the return of twenty-four antiquities totaling more than $8.5 million to Egypt, Greece, Guatemala, India, Italy, and Turkey. Many of the looted pieces were…",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/12/mosaic3-1024x883-1.jpg?w=650",
-        "source": "Artforum",
-        "sourceUrl": "https://www.artforum.com/news/manhattan-district-attorney-looted-artifacts-six-countries-1234766642/",
+        "summary": "A Netflix documentary has been released while the rapper Kid Cudi plans to make a film about the influential late artist",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/e4dd71967c314bdc458bc1bac3ade9ed75cbccc5-2953x1968.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/27/take-three-a-clutch-of-jean-michel-basquiat-films-are-in-the-pipeline",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-27T17-31_4",
+        "rank": 4,
+        "title": "Autism’s many genetic causes may share a surprising biological connection",
+        "category": "neuroscience",
+        "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary…",
+        "image": "https://www.sciencedaily.com/images/1920/genetic-neuroscience-human-brain-dna-mutation.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-27T17-31_5",
+        "rank": 5,
+        "title": "Humanoid Robots Take a Step Back From Legs",
+        "category": "robotics",
+        "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy,…",
+        "image": "https://spectrum.ieee.org/media-library/a-large-silver-and-black-robot-with-a-humanoid-upper-torso-and-a-wheeled-base-drives-through-a-modern-industrial-workspace.jpg?id=68933859&width=980",
+        "source": "IEEE Spectrum",
+        "sourceUrl": "https://spectrum.ieee.org/wheeled-humanoid-robot",
         "fromX": false
       }
     ]
