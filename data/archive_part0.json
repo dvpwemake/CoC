@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-28T03-30",
+    "scannedAt": "2026-12-28T03:30:26.257Z",
+    "items": [
+      {
+        "id": "auto_2026-12-28T03-30_1",
+        "rank": 1,
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "category": "general",
+        "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg",
+        "source": "BBC Technology",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-28T03-30_2",
+        "rank": 2,
+        "title": "The Moon may be hiding 100 million years of exploding stars",
+        "category": "space",
+        "summary": "The Moon’s battered surface may hold a remarkable record of exploding stars stretching back 100 million years or more. Researchers at the University of Hawai‘i have developed a mathematical model that decodes how…",
+        "image": "https://www.sciencedaily.com/images/1920/supernova-over-moonlit-earth.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-28T03-30_3",
+        "rank": 3,
+        "title": "Take three: a clutch of Jean-Michel Basquiat films in the pipeline",
+        "category": "art",
+        "summary": "A Netflix documentary has been released while the rapper Kid Cudi plans to make a film about the influential late artist",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/e4dd71967c314bdc458bc1bac3ade9ed75cbccc5-2953x1968.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/27/take-three-a-clutch-of-jean-michel-basquiat-films-are-in-the-pipeline",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-28T03-30_4",
+        "rank": 4,
+        "title": "Autism’s many genetic causes may share a surprising biological connection",
+        "category": "neuroscience",
+        "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary…",
+        "image": "https://www.sciencedaily.com/images/1920/genetic-neuroscience-human-brain-dna-mutation.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-28T03-30_5",
+        "rank": 5,
+        "title": "Humanoid Robots Take a Step Back From Legs",
+        "category": "robotics",
+        "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy,…",
+        "image": "https://spectrum.ieee.org/media-library/a-large-silver-and-black-robot-with-a-humanoid-upper-torso-and-a-wheeled-base-drives-through-a-modern-industrial-workspace.jpg?id=68933859&width=980",
+        "source": "IEEE Spectrum",
+        "sourceUrl": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-27T23-20",
     "scannedAt": "2026-12-27T23:20:43.297Z",
     "items": [
@@ -3746,67 +3807,6 @@
         "image": "https://www.sciencedaily.com/images/1920/happy-elderly-man-coffee.webp",
         "source": "ScienceDaily",
         "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261105224550.htm",
-        "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-11-06T23-50",
-    "scannedAt": "2026-11-06T23:50:31.277Z",
-    "items": [
-      {
-        "id": "auto_2026-11-06T23-50_1",
-        "rank": 1,
-        "title": "OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO",
-        "category": "general",
-        "summary": "OpenAI is now valued at $1.25 trillion in a new round of funding that has raised another $11 billion, according to Bloomberg. That would make it one of the world's most valuable companies, not long after raising $122…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "source": "The Verge",
-        "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-06T23-50_2",
-        "rank": 2,
-        "title": "ICA Miami Names Gensler As Architect For New Wing",
-        "category": "art",
-        "summary": "The ICA Miami has selected Gensler as the architect to renovate the building they acquired in 2024. The 30,000 square foot building will house the museum's permanent collection and increase public-programming space. The…",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/11/12dfd32c3b7a4e1244ed43b72f6fc848.jpg?w=650",
-        "source": "Artforum",
-        "sourceUrl": "https://www.artforum.com/news/ica-miami-names-gensler-architect-for-new-wing-1234763229/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-06T23-50_3",
-        "rank": 3,
-        "title": "STAT+: States sue Trump administration again to delay Medicaid work requirements",
-        "category": "biotech",
-        "summary": "The Trump administration is facing another lawsuit over its sweeping changes to Medicaid less than a week after a federal judge ruled that implementation of work requirements would cause “irreparable…",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/11/AP25114051437581-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/11/06/states-sue-trump-delay-medicaid-work-requirements/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-06T23-50_4",
-        "rank": 4,
-        "title": "Looksmaxxing Trend Poses Health Risks for Young Men",
-        "category": "neuroscience",
-        "summary": "Can the pursuit of a chiseled jawline lead to self-harm? A commentary in the Journal of Adolescent Health warns that the viral \"looksmaxxing\" trend is driving adolescent boys toward body dysmorphia, unregulated…",
-        "image": "https://neurosciencenews.com/files/2026/11/looksmaxxing-body-dysmorphia-neurosceince-1155x770.jpg",
-        "source": "Neuroscience News",
-        "sourceUrl": "https://neurosciencenews.com/looksmaxxing-body-dysmorphia-mental-health-32392/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-06T23-50_5",
-        "rank": 5,
-        "title": "How Much Does It Cost to Ship a Car? Prices, Cost Factors and Digital Quote Tools",
-        "category": "robotics",
-        "summary": "Whether you're relocating, buying a vehicle from another state or moving dealer inventory, shipping a car is often cheaper and less stressful than driving it across the country. Most domestic moves travel on multi-car…",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/11/Ship-a-Car-1.png",
-        "source": "Robotics & Automation News",
-        "sourceUrl": "https://roboticsandautomationnews.com/2026/11/06/how-much-does-it-cost-to-ship-a-car-prices-cost-factors-and-digital-quote-tools/106773/",
         "fromX": false
       }
     ]
