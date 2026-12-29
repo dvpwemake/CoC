@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-29T00-19",
+    "scannedAt": "2026-12-29T00:19:12.664Z",
+    "items": [
+      {
+        "id": "auto_2026-12-29T00-19_1",
+        "rank": 1,
+        "title": "Gianfranco Benedetti, Champion of Arte Povera, Dead at 77",
+        "category": "art",
+        "summary": "Gallerist Gianfranco Benedetti, who played a crucial role in introducing US and European audiences to Italian postwar art, particularly Arte Povera, died on Christmas Eve. He was seventy-seven. His death was announced…",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/12/benedetti.jpg?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/gianfranco-benedetti-champion-of-arte-povera-dies-at-77-1234766750/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-29T00-19_2",
+        "rank": 2,
+        "title": "Trump's attempts to prop up coal aren't working",
+        "category": "general",
+        "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg",
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-29T00-19_3",
+        "rank": 3,
+        "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+        "category": "space",
+        "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-29T00-19_4",
+        "rank": 4,
+        "title": "Rapid, Single-Shot Learning Mechanism Discovered in the Neocortex",
+        "category": "neuroscience",
+        "summary": "Researchers report that the adult neocortex can rewire itself far faster than previously believed. Using recordings and optogenetics in mice, the team found that layer 5 visual cortex neurons use behavioral timescale…",
+        "image": "https://neurosciencenews.com/files/2026/12/neocortex-learning-synaptic-plasticity-neuroscience-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/neocortex-neuroplasticity-learning-neuroscience-32519/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-29T00-19_5",
+        "rank": 5,
+        "title": "Strange distortions in cosmic light could unmask dark matter",
+        "category": "energy",
+        "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could…",
+        "image": "https://www.sciencedaily.com/images/1920/lensing-schematic.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-28T12-34",
     "scannedAt": "2026-12-28T12:34:09.998Z",
     "items": [

@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-29T00-19",
+    "scannedAt": "2026-12-29T00:19:12.664Z",
+    "items": [
+      {
+        "id": "auto_2026-12-29T00-19_1",
+        "rank": 1,
+        "title": "Gianfranco Benedetti, Champion of Arte Povera, Dead at 77",
+        "category": "art",
+        "summary": "Gallerist Gianfranco Benedetti, who played a crucial role in introducing US and European audiences to Italian postwar art, particularly Arte Povera, died on Christmas Eve. He was seventy-seven. His death was announced…",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/12/benedetti.jpg?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/gianfranco-benedetti-champion-of-arte-povera-dies-at-77-1234766750/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-29T00-19_2",
+        "rank": 2,
+        "title": "Trump's attempts to prop up coal aren't working",
+        "category": "general",
+        "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg",
+        "source": "Ars Technica",
+        "sourceUrl": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-29T00-19_3",
+        "rank": 3,
+        "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+        "category": "space",
+        "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-29T00-19_4",
+        "rank": 4,
+        "title": "Rapid, Single-Shot Learning Mechanism Discovered in the Neocortex",
+        "category": "neuroscience",
+        "summary": "Researchers report that the adult neocortex can rewire itself far faster than previously believed. Using recordings and optogenetics in mice, the team found that layer 5 visual cortex neurons use behavioral timescale…",
+        "image": "https://neurosciencenews.com/files/2026/12/neocortex-learning-synaptic-plasticity-neuroscience-1155x770.jpg",
+        "source": "Neuroscience News",
+        "sourceUrl": "https://neurosciencenews.com/neocortex-neuroplasticity-learning-neuroscience-32519/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-29T00-19_5",
+        "rank": 5,
+        "title": "Strange distortions in cosmic light could unmask dark matter",
+        "category": "energy",
+        "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could…",
+        "image": "https://www.sciencedaily.com/images/1920/lensing-schematic.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-28T12-34",
     "scannedAt": "2026-12-28T12:34:09.998Z",
     "items": [
@@ -3746,67 +3807,6 @@
         "image": "https://artsy-media-uploads.s3.amazonaws.com/lKv29-i_731CwjqYdDWHEg%2F05_Vanguard_Thumbnail_Danielle+%281%29.png",
         "source": "Artsy",
         "sourceUrl": "https://www.artsy.net/article/artsy-editorial-artsy-vanguard-2027-danielle-fretwell",
-        "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-11-07T23-08",
-    "scannedAt": "2026-11-07T23:08:03.032Z",
-    "items": [
-      {
-        "id": "auto_2026-11-07T23-08_1",
-        "rank": 1,
-        "title": "NASA Awards Moon Base Transportation, Technology, Science Projects",
-        "category": "space",
-        "summary": "NASA announced a suite of awards and mission updates on Saturday to expand the agency's Moon Base exploration, science, and infrastructure capabilities. The investments will advance commercial robotic deliveries, a…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/11/moon-base-artists-concept.jpg",
-        "source": "NASA",
-        "sourceUrl": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-07T23-08_2",
-        "rank": 2,
-        "title": "Lowering blood pressure after stroke or with diabetes poses challenges, in research and practice",
-        "category": "biotech",
-        "summary": "High blood pressure is known as the silent killer. Researchers are finding new ways to fight back.",
-        "image": "https://www.statnews.com/wp-content/uploads/2019/02/GettyImages-57319981-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/11/07/new-studies-on-blood-pressure-management-aha-conference-news/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-07T23-08_3",
-        "rank": 3,
-        "title": "Sweden Returns Benin Bronzes to Nigeria",
-        "category": "art",
-        "summary": "Sweden will return 40 sacred Benin artifacts to Nigeria. It will be one of the largest repatriations of Benin work to date. The artworks were set to return to Lagos yesterday. Oba Ewuare II, the monarch of Benin, has…",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/11/Benin_Bronze.jpg?w=650",
-        "source": "Artforum",
-        "sourceUrl": "https://www.artforum.com/news/sweden-returns-benin-bronzes-nigeria-1234763242/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-07T23-08_4",
-        "rank": 4,
-        "title": "Jeffrey Wigand, Who Blew the Whistle on Big Tobacco, Takes a Lot of Calls",
-        "category": "general",
-        "summary": "Jeffrey Wigand, who took on Big Tobacco, counsels insiders who think they have a story about wrongdoing. There are quite a few of them.",
-        "image": "https://static01.nyt.com/images/2026/11/08/multimedia/WHISTELBLOWER-02-wphl/WHISTELBLOWER-02-wphl-mediumSquareAt3X.jpg",
-        "source": "NYT Technology",
-        "sourceUrl": "https://www.nytimes.com/2026/11/07/technology/whistle-blowers-jeffrey-wigand.html",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-07T23-08_5",
-        "rank": 5,
-        "title": "Drinking 2–3 cups of coffee a day linked to dramatically lower dementia risk",
-        "category": "neuroscience",
-        "summary": "Drinking two to three cups of caffeinated coffee daily was linked to a dramatically lower risk of dementia and better cognitive functioning in a study spanning up to 43 years. The benefits appeared regardless of genetic…",
-        "image": "https://www.sciencedaily.com/images/1920/happy-elderly-man-coffee.webp",
-        "source": "ScienceDaily",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261105224550.htm",
         "fromX": false
       }
     ]
