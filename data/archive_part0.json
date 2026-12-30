@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-30T00-58",
+    "scannedAt": "2026-12-30T00:58:41.375Z",
+    "items": [
+      {
+        "id": "auto_2026-12-30T00-58_1",
+        "rank": 1,
+        "title": "Why Oil-Water Separators Fail Between Inspections and How Plants Can Catch it Sooner",
+        "category": "robotics",
+        "summary": "When a conveyor stops functioning, alarms sound, and operators quickly go to inspect and possibly repair it. Very rarely does the operator who tends to the oil-water separator go check on it during a shift. Maintenance…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Enviremedial-Services-1.jpg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/30/why-oil-water-separators-fail-between-inspections-and-how-plants-can-catch-it-sooner/109552/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-30T00-58_2",
+        "rank": 2,
+        "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+        "category": "general",
+        "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&strip=all&crop=0%2C10.774015657569%2C100%2C78.451968684863&w=1200",
+        "source": "The Verge",
+        "sourceUrl": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-30T00-58_3",
+        "rank": 3,
+        "title": "The “impossible” LED breakthrough that could change everything",
+        "category": "energy",
+        "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new…",
+        "image": "https://www.sciencedaily.com/images/1920/lanthanide-doped-nanoparticle.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-30T00-58_4",
+        "rank": 4,
+        "title": "NASA Awards Program Analysis, Support Services Contract",
+        "category": "space",
+        "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-30T00-58_5",
+        "rank": 5,
+        "title": "Institute for Studies on Latin American Art Names 2026 Grant Winners",
+        "category": "art",
+        "summary": "The Institute for Studies on Latin American Art (ISLAA) in New York City announced the six recipients of its 2026 Publication Grant. Created to support original scholarship on modern and contemporary art from Latin…",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/12/88_Grupo-Arte-Calle_Experimento-No-queremos-intoxicarnos.tif?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/institute-for-studies-on-latin-american-art-2026-winners-1234766923/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-29T19-16",
     "scannedAt": "2026-12-29T19:16:11.212Z",
     "items": [
@@ -3746,67 +3807,6 @@
         "image": "https://cdn.sanity.io/images/cxgd3urn/production/317a87e00b0699b44338def66064bfb2fffe9822-2000x1125.jpg?w=140",
         "source": "The Art Newspaper",
         "sourceUrl": "https://www.theartnewspaper.com/2026/11/09/canada-budget-proposal-tax-break-artists-museum-funding-boost",
-        "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-11-08T23-13",
-    "scannedAt": "2026-11-08T23:13:22.795Z",
-    "items": [
-      {
-        "id": "auto_2026-11-08T23-13_1",
-        "rank": 1,
-        "title": "Here’s the full text of Jensen Huang’s memo to Nvidia",
-        "category": "general",
-        "summary": "On Sunday, Nvidia announced it was launching an investigation into CEO Jensen Huang's relationship with Alice Huang, an AI executive and agent of the Chinese government. In addition to the Board of Directors announcing…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/gettyimages-2285784039.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "source": "The Verge",
-        "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-08T23-13_2",
-        "rank": 2,
-        "title": "Survival after sudden cardiac arrest didn’t improve despite training bystanders, emergency responders",
-        "category": "biotech",
-        "summary": "A new study found survival after sudden cardiac arrest didn’t improve with advance training of responders — but researchers aren't ready to shut the door on the possibility.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/11/GettyImages-1277241907-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/11/08/sudden-cardiac-arrest-survival-cpr-defibrillation-training/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-08T23-13_3",
-        "rank": 3,
-        "title": "NASA Announces $1 Million to Students for Moon Base Challenge",
-        "category": "space",
-        "summary": "On Sunday, NASA announced the opening of its $1 million Moon Base Student Challenge during a MAX POWER event at Kennedy Space Center Visitor Complex in Florida. As part of a Golden Age of Science, the competition…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/11/stmd-exteriorlunarbase-hdlandscapeversion-2026-0521.png",
-        "source": "NASA",
-        "sourceUrl": "https://www.nasa.gov/news-release/nasa-announces-1-million-to-students-for-moon-base-challenge/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-08T23-13_4",
-        "rank": 4,
-        "title": "A hidden limit of space and time could unlock electronics 100,000 times faster",
-        "category": "ai",
-        "summary": "Scientists have discovered a surprising quantum limit that prevents electrons from being tracked with unlimited precision in both space and time. The breakthrough could pave the way for manipulating chemical reactions…",
-        "image": "https://www.sciencedaily.com/images/1920/extremely-short-electron-wave-packet-at-limits-of-space-and-time.webp",
-        "source": "ScienceDaily",
-        "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261106174537.htm",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-08T23-13_5",
-        "rank": 5,
-        "title": "The Artsy Vanguard 2027: Danielle Fretwell",
-        "category": "art",
-        "summary": "At first glance, Danielle Fretwell ’s paintings look like lavish feasts. Fish, berries, flowers, silverware, and antique linens are rendered in rich detail, recalling the still lifes of the Dutch Golden Age . Some are…",
-        "image": "https://artsy-media-uploads.s3.amazonaws.com/lKv29-i_731CwjqYdDWHEg%2F05_Vanguard_Thumbnail_Danielle+%281%29.png",
-        "source": "Artsy",
-        "sourceUrl": "https://www.artsy.net/article/artsy-editorial-artsy-vanguard-2027-danielle-fretwell",
         "fromX": false
       }
     ]

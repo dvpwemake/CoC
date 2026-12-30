@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-12-30T00-58",
+    "scannedAt": "2026-12-30T00:58:41.375Z",
+    "items": [
+      {
+        "id": "auto_2026-12-30T00-58_1",
+        "rank": 1,
+        "title": "Why Oil-Water Separators Fail Between Inspections and How Plants Can Catch it Sooner",
+        "category": "robotics",
+        "summary": "When a conveyor stops functioning, alarms sound, and operators quickly go to inspect and possibly repair it. Very rarely does the operator who tends to the oil-water separator go check on it during a shift. Maintenance…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Enviremedial-Services-1.jpg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2026/12/30/why-oil-water-separators-fail-between-inspections-and-how-plants-can-catch-it-sooner/109552/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-30T00-58_2",
+        "rank": 2,
+        "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+        "category": "general",
+        "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&strip=all&crop=0%2C10.774015657569%2C100%2C78.451968684863&w=1200",
+        "source": "The Verge",
+        "sourceUrl": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-30T00-58_3",
+        "rank": 3,
+        "title": "The “impossible” LED breakthrough that could change everything",
+        "category": "energy",
+        "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new…",
+        "image": "https://www.sciencedaily.com/images/1920/lanthanide-doped-nanoparticle.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-30T00-58_4",
+        "rank": 4,
+        "title": "NASA Awards Program Analysis, Support Services Contract",
+        "category": "space",
+        "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-30T00-58_5",
+        "rank": 5,
+        "title": "Institute for Studies on Latin American Art Names 2026 Grant Winners",
+        "category": "art",
+        "summary": "The Institute for Studies on Latin American Art (ISLAA) in New York City announced the six recipients of its 2026 Publication Grant. Created to support original scholarship on modern and contemporary art from Latin…",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/12/88_Grupo-Arte-Calle_Experimento-No-queremos-intoxicarnos.tif?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/institute-for-studies-on-latin-american-art-2026-winners-1234766923/",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-29T19-16",
     "scannedAt": "2026-12-29T19:16:11.212Z",
     "items": [

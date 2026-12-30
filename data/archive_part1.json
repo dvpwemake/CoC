@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2026-11-08T23-13",
+    "scannedAt": "2026-11-08T23:13:22.795Z",
+    "items": [
+      {
+        "id": "auto_2026-11-08T23-13_1",
+        "rank": 1,
+        "title": "Here’s the full text of Jensen Huang’s memo to Nvidia",
+        "category": "general",
+        "summary": "On Sunday, Nvidia announced it was launching an investigation into CEO Jensen Huang's relationship with Alice Huang, an AI executive and agent of the Chinese government. In addition to the Board of Directors announcing…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/gettyimages-2285784039.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "source": "The Verge",
+        "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-11-08T23-13_2",
+        "rank": 2,
+        "title": "Survival after sudden cardiac arrest didn’t improve despite training bystanders, emergency responders",
+        "category": "biotech",
+        "summary": "A new study found survival after sudden cardiac arrest didn’t improve with advance training of responders — but researchers aren't ready to shut the door on the possibility.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/11/GettyImages-1277241907-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/11/08/sudden-cardiac-arrest-survival-cpr-defibrillation-training/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-11-08T23-13_3",
+        "rank": 3,
+        "title": "NASA Announces $1 Million to Students for Moon Base Challenge",
+        "category": "space",
+        "summary": "On Sunday, NASA announced the opening of its $1 million Moon Base Student Challenge during a MAX POWER event at Kennedy Space Center Visitor Complex in Florida. As part of a Golden Age of Science, the competition…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/11/stmd-exteriorlunarbase-hdlandscapeversion-2026-0521.png",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/news-release/nasa-announces-1-million-to-students-for-moon-base-challenge/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-11-08T23-13_4",
+        "rank": 4,
+        "title": "A hidden limit of space and time could unlock electronics 100,000 times faster",
+        "category": "ai",
+        "summary": "Scientists have discovered a surprising quantum limit that prevents electrons from being tracked with unlimited precision in both space and time. The breakthrough could pave the way for manipulating chemical reactions…",
+        "image": "https://www.sciencedaily.com/images/1920/extremely-short-electron-wave-packet-at-limits-of-space-and-time.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261106174537.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-11-08T23-13_5",
+        "rank": 5,
+        "title": "The Artsy Vanguard 2027: Danielle Fretwell",
+        "category": "art",
+        "summary": "At first glance, Danielle Fretwell ’s paintings look like lavish feasts. Fish, berries, flowers, silverware, and antique linens are rendered in rich detail, recalling the still lifes of the Dutch Golden Age . Some are…",
+        "image": "https://artsy-media-uploads.s3.amazonaws.com/lKv29-i_731CwjqYdDWHEg%2F05_Vanguard_Thumbnail_Danielle+%281%29.png",
+        "source": "Artsy",
+        "sourceUrl": "https://www.artsy.net/article/artsy-editorial-artsy-vanguard-2027-danielle-fretwell",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-11-07T23-08",
     "scannedAt": "2026-11-07T23:08:03.032Z",
     "items": [
@@ -3706,26 +3767,6 @@
         "source": "Canary Media",
         "sourceUrl": "https://www.canarymedia.com/articles/emissions-reduction/trumps-epa-gut-climate-rules-power-plants-what-now",
         "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-09-19",
-    "scannedAt": "2026-09-19T18:58:00.278Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-09-19",
-        "rank": 0,
-        "title": "What the current already knows",
-        "category": "editorial",
-        "summary": "Twelve dispatches, and a question about who decides.",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/09/U112.jpg?w=650",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-09-19.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-09-19",
-        "authorName": "Dr. Wallace Lynch"
       }
     ]
   }
