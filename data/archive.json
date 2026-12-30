@@ -1,61 +1,61 @@
 [
   {
-    "batchId": "auto_2026-12-30T11-22",
-    "scannedAt": "2026-12-30T11:22:17.714Z",
+    "batchId": "auto_2026-12-30T18-46",
+    "scannedAt": "2026-12-30T18:46:02.000Z",
     "items": [
       {
-        "id": "auto_2026-12-30T11-22_1",
+        "id": "auto_2026-12-30T18-46_1",
         "rank": 1,
-        "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+        "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
         "category": "general",
-        "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-        "image": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif",
-        "source": "WIRED",
-        "sourceUrl": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+        "summary": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
+        "image": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-mediumSquareAt3X.jpg",
+        "source": "NYT Technology",
+        "sourceUrl": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
         "fromX": false
       },
       {
-        "id": "auto_2026-12-30T11-22_2",
+        "id": "auto_2026-12-30T18-46_2",
         "rank": 2,
-        "title": "Documenta, Skulptur Projekte Münster and Site Santa Fe: our pick of the biennials, triennials and festivals of 2027",
+        "title": "Alma Allen Sculptures Marooned at U.S. Pavilion Following Close of Venice Biennale",
         "category": "art",
-        "summary": "Plus, listings of all art events taking place worldwide throughout the year",
-        "image": "https://cdn.sanity.io/images/cxgd3urn/production/b0fe64ad1b0ce98ecdfeae80f95ba8e3b1499f55-2953x1968.jpg?w=140",
-        "source": "The Art Newspaper",
-        "sourceUrl": "https://www.theartnewspaper.com/2026/12/30/documenta-skulptur-projekte-munster-and-site-santa-fe-our-pick-of-the-biennials-triennials-and-festivals-of-2027",
+        "summary": "More than two dozen sculptures by Alma Allen—the artist who represented the United States at the 2026 Venice Biennale—remain stranded at the U.S. Pavilion months after the exhibition's end. The New York Times reports…",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/10/GettyImages-2274693666.jpg?w=650",
+        "source": "Artforum",
+        "sourceUrl": "https://www.artforum.com/news/alma-allen-sculptures-marooned-in-venice-biennale-1234767057/",
         "fromX": false
       },
       {
-        "id": "auto_2026-12-30T11-22_3",
+        "id": "auto_2026-12-30T18-46_3",
         "rank": 3,
-        "title": "STAT+: 3 key issues to watch at the FDA in 2027",
-        "category": "biotech",
-        "summary": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/12/fda-3towatch-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-30T11-22_4",
-        "rank": 4,
-        "title": "RIP: The clean energy companies that bit the dust in 2026",
-        "category": "energy",
-        "summary": "At the end of every year, I don my cloak, grab my scythe, and write a eulogy for the shuttered or bankrupt cleantech companies that were too early, too late, too little, or too wrong. Not all have vanished entirely.…",
-        "image": "https://img.canarymedia.com/content/uploads/GettyImages-2268737342.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=c24acc380a136056ccf67e20d6111ff5",
-        "source": "Canary Media",
-        "sourceUrl": "https://www.canarymedia.com/articles/clean-energy/clean-energy-companies-bankrupt-out-of-business-2026",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-12-30T11-22_5",
-        "rank": 5,
-        "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+        "title": "Snowy Chicago",
         "category": "space",
-        "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=1024&h=702&fit=clip",
+        "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little…",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
         "source": "NASA",
-        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+        "sourceUrl": "https://www.nasa.gov/image-article/snowy-chicago/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-30T18-46_4",
+        "rank": 4,
+        "title": "The secret to exercise’s brain-protecting power may be hiding in your blood",
+        "category": "neuroscience",
+        "summary": "Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging mice and prevented Alzheimer’s-related…",
+        "image": "https://www.sciencedaily.com/images/1920/human-brain-neuron-activity.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2026-12-30T18-46_5",
+        "rank": 5,
+        "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+        "category": "energy",
+        "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful…",
+        "image": "https://www.sciencedaily.com/images/1920/mapping-the-energy-landscape.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
         "fromX": false
       }
     ]
