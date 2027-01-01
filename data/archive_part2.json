@@ -1,5 +1,25 @@
 [
   {
+    "batchId": "editorial_2026-09-19",
+    "scannedAt": "2026-09-19T18:58:00.278Z",
+    "kind": "editorial_archive",
+    "items": [
+      {
+        "id": "editorial_2026-09-19",
+        "rank": 0,
+        "title": "What the current already knows",
+        "category": "editorial",
+        "summary": "Twelve dispatches, and a question about who decides.",
+        "image": "https://www.artforum.com/wp-content/uploads/2026/09/U112.jpg?w=650",
+        "source": "Chronicle of Convergence · Editorial",
+        "sourceUrl": "https://chronicleofconvergence.com/e/2026-09-19.html",
+        "isEditorialArchive": true,
+        "publishDate": "2026-09-19",
+        "authorName": "Dr. Wallace Lynch"
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-09-18T21-58",
     "scannedAt": "2026-09-18T21:58:09.878Z",
     "items": [
@@ -3685,26 +3705,6 @@
         "source": "STAT News",
         "sourceUrl": "https://www.statnews.com/pharmalot/2026/07/31/trump-administration-revises-rebate-pilot-drug-discount-program-hospitals/?utm_campaign=rss",
         "fromX": false
-      }
-    ]
-  },
-  {
-    "batchId": "editorial_2026-08-01",
-    "scannedAt": "2026-08-01T19:52:07.146Z",
-    "kind": "editorial_archive",
-    "items": [
-      {
-        "id": "editorial_2026-08-01",
-        "rank": 0,
-        "title": "What the margin makes visible, and what ground still claims",
-        "category": "editorial",
-        "summary": "Convergence of expanded access and reclaimed repair",
-        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/08/seedance-image-3.png",
-        "source": "Chronicle of Convergence · Editorial",
-        "sourceUrl": "https://chronicleofconvergence.com/e/2026-08-01.html",
-        "isEditorialArchive": true,
-        "publishDate": "2026-08-01",
-        "authorName": "Dr. Wallace Lynch"
       }
     ]
   }

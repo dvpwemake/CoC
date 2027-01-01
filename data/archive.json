@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2027-01-01T00-59",
+    "scannedAt": "2027-01-01T00:59:07.620Z",
+    "items": [
+      {
+        "id": "auto_2027-01-01T00-59_1",
+        "rank": 1,
+        "title": "Palmr - CES 2027",
+        "category": "general",
+        "summary": "Palmr CES 2027",
+        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "source": "CES (ces.tech)",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjZDQmVubW1tX0pDeXAteUNQSi1XYnpWMEI3Yzk4MDJFZXZwVm9QMlVpSGJ0UFd0QXpkbDVkdHN3OTRzYzQyUEx4Ym13V1ZKbU16dmdVdFlEQlNSRC1nUjNXdThUWDFjajI4QUM5SS1tVFloTk40VWZzNlJyckU2Tmlydy1vWWlPMFAxMU42S1pnZw?oc=5",
+        "fromX": false
+      },
+      {
+        "id": "auto_2027-01-01T00-59_2",
+        "rank": 2,
+        "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
+        "category": "space",
+        "summary": "NASA’s James Webb Space Telescope has uncovered evidence that a massive star underwent a dramatic internal transformation possibly just hours before exploding. Chemical fingerprints hidden in its scattered remains are…",
+        "image": "https://www.sciencedaily.com/images/1920/dust-in-cassiopeia-a.webp",
+        "source": "ScienceDaily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+        "fromX": false
+      },
+      {
+        "id": "auto_2027-01-01T00-59_3",
+        "rank": 3,
+        "title": "Art fairs in 2027: Art Cologne moves venue while Prague gets its first major contemporary art fair",
+        "category": "art",
+        "summary": "Frieze Seoul will also relocate to a new venue in 2027",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/12fbaddeaf9e82788c767378e8f75272b2210335-1656x1104.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/31/art-fairs-in-2027-art-cologne-moves-venue-while-prague-gets-its-first-major-contemporary-art-fair",
+        "fromX": false
+      },
+      {
+        "id": "auto_2027-01-01T00-59_4",
+        "rank": 4,
+        "title": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
+        "category": "biotech",
+        "summary": "One of the last doctors in the U.S. to offer women with breech babies an alternative to a C-section is planning to retire. Who will take her place?",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/Klos-Cassandra_BosGlobeM_Hardiman_211-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
+        "fromX": false
+      },
+      {
+        "id": "auto_2027-01-01T00-59_5",
+        "rank": 5,
+        "title": "Quiz: How closely did you follow clean energy news in 2026?",
+        "category": "energy",
+        "summary": "From offshore wind buybacks to a once-in-a-generation permitting law, a lot happened in the U.S. on clean energy this year. Take this quiz to see just how much you can recall.…",
+        "image": "https://img.canarymedia.com/content/uploads/Quiz-2.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=c5145ee310c3e82b6f69d9238000331e",
+        "source": "Canary Media",
+        "sourceUrl": "https://www.canarymedia.com/articles/clean-energy/quiz-how-well-do-you-remember-2026s-top-clean-energy-news",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2026-12-31T19-07",
     "scannedAt": "2026-12-31T19:07:23.076Z",
     "items": [
