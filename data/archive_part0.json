@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2027-01-02T00-57",
+    "scannedAt": "2027-01-02T00:57:09.147Z",
+    "items": [
+      {
+        "id": "auto_2027-01-02T00-57_1",
+        "rank": 1,
+        "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+        "category": "general",
+        "summary": "The alarming consequences of offloading our cognitive tasks to machines.",
+        "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg",
+        "source": "NYT Technology",
+        "sourceUrl": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+        "fromX": false
+      },
+      {
+        "id": "auto_2027-01-02T00-57_2",
+        "rank": 2,
+        "title": "Our pick of the shows to see in the world's great art cities in 2027",
+        "category": "art",
+        "summary": "The exhibitions to visit in Paris, London, New York, Bogotá and Toronto",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/2219b810f69fd68e7a218956099ff5f647726890-1124x842.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2027/01/01/our-pick-of-the-shows-to-see-in-the-worlds-great-art-cities-in-2027",
+        "fromX": false
+      },
+      {
+        "id": "auto_2027-01-02T00-57_3",
+        "rank": 3,
+        "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+        "category": "space",
+        "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/Outlook-2mtpqwvm.jpg?w=1024&h=640&fit=clip",
+        "source": "NASA",
+        "sourceUrl": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2027-01-02T00-57_4",
+        "rank": 4,
+        "title": "All3 launches ambitious bid to industrialise construction through robotics",
+        "category": "robotics",
+        "summary": "If it were not for the downturn in property development in several major economies over the past couple of years, I would be tempted to suggest that 2027 could be the year of the robot in the construction industry. Then…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/all3-launch-1.jpg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2027/01/01/all3-launches-with-a-plan-that-could-make-2027-the-year-robots-take-over-the-construction-industry/109611/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2027-01-02T00-57_5",
+        "rank": 5,
+        "title": "STAT+: The top medical advances of 2026",
+        "category": "biotech",
+        "summary": "By any measure, 2026 was a banner year for medical innovation.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-1230308380-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2027-01-01T19-07",
     "scannedAt": "2027-01-01T19:07:00.162Z",
     "items": [
@@ -3808,67 +3869,6 @@
         "isEditorialArchive": true,
         "publishDate": "2026-11-11",
         "authorName": "Dr. Wallace Lynch"
-      }
-    ]
-  },
-  {
-    "batchId": "auto_2026-11-10T21-28",
-    "scannedAt": "2026-11-10T21:28:58.319Z",
-    "items": [
-      {
-        "id": "auto_2026-11-10T21-28_1",
-        "rank": 1,
-        "title": "What we know so far about Jensen Huang's affair with suspected Chinese spy",
-        "category": "general",
-        "summary": "The billionaire tech executive finds himself mired in a personal and national security scandal.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2521/live/6ba67640-dc03-11f1-b441-2b33b063138f.jpg",
-        "source": "BBC Technology",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckgel338xql3o?at_medium=RSS&at_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-10T21-28_2",
-        "rank": 2,
-        "title": "Early Infections Prime the Brain for Alzheimer’s",
-        "category": "neuroscience",
-        "summary": "Can an infection in youth seed Alzheimer's in old age? FAU and TUM scientists investigate a \"cellular long-term memory\" in neurons and microglia, where damaged long-lived RNA molecules leave brain cells primed for…",
-        "image": "https://neurosciencenews.com/files/2026/11/early-infection-alzheimers-neuroscience-1155x770.jpg",
-        "source": "Neuroscience News",
-        "sourceUrl": "https://neurosciencenews.com/early-infections-prime-the-brain-for-alzheimers/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-10T21-28_3",
-        "rank": 3,
-        "title": "Warhol Foundation Names New Board Chair, Members",
-        "category": "art",
-        "summary": "The Andy Warhol Foundation for the Visual Arts has named Franklin Sirmans as chair of the board. Three other board members have also been named: Cheryl Finley, Candice Hopkins, and Suzi Kwon Cohen. Since 2015, Sirmans…",
-        "image": "https://www.artforum.com/wp-content/uploads/2026/11/warhol-foundation-board.jpg?w=650",
-        "source": "Artforum",
-        "sourceUrl": "https://www.artforum.com/news/the-andy-warhol-foundation-franklin-sirmans-1234763343/",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-10T21-28_4",
-        "rank": 4,
-        "title": "STAT+: Wyden, Sanders hand-in-hand on ‘Medicare for All' initiative",
-        "category": "biotech",
-        "summary": "Sen. Bernie Sanders said that he wants to lower the Medicare eligibility age by 10 years, among other initiatives.",
-        "image": "https://www.statnews.com/wp-content/uploads/2023/07/AP23159689215512-1024x576.jpg",
-        "source": "STAT News",
-        "sourceUrl": "https://www.statnews.com/2026/11/10/dc-diagnosis-wyden-sanders-aligned-on-medicare-for-all/?utm_campaign=rss",
-        "fromX": false
-      },
-      {
-        "id": "auto_2026-11-10T21-28_5",
-        "rank": 5,
-        "title": "NASA Invites Media, Public to Join Voyager 1 One-Light Day Activities",
-        "category": "space",
-        "summary": "Launched nearly 50 years ago in 1977, NASA’s Voyager 1 on Wednesday, Nov. 18 will have traveled one light-day from Earth, which is more than 16 billion miles (25.9 billion kilometers). Voyager 1 is the most distant…",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/11/voyager-1-advisory-image-2-nov-10.jpg",
-        "source": "NASA",
-        "sourceUrl": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-join-voyager-1-one-light-day-activities/",
-        "fromX": false
       }
     ]
   }

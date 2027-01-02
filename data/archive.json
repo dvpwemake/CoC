@@ -1,5 +1,66 @@
 [
   {
+    "batchId": "auto_2027-01-02T00-57",
+    "scannedAt": "2027-01-02T00:57:09.147Z",
+    "items": [
+      {
+        "id": "auto_2027-01-02T00-57_1",
+        "rank": 1,
+        "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+        "category": "general",
+        "summary": "The alarming consequences of offloading our cognitive tasks to machines.",
+        "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg",
+        "source": "NYT Technology",
+        "sourceUrl": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+        "fromX": false
+      },
+      {
+        "id": "auto_2027-01-02T00-57_2",
+        "rank": 2,
+        "title": "Our pick of the shows to see in the world's great art cities in 2027",
+        "category": "art",
+        "summary": "The exhibitions to visit in Paris, London, New York, Bogotá and Toronto",
+        "image": "https://cdn.sanity.io/images/cxgd3urn/production/2219b810f69fd68e7a218956099ff5f647726890-1124x842.jpg?w=140",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2027/01/01/our-pick-of-the-shows-to-see-in-the-worlds-great-art-cities-in-2027",
+        "fromX": false
+      },
+      {
+        "id": "auto_2027-01-02T00-57_3",
+        "rank": 3,
+        "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+        "category": "space",
+        "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/Outlook-2mtpqwvm.jpg?w=1024&h=640&fit=clip",
+        "source": "NASA",
+        "sourceUrl": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2027-01-02T00-57_4",
+        "rank": 4,
+        "title": "All3 launches ambitious bid to industrialise construction through robotics",
+        "category": "robotics",
+        "summary": "If it were not for the downturn in property development in several major economies over the past couple of years, I would be tempted to suggest that 2027 could be the year of the robot in the construction industry. Then…",
+        "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/all3-launch-1.jpg",
+        "source": "Robotics & Automation News",
+        "sourceUrl": "https://roboticsandautomationnews.com/2027/01/01/all3-launches-with-a-plan-that-could-make-2027-the-year-robots-take-over-the-construction-industry/109611/",
+        "fromX": false
+      },
+      {
+        "id": "auto_2027-01-02T00-57_5",
+        "rank": 5,
+        "title": "STAT+: The top medical advances of 2026",
+        "category": "biotech",
+        "summary": "By any measure, 2026 was a banner year for medical innovation.",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-1230308380-1024x576.jpg",
+        "source": "STAT News",
+        "sourceUrl": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+        "fromX": false
+      }
+    ]
+  },
+  {
     "batchId": "auto_2027-01-01T19-07",
     "scannedAt": "2027-01-01T19:07:00.162Z",
     "items": [
